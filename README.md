@@ -7,6 +7,52 @@ position sizing controls the loss, and cash is the default.
 V1 is **backtest + alerts + paper only**. It never connects to a brokerage account and never
 places a real order.
 
+## Run your office
+
+The **office** is a local web app: the desk you work from during the day. Live watchlist,
+the live 8-point checklist with a sized proposal, an order ticket guarded by the fund risk
+rules, a portfolio whose stops manage themselves, an alert feed you can tune, a journal of
+everything, and a strategy lab. Everything trades on a **paper account** for now.
+
+```bash
+cd trading-desk
+python3 -m venv .venv && . .venv/bin/activate        # Windows: .venv\Scripts\activate
+pip install -r requirements.txt
+python -m desk office                                 # opens http://127.0.0.1:8050
+```
+
+Options: `--port 8060`, `--no-browser`, `--data-dir somewhere/`, `--offline` (no internet:
+stored closes only). Stop it with Ctrl+C; the paper account, journal and presets are saved in
+`office_data/` and come back on the next start.
+
+| Tab / panel | What you can do | Live or simulated |
+|---|---|---|
+| Header | NAV, day P&L, drawdown, exposure, live preset, market status (OPEN + window, or MARKET CLOSED + next open from the NYSE calendar, incl. half days), data age, REFRESH, **KILL SWITCH** | live |
+| Watchlist | Add / remove tickers (default SOXX, SOXL, SPY, QQQ, VIX). Last, change vs previous close, VWAP, 5-minute move, quote age. Click a row to load the ticket. When closed: last regular close + extended-hours price | **live but delayed**: free Yahoo data, polled every 20 s during market hours (2 min when closed) |
+| Live strategy | A retrovalix-style **signal shell**: the animated sphere in the centre (height = points passed, colour = decision, dots = stored 5-minute bars), wired to eight checklist cards that light green or red from the live state. The centre shows the score (e.g. 6/8) and the decision (SOXL / SOXX / CASH), and the shell pulses when a proposal is ready. When the market is closed it stays up on the last evaluated session, dimmed. Below: a SOXX chart with VWAP and the 30-minute range, and SOXL + SOXX plans (entry, stop, target, shares, value, risk). LOAD INTO TICKET fills the ticket | live (re-checked every 60 s). It proposes; **you** place the order |
+| Order ticket | Buy / sell, market / limit, quantity, stop, target, note. SIZE IT fills the largest size the rules allow. Every change re-runs the pre-trade checks: red = blocked (kill switch, fund suspended / paused / stopped for the day, max 2 trades, 15-min re-entry wait, one position at a time, no averaging, every entry needs a stop, 0.5% risk per trade, 1% daily loss budget, allocation ceiling, cash, market closed), amber = needs your OK (outside entry windows, midday, checklist disagrees, catalyst, uncertain VIX, stale quote) | **simulated (PAPER)** fills at the last delayed quote + 0.05% cost per side; limit orders rest until touched (day orders) |
+| Portfolio | Positions with live P&L, stop, stage (initial → breakeven → trailing), next stop step, target, time held vs time stop; raise a stop by hand (never lower); close one; FLATTEN ALL; fund meters (NAV, day P&L vs -1%, drawdown vs 3% / 5%, exposure, trades today, risk budget left); working orders with cancel; reset paper account | stops are enforced **automatically on every quote**: stop / target / 45-min time stop exits, 15:45 flat rule, 1% daily loss and 3% / 5% drawdown rules exit everything |
+| Alerts | Live s.6 alerts plus watchlist moves and desk events (fills, exits, stops, fund rules). SETTINGS: mute any alert type, edit thresholds, repeat cooldown, ESTIMATE NOISE (replays the stored history with your settings: 31.6 alerts/day at the spec thresholds, 18.3/day with VWAP-cross and RVOL muted), phone push status, TEST PUSH | live, regular hours only. Phone push works once `NTFY_TOPIC` (or Pushover / Telegram bot variables) is set; shows "not configured" until then |
+| Telegram feed | Placeholder: status (NOT CONFIGURED until the channels are chosen) and a parser test box that shows how a message would be read (pause, resume, catalyst 14:00, block today, watch NVDA) | not connected |
+| Desk activity / Journal | Every order, fill, rejection, cancel, stop change, alert, risk event, preset and setting change in SQLite (`office_data/journal.sqlite`). Filter by kind, ticker, text and dates; EXPORT CSV | real log of what the office did |
+| Strategy lab | Edit risk per trade, daily loss, drawdown limits, dynamic stops, checklist points for SOXL, RVOL thresholds, semis, re-entry rule, SOXL/SOXX stop / trail / target / time stop, trading windows, entry cutoff, flat time, midday rules. RUN BACKTEST in the background on stored data; equity curve, stats and trades side by side with the baseline. Save as a named preset; APPLY TO LIVE changes the live desk (signals, sizing, new stops, fund limits) | backtest on stored 5-minute history (~40 tradable sessions today) |
+| Replay | The bar-by-bar Dashboard V2 replay (`results/dashboard.html`) | backtest replay |
+
+**What is paper and what is live.** Prices, the checklist and alerts are live (free, delayed
+data). Every order, fill and P&L is a **paper simulation** on a $100,000 paper account. The
+office never talks to a broker; the `BrokerAdapter` interface in `desk/office/paper.py` is the
+seam where the fund's platform plugs in later.
+
+**Not connected yet:** the broker (waiting for the fund's platform), a real-time quote feed
+(Yahoo is free but delayed and has no bid/ask), phone push (pick ntfy, Pushover or a Telegram
+bot and set its variables), Telegram reading (needs the channels), automatic order placement
+from signals (the desk proposes, you click). The office binds to 127.0.0.1 and has no login:
+it is meant for your own computer.
+
+Developer tools: `python scripts/office_smoke.py` exercises every panel over HTTP against a
+running office (use a scratch `--data-dir`); `python scripts/office_screenshots.py` captures
+`results/office_*.png` through headless Chrome.
+
 ## What it does
 
 | Part | What it does | Spec section |
@@ -24,6 +70,7 @@ places a real order.
 | `desk/alerts/` | Alert engine with every s.6 threshold (config-driven), run as a historical replay or live. Notifiers: console and file work now; ntfy, Pushover and Telegram-bot senders are ready but need credentials in environment variables. | s.6 |
 | `desk/live/` | Live skeleton: a polling price monitor (free yfinance 1-minute quotes) feeding the alert engine, a `PaperBroker` that checks stops on every quote, a `Broker` interface and an `AlpacaBroker` stub (paper endpoint, not wired). A Telegram instruction parser + Bot API stub. | desk vision |
 | `desk/valuation.py` | s.10 research alerts at 85% / 75% / 95% of **your** base fair value, EPS-cut and 5%-day alerts. No fundamentals are built in; `config.toml` has an EXAMPLE row only. | s.10 |
+| `desk/office/` | **The office web app** (FastAPI + server-sent events + plain JS): market data and NYSE clock, persistent paper broker behind a `BrokerAdapter` interface, pre-trade risk gate, live loop (stops, alerts, fund rules, checklist), SQLite journal, strategy lab and presets. See "Run your office". | all |
 | `desk/dashboard.py`, `desk/replay_data.py`, `desk/assets/` | **Dashboard V2**: one self-contained offline HTML page in the retrovalix-video HUD style: a bar-by-bar **replay desk** (candles + VWAP + opening range, volume by price, model-input cards with sparklines, a checklist "signal shell" sphere, position card with stop / trail / target and live P&L, fund-risk meters, alert feed, signal stack, decision readiness, edge significance) over the V1 Plotly analytics. Every number is the backtest's own output; nothing is simulated. | - |
 
 All thresholds live in `config.toml`. Override anything from the command line, e.g.
@@ -46,7 +93,8 @@ python -m desk.cli calc --ticker SOXL --entry 44.245     # 538 shares, $23,803.8
 python -m desk.cli alerts       # alert replay only
 python -m desk.cli valuation    # s.10 alerts once you enter fair values
 python -m desk.cli live --iterations 3   # paper monitor: quotes, alerts, paper stops (no orders)
-python -m pytest -q             # 32 tests
+python -m desk office          # the office web app (see above)
+python -m pytest -q             # 58 tests
 ```
 
 ## Important limits

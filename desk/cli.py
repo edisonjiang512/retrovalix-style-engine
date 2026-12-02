@@ -8,6 +8,7 @@
     desk valuation                     s.10 valuation alerts from config fair values (latest close)
     desk live [--iterations N]         paper live monitor (quotes -> alerts, PaperBroker stops)
     desk screenshot                    PNG screenshots of the dashboard (headless Chrome)
+    desk office [--port 8050] [--no-browser] [--offline]   the fund office web app (paper trading)
 """
 from __future__ import annotations
 
@@ -193,7 +194,7 @@ def cmd_screenshot(out):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="desk")
-    ap.add_argument("cmd", choices=["fetch", "backtest", "ablation", "alerts", "calc", "valuation", "live", "screenshot"])
+    ap.add_argument("cmd", choices=["fetch", "backtest", "ablation", "alerts", "calc", "valuation", "live", "screenshot", "office"])
     ap.add_argument("--config", default="config.toml")
     ap.add_argument("--set", action="append", default=[], help="override, e.g. --set risk.stop_scaler=drawdown")
     ap.add_argument("--out", default="results")
@@ -201,6 +202,11 @@ def main(argv=None):
     ap.add_argument("--entry", type=float, default=44.245)
     ap.add_argument("--nav", type=float, default=100000.0)
     ap.add_argument("--iterations", type=int, default=1)
+    ap.add_argument("--host", default=None)
+    ap.add_argument("--port", type=int, default=None)
+    ap.add_argument("--no-browser", action="store_true")
+    ap.add_argument("--offline", action="store_true", help="office without internet: stored closes, no live quotes")
+    ap.add_argument("--data-dir", default=None, help="office state folder (default office_data/)")
     a = ap.parse_args(argv)
     cfg = C.load(a.config, a.set)
     if a.cmd == "fetch":
@@ -219,6 +225,9 @@ def main(argv=None):
         cmd_live(cfg, a.iterations)
     elif a.cmd == "screenshot":
         cmd_screenshot(a.out)
+    elif a.cmd == "office":
+        from .office.server import run as run_office
+        run_office(cfg, a.host, a.port, not a.no_browser, a.data_dir, a.out, a.offline)
 
 
 if __name__ == "__main__":

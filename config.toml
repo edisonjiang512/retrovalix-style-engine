@@ -32,6 +32,7 @@ hhhl_bars = 3                  # last N candles: each high > prior high AND each
 rvol_lookback_sessions = 20
 rvol_min_sessions = 20         # spec: 20 prior sessions; RVOL (and trading) starts once 20 exist
 rvol_strong = 1.5              # SOXL
+required_points = 8            # checklist points needed for SOXL (spec: 8 of 8; time + catalyst always required)
 rvol_moderate = 1.0            # SOXX fallback
 semis_min_strong = 4           # of 6 above VWAP
 semis_min_moderate = 3         # "weaker participation" floor for the SOXX fallback
@@ -121,6 +122,18 @@ broker = "paper"               # "paper" | "alpaca" (stub, paper endpoint, not w
 
 # Section 10 valuation alerts. EXAMPLE NUMBERS ONLY - not research.
 # Fill in your own bear/base/bull fair values (normalized forward EPS x justified P/E).
+[office]                       # `desk office` local web app (paper only)
+host = "127.0.0.1"
+port = 8050
+data_dir = "office_data"       # paper account, journal (SQLite), presets; git-ignored
+poll_seconds = 20              # quote refresh during market hours (free Yahoo data, delayed)
+closed_poll_seconds = 120      # refresh while the market is closed
+strategy_refresh_seconds = 60  # re-evaluate the 8-point checklist on the latest 5-minute bars
+watchlist = ["SOXX", "SOXL", "SPY", "QQQ", "VIX"]
+watch_move_alert = 0.02        # watchlist alert: move vs previous close (each 2% step, once per day)
+push_live_alerts = false       # send live alerts to phone (needs a configured notifier)
+push_min_priority = "high"     # "high" = only high-priority alerts and desk events go to the phone
+
 [valuation]
 attractive = 0.85
 high_priority = 0.75

@@ -4,10 +4,11 @@ version = "0.1.0"
 description = "Trading Desk V1: SOXX-signal / SOXL momentum backtester, alerts, paper live skeleton"
 requires-python = ">=3.11"
 dependencies = ["numpy>=1.26", "pandas>=2.1", "requests>=2.31", "yfinance>=0.2.50", "plotly>=5.20",
-                "pandas_market_calendars>=4.4"]
+                "pandas_market_calendars>=4.4",
+                "fastapi>=0.110", "uvicorn>=0.27"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8"]
+dev = ["pytest>=8", "httpx>=0.27", "websockets>=12"]
 
 [project.scripts]
 desk = "desk.cli:main"
@@ -16,4 +17,4 @@ desk = "desk.cli:main"
 include = ["desk*"]
 
 [tool.setuptools.package-data]
-desk = ["assets/*"]
+desk = ["assets/*", "office/static/*"]
