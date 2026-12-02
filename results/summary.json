@@ -1,0 +1,73 @@
+{
+  "period": "2026-10-07 to 2026-12-02",
+  "sessions": 40,
+  "start_nav": 100000.0,
+  "end_nav": 99343.13,
+  "net_return": -0.00657,
+  "max_drawdown": -0.01864,
+  "trades": 28,
+  "win_rate": 0.25,
+  "avg_win": 536.25,
+  "avg_loss": -210.03,
+  "avg_win_pct": 0.02203,
+  "avg_loss_pct": -0.00754,
+  "profit_factor": 0.851,
+  "total_costs": 754.68,
+  "stop_exits": 9,
+  "avg_stop_slippage_pct": 0.00132,
+  "max_stop_slippage_pct": 0.00849,
+  "by_ticker": {
+    "SOXL": {
+      "trades": 16,
+      "net": -282.79,
+      "win_rate": 0.312
+    },
+    "SOXX": {
+      "trades": 12,
+      "net": -374.07,
+      "win_rate": 0.167
+    }
+  },
+  "exit_reasons": {
+    "trend reversal: 2 closes below breakout level": 11,
+    "time stop (45 min, gain below threshold)": 4,
+    "protective stop": 3,
+    "trailing stop": 3,
+    "breakeven stop": 3,
+    "market close cutoff": 2,
+    "profit target": 1,
+    "trend reversal: SOXX closed below VWAP": 1
+  },
+  "rule_compliance_pass": 28,
+  "trades_per_month": 14.7,
+  "buy_hold_SOXX": -0.26451,
+  "buy_hold_SOXL": -0.72433,
+  "signal_bars_evaluated": 2107,
+  "bars_8of8": 52,
+  "days_with_8of8": 18,
+  "days_with_soxx_signal": 19,
+  "score_distribution": {
+    "2": 274,
+    "3": 792,
+    "4": 300,
+    "5": 223,
+    "6": 258,
+    "7": 208,
+    "8": 52
+  },
+  "check_pass_rate": {
+    "time": 1.0,
+    "vwap": 0.383,
+    "breakout": 0.192,
+    "hhhl": 0.171,
+    "rvol": 0.574,
+    "qqq": 0.465,
+    "semis": 0.328,
+    "catalyst": 0.996
+  },
+  "orders_canceled": 0,
+  "fund_events": {
+    "loss": 21,
+    "two_losses": 3
+  }
+}

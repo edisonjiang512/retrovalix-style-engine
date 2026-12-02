@@ -1,0 +1,131 @@
+# Trading Desk V1 - configuration (backtest / paper only; no live orders)
+# Every threshold below comes from the "December 2026 Dynamic Momentum & Leveraged ETF
+# Strategy" spec. They are proposed operating parameters, not validated settings.
+
+[data]
+source = "yfinance"            # free, no key. 5-minute bars: last ~60 calendar days only
+bar_minutes = 5
+signal = "SOXX"                # primary semiconductor signal (spec s.2)
+leveraged = "SOXL"             # primary leveraged instrument
+market = "QQQ"
+broad = "SPY"
+semis = ["NVDA", "AMD", "AVGO", "MU", "TSM", "INTC"]
+vix = "^VIX"                   # daily only
+cache_dir = "data_cache"       # merged on every fetch, so history grows past 60 days over time
+start = ""                     # "" = everything in the cache
+end = ""
+
+[schedule]                     # all New York time (spec s.4)
+no_trade_until = "10:00"       # 9:30-10:00 observe only
+primary_end = "11:30"          # 10:00-11:30 primary window
+midday_end = "13:30"           # 11:30-13:30 new trades only on strong confirmation
+midday_requires_strong = true  # midday: SOXL 8/8 only, no SOXX fallback
+midday_trading = true          # false = 11:30-13:30 is monitor-only
+entry_cutoff_before_close_min = 60   # 15:00 on a normal day (12:00 on a 1 pm half day)
+review_before_close_min = 30         # 15:30 mandatory review (journal marker)
+flat_before_close_min = 15           # 15:45 close everything (12:45 on a half day)
+
+[signal]                       # spec s.5
+opening_range_min = 30
+vwap_slope_bars = 3            # VWAP is "rising" if VWAP now > VWAP this many bars ago
+hhhl_bars = 3                  # last N candles: each high > prior high AND each low > prior low
+rvol_lookback_sessions = 20
+rvol_min_sessions = 20         # spec: 20 prior sessions; RVOL (and trading) starts once 20 exist
+rvol_strong = 1.5              # SOXL
+rvol_moderate = 1.0            # SOXX fallback
+semis_min_strong = 4           # of 6 above VWAP
+semis_min_moderate = 3         # "weaker participation" floor for the SOXX fallback
+reentry_wait_min = 15
+reentry_requires_new_high = true   # "new confirmed breakout": close above the session high made since the last entry
+
+[regime]                       # spec s.3 "Uncertain - reduced exposure"
+uncertain_vix_change = 0.10    # prior-day VIX close up >= 10% vs the day before -> uncertain
+uncertain_vix_level = 30.0     # or prior-day VIX close above this
+
+[allocation]                   # spec s.3 maximum deployment for one setup (fraction of NAV)
+SOXL = 0.238095               # = 0.5% / (2% + 0.1%); the spec rounds this to 23.8%
+SOXX = 0.40
+uncertain_SOXX = 0.15
+
+[stops.SOXL]                   # spec s.7, % from actual entry (trail is from highest price)
+stop = 0.02
+protect = 0.02                 # raise stop to entry + costs
+trail_trigger = 0.03
+trail = 0.01
+target = 0.04
+time_stop_min = 45
+time_stop_min_gain = 0.005
+
+[stops.SOXX]
+stop = 0.01
+protect = 0.01
+trail_trigger = 0.015
+trail = 0.005
+target = 0.02
+time_stop_min = 45
+time_stop_min_gain = 0.0025
+
+[risk]                         # spec s.1 and s.8
+starting_capital = 100000.0
+risk_per_trade = 0.005
+cost_allowance = 0.001         # 0.1% round trip, used in the sizing formula
+max_trades_per_day = 2
+max_losses_per_day = 2
+max_open_positions = 1         # never hold SOXL and SOXX together
+daily_loss_limit = 0.01
+dd_review = 0.03               # pause and review
+review_pause_sessions = 1      # sessions paused after a 3% drawdown (re-arms at a new high-water mark)
+dd_suspend = 0.05              # exit and suspend
+suspend_is_final = true        # true: no more trading after a 5% drawdown (pending client review)
+monthly_target = 0.10          # flag only; never increases risk
+stop_scaler = "none"           # "none" | "drawdown" | "exposure" (hooks for dynamic stops)
+
+[execution]
+cost_per_side = 0.0005         # spread + commission per side (0.05% -> 0.1% round trip)
+limit_buffer = 0.0005          # entry limit = signal-bar close of the traded ETF * (1 + buffer)
+limit_valid_min = 5            # cancel if unfilled within 5 minutes; never chase
+stop_slippage.SOXL = 0.0005    # extra adverse slippage on stop / market exits
+stop_slippage.SOXX = 0.0002
+tick = 0.01
+
+[catalysts]                    # spec s.4/s.5 "no imminent major catalyst" hook (ET)
+before_min = 30                # no new SOXL entries and close leveraged exposure this long before
+after_min = 15                 # wait at least 15 minutes after
+events = [
+  "2026-09-16 14:00 FOMC statement",
+  "2026-10-28 14:00 FOMC statement",
+  "2026-12-09 14:00 FOMC statement",
+]
+manual_block_dates = []        # e.g. ["2026-12-11"] to block a whole day
+
+[alerts]                       # spec s.6
+soxx_prev_close = [0.005, 0.01, 0.02]
+soxx_5min = 0.005
+soxx_vwap_cross = true
+soxx_or_break = true
+soxx_rvol = [1.5, 2.0]
+soxl_5min = 0.015
+qqq_prev_close = 0.01
+vix_prev_close_up = 0.10
+semis_prev_close = 0.03
+research_prev_close = 0.05
+repeat_cooldown_min = 0        # optional: mute repeats of the same repeating rule (5-min move, VWAP cross, RVOL) for N minutes
+research = ["NVDA", "AMD", "AVGO", "INTC", "TSM", "MU"]   # research stocks we have data for
+notifiers = ["console", "file"]   # also: "ntfy", "pushover", "telegram" (need env credentials)
+alert_log = "results/alerts.jsonl"
+
+[live]
+poll_seconds = 15
+tickers = ["SOXX", "SOXL", "QQQ", "SPY", "NVDA", "AMD", "AVGO", "MU", "TSM", "INTC", "^VIX"]
+broker = "paper"               # "paper" | "alpaca" (stub, paper endpoint, not wired)
+
+# Section 10 valuation alerts. EXAMPLE NUMBERS ONLY - not research.
+# Fill in your own bear/base/bull fair values (normalized forward EPS x justified P/E).
+[valuation]
+attractive = 0.85
+high_priority = 0.75
+approaching = 0.95
+eps_cut = 0.05
+[valuation.fair_values]
+# NVDA = { bear = 0.0, base = 0.0, bull = 0.0, forward_eps = 0.0, prior_forward_eps = 0.0 }
+EXAMPLE = { bear = 150.0, base = 200.0, bull = 260.0, forward_eps = 0.0, prior_forward_eps = 0.0 }

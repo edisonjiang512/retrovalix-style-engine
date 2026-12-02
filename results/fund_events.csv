@@ -1,0 +1,25 @@
+time,event,detail
+2026-10-07 13:55:00-04:00,loss,losing trade -235.57: record and reassess setup
+2026-10-08 10:45:00-04:00,loss,losing trade -509.52: record and reassess setup
+2026-10-13 10:20:00-04:00,loss,losing trade -185.95: record and reassess setup
+2026-10-13 13:10:00-04:00,loss,losing trade -207.10: record and reassess setup
+2026-10-13 13:10:00-04:00,two_losses,two losing trades: stop trading for the day
+2026-10-15 11:45:00-04:00,loss,losing trade -41.16: record and reassess setup
+2026-10-16 11:00:00-04:00,loss,losing trade -286.32: record and reassess setup
+2026-10-19 12:10:00-04:00,loss,losing trade -87.79: record and reassess setup
+2026-10-20 11:10:00-04:00,loss,losing trade -125.49: record and reassess setup
+2026-10-21 13:40:00-04:00,loss,losing trade -212.85: record and reassess setup
+2026-10-23 11:15:00-04:00,loss,losing trade -83.34: record and reassess setup
+2026-10-26 13:35:00-04:00,loss,losing trade -221.48: record and reassess setup
+2026-10-28 15:20:00-04:00,loss,losing trade -22.62: record and reassess setup
+2026-10-29 10:50:00-04:00,loss,losing trade -312.95: record and reassess setup
+2026-10-29 12:10:00-04:00,loss,losing trade -509.91: record and reassess setup
+2026-10-29 12:10:00-04:00,two_losses,two losing trades: stop trading for the day
+2026-11-02 10:45:00-05:00,loss,losing trade -65.65: record and reassess setup
+2026-11-03 11:15:00-05:00,loss,losing trade -171.83: record and reassess setup
+2026-11-11 14:05:00-05:00,loss,losing trade -11.92: record and reassess setup
+2026-11-12 11:30:00-05:00,loss,losing trade -8.02: record and reassess setup
+2026-11-25 12:20:00-05:00,loss,losing trade -511.67: record and reassess setup
+2026-11-25 13:00:00-05:00,loss,losing trade -197.92: record and reassess setup
+2026-11-25 13:00:00-05:00,two_losses,two losing trades: stop trading for the day
+2026-11-27 12:05:00-05:00,loss,losing trade -401.58: record and reassess setup

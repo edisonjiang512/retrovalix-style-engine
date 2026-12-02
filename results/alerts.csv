@@ -1,0 +1,1975 @@
+time,ticker,rule,message,price,session,priority
+2026-10-07 09:35,SOXX,SOXX -0.5% vs prev close,-1.82% from previous close,192.9019,regular,default
+2026-10-07 09:35,SOXX,SOXX -1.0% vs prev close,-1.82% from previous close,192.9019,regular,default
+2026-10-07 09:40,SOXX,SOXX -2.0% vs prev close,-2.20% from previous close,192.1533,regular,default
+2026-10-07 09:40,SOXX,SOXX VWAP cross,crossed below VWAP 192.59,192.1533,regular,default
+2026-10-07 09:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.64x,192.1533,regular,default
+2026-10-07 09:55,SOXX,SOXX VWAP cross,crossed above VWAP 192.46,192.5117,regular,default
+2026-10-07 10:05,SOXX,SOXX VWAP cross,crossed below VWAP 192.46,192.077,regular,default
+2026-10-07 10:10,SOXX,SOXX VWAP cross,crossed above VWAP 192.46,192.56,regular,default
+2026-10-07 10:25,SOXX,SOXX opening-range breakout,above 30-min high 193.26,193.6247,regular,default
+2026-10-07 12:05,MU,Key semi 3% move,+3.10% from previous close,1077.99,regular,default
+2026-10-07 13:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.70x,193.625,regular,default
+2026-10-07 13:10,SOXX,SOXX RVOL > 2.0x,relative volume 4.33x,193.8917,regular,high
+2026-10-07 14:30,SOXX,SOXX RVOL > 1.5x,relative volume 3.78x,193.7766,regular,default
+2026-10-07 14:30,SOXX,SOXX RVOL > 2.0x,relative volume 3.78x,193.7766,regular,high
+2026-10-08 09:35,SOXX,SOXX -0.5% vs prev close,-1.52% from previous close,191.3267,regular,default
+2026-10-08 09:35,SOXX,SOXX -1.0% vs prev close,-1.52% from previous close,191.3267,regular,default
+2026-10-08 09:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.57x,191.3267,regular,default
+2026-10-08 09:45,SOXX,SOXX VWAP cross,crossed below VWAP 191.00,190.8317,regular,default
+2026-10-08 09:55,SOXX,SOXX -2.0% vs prev close,-2.46% from previous close,189.4933,regular,default
+2026-10-08 09:55,SOXX,SOXX 5-min move,-0.58% within five minutes,189.4933,regular,default
+2026-10-08 09:55,SOXL,SOXL 5-min move,-1.80% within five minutes,146.785,regular,high
+2026-10-08 09:55,INTC,Key semi 3% move,-3.94% from previous close,108.66,regular,default
+2026-10-08 10:05,SOXX,SOXX 5-min move,+0.51% within five minutes,190.715,regular,default
+2026-10-08 10:05,SOXL,SOXL 5-min move,+1.58% within five minutes,149.705,regular,high
+2026-10-08 10:10,SOXX,SOXX VWAP cross,crossed above VWAP 190.77,191.2333,regular,default
+2026-10-08 10:20,SOXX,SOXX opening-range breakout,above 30-min high 191.44,191.66,regular,default
+2026-10-08 10:30,SOXX,SOXX RVOL > 1.5x,relative volume 1.58x,192.8983,regular,default
+2026-10-08 11:10,SOXX,SOXX VWAP cross,crossed below VWAP 191.10,190.875,regular,default
+2026-10-08 11:20,SOXX,SOXX VWAP cross,crossed above VWAP 191.11,191.4283,regular,default
+2026-10-08 11:30,SOXX,SOXX RVOL > 1.5x,relative volume 1.58x,191.435,regular,default
+2026-10-08 11:40,SOXX,SOXX VWAP cross,crossed below VWAP 191.12,190.8917,regular,default
+2026-10-08 12:20,SOXX,SOXX VWAP cross,crossed above VWAP 191.12,191.34,regular,default
+2026-10-08 12:20,SOXX,SOXX RVOL > 1.5x,relative volume 3.75x,191.34,regular,default
+2026-10-08 12:20,SOXX,SOXX RVOL > 2.0x,relative volume 3.75x,191.34,regular,high
+2026-10-08 12:45,SOXX,SOXX VWAP cross,crossed below VWAP 191.14,191.0,regular,default
+2026-10-08 12:45,SOXX,SOXX RVOL > 1.5x,relative volume 3.36x,191.0,regular,default
+2026-10-08 12:45,SOXX,SOXX RVOL > 2.0x,relative volume 3.36x,191.0,regular,high
+2026-10-08 12:50,SOXX,SOXX 5-min move,-0.66% within five minutes,189.7383,regular,default
+2026-10-08 12:50,SOXL,SOXL 5-min move,-2.14% within five minutes,147.23,regular,high
+2026-10-08 12:50,QQQ,QQQ 1% vs prev close,-1.02% from previous close,749.98,regular,default
+2026-10-08 12:55,SOXX,SOXX 5-min move,-0.88% within five minutes,188.0663,regular,default
+2026-10-08 12:55,SOXX,SOXX opening-range breakdown,below 30-min low 189.35,188.0663,regular,default
+2026-10-08 12:55,SOXL,SOXL 5-min move,-2.72% within five minutes,143.22,regular,high
+2026-10-08 12:55,AMD,Key semi 3% move,-3.52% from previous close,623.145,regular,default
+2026-10-08 12:55,MU,Key semi 3% move,-3.78% from previous close,1046.885,regular,default
+2026-10-08 13:00,AVGO,Key semi 3% move,-3.06% from previous close,364.9999,regular,default
+2026-10-08 13:00,INTC,Research stock 5% move,-5.25% from previous close,107.1762,regular,default
+2026-10-08 13:05,TSM,Key semi 3% move,-3.26% from previous close,456.795,regular,default
+2026-10-08 13:20,SOXX,SOXX 5-min move,-0.73% within five minutes,186.4467,regular,default
+2026-10-08 13:20,SOXL,SOXL 5-min move,-2.29% within five minutes,139.305,regular,high
+2026-10-08 13:35,SOXX,SOXX 5-min move,+0.57% within five minutes,187.0167,regular,default
+2026-10-08 13:35,SOXL,SOXL 5-min move,+1.92% within five minutes,140.72,regular,high
+2026-10-08 14:10,NVDA,Key semi 3% move,-3.06% from previous close,230.215,regular,default
+2026-10-08 14:15,SOXX,SOXX RVOL > 2.0x,relative volume 4.14x,187.74,regular,high
+2026-10-08 15:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.62x,186.4567,regular,default
+2026-10-08 15:20,MU,Research stock 5% move,-5.02% from previous close,1033.4012,regular,default
+2026-10-08 15:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.87x,187.1333,regular,default
+2026-10-08 15:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.01x,186.88,regular,high
+2026-10-08 15:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.68x,186.86,regular,default
+2026-10-09 09:35,SOXX,SOXX +0.5% vs prev close,+0.84% from previous close,189.34,regular,default
+2026-10-09 09:45,SOXX,SOXX 5-min move,-1.01% within five minutes,187.52,regular,default
+2026-10-09 09:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.64x,187.52,regular,default
+2026-10-09 09:45,SOXL,SOXL 5-min move,-2.91% within five minutes,141.845,regular,high
+2026-10-09 09:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.12x,186.9533,regular,high
+2026-10-09 09:55,SOXX,SOXX -0.5% vs prev close,-0.60% from previous close,186.6267,regular,default
+2026-10-09 10:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.64x,186.6367,regular,default
+2026-10-09 11:30,SOXX,SOXX opening-range breakdown,below 30-min low 186.30,186.2067,regular,default
+2026-10-09 11:45,SOXX,SOXX RVOL > 1.5x,relative volume 2.09x,186.4233,regular,default
+2026-10-09 11:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.09x,186.4233,regular,high
+2026-10-09 12:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.57x,185.9733,regular,default
+2026-10-12 09:35,SOXX,SOXX -0.5% vs prev close,-2.22% from previous close,182.3267,regular,default
+2026-10-12 09:35,SOXX,SOXX -1.0% vs prev close,-2.22% from previous close,182.3267,regular,default
+2026-10-12 09:35,SOXX,SOXX -2.0% vs prev close,-2.22% from previous close,182.3267,regular,default
+2026-10-12 09:35,MU,Key semi 3% move,-4.72% from previous close,980.4,regular,default
+2026-10-12 09:40,SOXX,SOXX 5-min move,+0.70% within five minutes,183.6083,regular,default
+2026-10-12 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 182.98,183.6083,regular,default
+2026-10-12 09:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.25x,183.6083,regular,default
+2026-10-12 09:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.25x,183.6083,regular,high
+2026-10-12 09:40,SOXL,SOXL 5-min move,+2.06% within five minutes,132.68,regular,high
+2026-10-12 09:45,SOXX,SOXX 5-min move,-0.55% within five minutes,182.5933,regular,default
+2026-10-12 09:45,SOXX,SOXX VWAP cross,crossed below VWAP 182.94,182.5933,regular,default
+2026-10-12 09:45,SOXL,SOXL 5-min move,-1.54% within five minutes,130.64,regular,high
+2026-10-12 10:10,SOXX,SOXX opening-range breakdown,below 30-min low 182.01,181.4967,regular,default
+2026-10-12 10:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.95x,181.4967,regular,default
+2026-10-12 10:10,INTC,Key semi 3% move,-3.29% from previous close,101.255,regular,default
+2026-10-12 10:25,AMD,Key semi 3% move,-3.10% from previous close,589.27,regular,default
+2026-10-12 10:30,SOXX,SOXX RVOL > 1.5x,relative volume 2.39x,181.5267,regular,default
+2026-10-12 10:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.39x,181.5267,regular,high
+2026-10-12 10:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.75x,181.72,regular,default
+2026-10-12 11:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.63x,181.5968,regular,default
+2026-10-12 11:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.03x,181.5267,regular,high
+2026-10-12 11:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.63x,181.8408,regular,default
+2026-10-12 11:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.63x,181.8408,regular,high
+2026-10-12 11:55,SOXX,SOXX VWAP cross,crossed above VWAP 182.19,182.3268,regular,default
+2026-10-12 12:25,SOXX,SOXX VWAP cross,crossed below VWAP 182.21,182.205,regular,default
+2026-10-12 12:30,SOXX,SOXX VWAP cross,crossed above VWAP 182.21,182.2104,regular,default
+2026-10-12 12:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.52x,182.4917,regular,default
+2026-10-12 12:50,SOXX,SOXX VWAP cross,crossed below VWAP 182.21,182.0469,regular,default
+2026-10-12 12:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.62x,182.0417,regular,default
+2026-10-12 13:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.84x,181.6033,regular,default
+2026-10-12 14:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.88x,181.5867,regular,default
+2026-10-12 14:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.52x,181.5667,regular,default
+2026-10-12 15:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.63x,181.3133,regular,default
+2026-10-12 15:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.60x,181.4233,regular,default
+2026-10-12 15:25,SOXX,SOXX RVOL > 1.5x,relative volume 131.23x,181.4433,regular,default
+2026-10-12 15:25,SOXX,SOXX RVOL > 2.0x,relative volume 131.23x,181.4433,regular,high
+2026-10-12 15:35,SOXX,SOXX VWAP cross,crossed above VWAP 181.74,181.8933,regular,default
+2026-10-12 15:45,SOXX,SOXX VWAP cross,crossed below VWAP 181.74,181.74,regular,default
+2026-10-13 09:35,SOXX,SOXX -0.5% vs prev close,-2.59% from previous close,176.9167,regular,default
+2026-10-13 09:35,SOXX,SOXX -1.0% vs prev close,-2.59% from previous close,176.9167,regular,default
+2026-10-13 09:35,SOXX,SOXX -2.0% vs prev close,-2.59% from previous close,176.9167,regular,default
+2026-10-13 09:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.67x,176.9167,regular,default
+2026-10-13 09:35,AMD,Key semi 3% move,-3.19% from previous close,575.29,regular,default
+2026-10-13 09:35,MU,Key semi 3% move,-5.46% from previous close,935.0,regular,default
+2026-10-13 09:35,MU,Research stock 5% move,-5.46% from previous close,935.0,regular,default
+2026-10-13 09:40,SOXX,SOXX 5-min move,+0.86% within five minutes,178.4333,regular,default
+2026-10-13 09:40,SOXL,SOXL 5-min move,+2.69% within five minutes,121.595,regular,high
+2026-10-13 10:10,SOXX,SOXX opening-range breakout,above 30-min high 179.36,179.4183,regular,default
+2026-10-13 10:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.56x,178.9883,regular,default
+2026-10-13 10:30,SOXX,SOXX RVOL > 2.0x,relative volume 3.47x,178.4433,regular,high
+2026-10-13 10:55,SOXX,SOXX VWAP cross,crossed below VWAP 177.95,177.7633,regular,default
+2026-10-13 11:15,SOXX,SOXX VWAP cross,crossed above VWAP 177.95,178.0933,regular,default
+2026-10-13 11:20,SOXX,SOXX VWAP cross,crossed below VWAP 177.95,177.8217,regular,default
+2026-10-13 11:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.71x,177.5167,regular,default
+2026-10-13 11:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.93x,177.0646,regular,default
+2026-10-13 11:45,SOXX,SOXX RVOL > 2.0x,relative volume 3.37x,177.4733,regular,high
+2026-10-13 11:55,SOXX,SOXX VWAP cross,crossed above VWAP 177.86,177.98,regular,default
+2026-10-13 12:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.75x,178.5,regular,default
+2026-10-13 12:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.16x,178.8467,regular,high
+2026-10-13 12:25,SOXX,SOXX RVOL > 1.5x,relative volume 2.01x,179.78,regular,default
+2026-10-13 12:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.01x,179.78,regular,high
+2026-10-13 12:50,SOXX,SOXX RVOL > 2.0x,relative volume 3.94x,179.9933,regular,high
+2026-10-13 13:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.50x,179.48,regular,default
+2026-10-13 13:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.44x,179.34,regular,high
+2026-10-13 13:45,SOXX,SOXX RVOL > 2.0x,relative volume 3.61x,179.6967,regular,high
+2026-10-13 14:10,SOXX,SOXX RVOL > 2.0x,relative volume 6.48x,180.0092,regular,high
+2026-10-13 14:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.02x,179.9,regular,default
+2026-10-13 14:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.02x,179.9,regular,high
+2026-10-13 15:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.04x,179.6133,regular,high
+2026-10-13 15:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.56x,180.4867,regular,default
+2026-10-13 15:35,SOXX,SOXX RVOL > 2.0x,relative volume 3.53x,180.7567,regular,high
+2026-10-13 15:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.46x,180.5617,regular,high
+2026-10-14 09:35,SOXX,SOXX -0.5% vs prev close,-2.12% from previous close,177.45,regular,default
+2026-10-14 09:35,SOXX,SOXX -1.0% vs prev close,-2.12% from previous close,177.45,regular,default
+2026-10-14 09:35,SOXX,SOXX -2.0% vs prev close,-2.12% from previous close,177.45,regular,default
+2026-10-14 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 177.46,177.54,regular,default
+2026-10-14 09:40,AMD,Key semi 3% move,-3.27% from previous close,585.715,regular,default
+2026-10-14 09:45,SOXX,SOXX VWAP cross,crossed below VWAP 177.46,177.2767,regular,default
+2026-10-14 09:50,SOXX,SOXX VWAP cross,crossed above VWAP 177.48,177.79,regular,default
+2026-10-14 09:55,SOXX,SOXX VWAP cross,crossed below VWAP 177.46,177.1467,regular,default
+2026-10-14 10:00,SOXX,SOXX RVOL > 1.5x,relative volume 2.01x,176.3433,regular,default
+2026-10-14 10:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.01x,176.3433,regular,high
+2026-10-14 10:00,QQQ,QQQ 1% vs prev close,-1.01% from previous close,736.045,regular,default
+2026-10-14 10:30,SOXX,SOXX RVOL > 1.5x,relative volume 2.95x,176.5833,regular,default
+2026-10-14 10:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.95x,176.5833,regular,high
+2026-10-14 10:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.99x,176.7033,regular,default
+2026-10-14 10:45,SOXX,SOXX VWAP cross,crossed above VWAP 177.10,177.1867,regular,default
+2026-10-14 10:50,SOXX,SOXX VWAP cross,crossed below VWAP 177.11,177.0,regular,default
+2026-10-14 10:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.76x,177.0,regular,default
+2026-10-14 11:00,SOXX,SOXX VWAP cross,crossed above VWAP 177.10,177.1183,regular,default
+2026-10-14 11:05,SOXX,SOXX VWAP cross,crossed below VWAP 177.08,176.63,regular,default
+2026-10-14 11:10,SOXX,SOXX opening-range breakdown,below 30-min low 176.25,176.0167,regular,default
+2026-10-14 11:10,SOXX,SOXX RVOL > 1.5x,relative volume 2.29x,176.0167,regular,default
+2026-10-14 11:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.29x,176.0167,regular,high
+2026-10-14 11:40,SOXX,SOXX RVOL > 2.0x,relative volume 3.24x,174.91,regular,high
+2026-10-14 11:40,INTC,Key semi 3% move,-3.26% from previous close,99.454,regular,default
+2026-10-14 12:15,SOXX,SOXX RVOL > 2.0x,relative volume 4.14x,174.0867,regular,high
+2026-10-14 12:15,AMD,Research stock 5% move,-5.34% from previous close,573.2,regular,default
+2026-10-14 12:15,MU,Key semi 3% move,-3.26% from previous close,922.15,regular,default
+2026-10-14 12:25,NVDA,Key semi 3% move,-3.10% from previous close,221.445,regular,default
+2026-10-14 12:25,TSM,Key semi 3% move,-3.08% from previous close,431.43,regular,default
+2026-10-14 13:00,SOXX,SOXX RVOL > 1.5x,relative volume 2.31x,174.9433,regular,default
+2026-10-14 13:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.31x,174.9433,regular,high
+2026-10-14 13:30,SOXX,SOXX RVOL > 2.0x,relative volume 4.85x,173.7633,regular,high
+2026-10-14 13:30,AVGO,Key semi 3% move,-3.05% from previous close,346.4,regular,default
+2026-10-14 13:45,SOXX,SOXX RVOL > 2.0x,relative volume 5.13x,173.615,regular,high
+2026-10-14 14:05,SOXX,SOXX RVOL > 2.0x,relative volume 8.14x,173.4067,regular,high
+2026-10-14 14:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.05x,173.2167,regular,default
+2026-10-14 14:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.05x,173.2167,regular,high
+2026-10-14 15:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.37x,173.065,regular,high
+2026-10-14 15:25,SOXX,SOXX RVOL > 2.0x,relative volume 3.02x,173.7733,regular,high
+2026-10-14 15:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.49x,173.9333,regular,high
+2026-10-14 16:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.15x,173.1367,regular,high
+2026-10-15 09:35,SOXX,SOXX -0.5% vs prev close,-3.79% from previous close,166.57,regular,default
+2026-10-15 09:35,SOXX,SOXX -1.0% vs prev close,-3.79% from previous close,166.57,regular,default
+2026-10-15 09:35,SOXX,SOXX -2.0% vs prev close,-3.79% from previous close,166.57,regular,default
+2026-10-15 09:35,QQQ,QQQ 1% vs prev close,-1.52% from previous close,717.89,regular,default
+2026-10-15 09:35,NVDA,Key semi 3% move,-3.21% from previous close,214.2,regular,default
+2026-10-15 09:35,AMD,Key semi 3% move,-5.77% from previous close,537.875,regular,default
+2026-10-15 09:35,AMD,Research stock 5% move,-5.77% from previous close,537.875,regular,default
+2026-10-15 09:35,MU,Key semi 3% move,-5.49% from previous close,863.93,regular,default
+2026-10-15 09:35,MU,Research stock 5% move,-5.49% from previous close,863.93,regular,default
+2026-10-15 09:35,TSM,Key semi 3% move,-4.35% from previous close,411.29,regular,default
+2026-10-15 09:35,INTC,Key semi 3% move,-5.73% from previous close,92.495,regular,default
+2026-10-15 09:35,INTC,Research stock 5% move,-5.73% from previous close,92.495,regular,default
+2026-10-15 09:40,SOXX,SOXX 5-min move,+0.82% within five minutes,167.9367,regular,default
+2026-10-15 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 166.87,167.9367,regular,default
+2026-10-15 09:40,SOXL,SOXL 5-min move,+2.70% within five minutes,100.365,regular,high
+2026-10-15 09:50,SOXX,SOXX 5-min move,-0.96% within five minutes,166.92,regular,default
+2026-10-15 09:50,SOXX,SOXX VWAP cross,crossed below VWAP 167.14,166.92,regular,default
+2026-10-15 09:50,SOXL,SOXL 5-min move,-3.05% within five minutes,98.42,regular,high
+2026-10-15 09:55,SOXX,SOXX 5-min move,-0.86% within five minutes,165.48,regular,default
+2026-10-15 09:55,SOXL,SOXL 5-min move,-2.87% within five minutes,95.6,regular,high
+2026-10-15 09:55,AVGO,Key semi 3% move,-3.28% from previous close,334.88,regular,default
+2026-10-15 09:55,TSM,Research stock 5% move,-5.11% from previous close,408.02,regular,default
+2026-10-15 10:15,SOXX,SOXX RVOL > 2.0x,relative volume 3.04x,166.2533,regular,high
+2026-10-15 10:20,SOXX,SOXX VWAP cross,crossed above VWAP 166.90,167.0017,regular,default
+2026-10-15 10:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.80x,166.9621,regular,high
+2026-10-15 10:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.07x,167.0733,regular,high
+2026-10-15 10:45,SOXX,SOXX 5-min move,+0.72% within five minutes,168.7167,regular,default
+2026-10-15 10:45,SOXL,SOXL 5-min move,+2.31% within five minutes,101.81,regular,high
+2026-10-15 11:00,SOXX,SOXX 5-min move,+0.59% within five minutes,169.45,regular,default
+2026-10-15 11:00,SOXX,SOXX opening-range breakout,above 30-min high 169.06,169.45,regular,default
+2026-10-15 11:00,SOXL,SOXL 5-min move,+1.76% within five minutes,103.25,regular,high
+2026-10-15 12:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.39x,169.8133,regular,high
+2026-10-15 12:25,SOXX,SOXX RVOL > 1.5x,relative volume 2.60x,168.8767,regular,default
+2026-10-15 12:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.60x,168.8767,regular,high
+2026-10-15 13:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.71x,168.5733,regular,high
+2026-10-15 13:25,SOXX,SOXX RVOL > 1.5x,relative volume 3.04x,169.3033,regular,default
+2026-10-15 13:25,SOXX,SOXX RVOL > 2.0x,relative volume 3.04x,169.3033,regular,high
+2026-10-15 13:40,SOXX,SOXX RVOL > 1.5x,relative volume 6.14x,169.8433,regular,default
+2026-10-15 13:40,SOXX,SOXX RVOL > 2.0x,relative volume 6.14x,169.8433,regular,high
+2026-10-15 14:05,SOXX,SOXX RVOL > 1.5x,relative volume 2.39x,169.1633,regular,default
+2026-10-15 14:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.39x,169.1633,regular,high
+2026-10-15 14:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.52x,168.72,regular,high
+2026-10-15 14:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.16x,168.9,regular,high
+2026-10-16 09:35,SOXX,SOXX -0.5% vs prev close,-2.26% from previous close,167.69,regular,default
+2026-10-16 09:35,SOXX,SOXX -1.0% vs prev close,-2.26% from previous close,167.69,regular,default
+2026-10-16 09:35,SOXX,SOXX -2.0% vs prev close,-2.26% from previous close,167.69,regular,default
+2026-10-16 09:35,MU,Key semi 3% move,-3.23% from previous close,901.15,regular,default
+2026-10-16 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 167.97,168.4033,regular,default
+2026-10-16 09:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.97x,168.2633,regular,default
+2026-10-16 09:50,AMD,Key semi 3% move,-3.13% from previous close,544.6498,regular,default
+2026-10-16 09:55,SOXX,SOXX VWAP cross,crossed below VWAP 168.07,167.7867,regular,default
+2026-10-16 09:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.42x,167.7867,regular,high
+2026-10-16 10:05,SOXX,SOXX VWAP cross,crossed above VWAP 168.01,168.1433,regular,default
+2026-10-16 10:10,SOXX,SOXX VWAP cross,crossed below VWAP 168.00,167.8567,regular,default
+2026-10-16 10:15,SOXX,SOXX VWAP cross,crossed above VWAP 168.00,168.3267,regular,default
+2026-10-16 10:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.08x,168.09,regular,default
+2026-10-16 10:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.08x,168.09,regular,high
+2026-10-16 10:25,INTC,Key semi 3% move,-3.02% from previous close,92.49,regular,default
+2026-10-16 10:30,QQQ,QQQ 1% vs prev close,-1.04% from previous close,720.4399,regular,default
+2026-10-16 10:35,SOXX,SOXX 5-min move,+0.58% within five minutes,169.1583,regular,default
+2026-10-16 10:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.78x,169.1583,regular,default
+2026-10-16 10:35,SOXL,SOXL 5-min move,+1.76% within five minutes,102.585,regular,high
+2026-10-16 10:40,SOXX,SOXX opening-range breakout,above 30-min high 169.29,169.67,regular,default
+2026-10-16 10:55,SOXX,SOXX RVOL > 1.5x,relative volume 2.06x,168.6683,regular,default
+2026-10-16 10:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.06x,168.6683,regular,high
+2026-10-16 11:05,SOXX,SOXX 5-min move,-0.60% within five minutes,168.0533,regular,default
+2026-10-16 11:05,SOXX,SOXX VWAP cross,crossed below VWAP 168.23,168.0533,regular,default
+2026-10-16 11:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.56x,168.0533,regular,default
+2026-10-16 11:05,SOXL,SOXL 5-min move,-1.85% within five minutes,100.551,regular,high
+2026-10-16 11:10,SOXX,SOXX 5-min move,-0.55% within five minutes,167.1233,regular,default
+2026-10-16 11:10,SOXX,SOXX RVOL > 2.0x,relative volume 3.40x,167.1233,regular,high
+2026-10-16 11:10,SOXL,SOXL 5-min move,-1.74% within five minutes,98.8,regular,high
+2026-10-16 11:20,SOXX,SOXX RVOL > 1.5x,relative volume 8.40x,167.7067,regular,default
+2026-10-16 11:20,SOXX,SOXX RVOL > 2.0x,relative volume 8.40x,167.7067,regular,high
+2026-10-16 11:35,SOXX,SOXX VWAP cross,crossed above VWAP 168.10,168.2783,regular,default
+2026-10-16 11:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.23x,168.2783,regular,high
+2026-10-16 11:45,SOXX,SOXX VWAP cross,crossed below VWAP 168.10,168.0904,regular,default
+2026-10-16 11:50,SOXX,SOXX VWAP cross,crossed above VWAP 168.10,168.1367,regular,default
+2026-10-16 11:55,SOXX,SOXX VWAP cross,crossed below VWAP 168.09,167.6034,regular,default
+2026-10-16 12:10,AVGO,Key semi 3% move,-3.08% from previous close,333.71,regular,default
+2026-10-16 12:25,SOXX,SOXX VWAP cross,crossed above VWAP 168.05,168.1267,regular,default
+2026-10-16 12:35,SOXX,SOXX VWAP cross,crossed below VWAP 168.04,167.7667,regular,default
+2026-10-16 12:40,SOXX,SOXX VWAP cross,crossed above VWAP 168.05,168.2283,regular,default
+2026-10-16 12:50,SOXX,SOXX VWAP cross,crossed below VWAP 168.04,167.5867,regular,default
+2026-10-16 12:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.33x,167.5867,regular,high
+2026-10-16 13:05,SOXX,SOXX opening-range breakdown,below 30-min low 167.03,166.8867,regular,default
+2026-10-16 13:25,AMD,Research stock 5% move,-5.18% from previous close,533.085,regular,default
+2026-10-16 14:15,SOXX,SOXX RVOL > 2.0x,relative volume 11.74x,166.0067,regular,high
+2026-10-16 14:15,INTC,Research stock 5% move,-5.01% from previous close,90.595,regular,default
+2026-10-16 14:45,SOXX,SOXX RVOL > 2.0x,relative volume 4.12x,165.7433,regular,high
+2026-10-16 15:05,MU,Research stock 5% move,-5.08% from previous close,883.945,regular,default
+2026-10-16 15:15,SOXX,SOXX 5-min move,+0.57% within five minutes,165.7067,regular,default
+2026-10-16 15:15,SOXL,SOXL 5-min move,+1.87% within five minutes,96.078,regular,high
+2026-10-16 15:35,SOXX,SOXX 5-min move,-0.52% within five minutes,165.13,regular,default
+2026-10-16 15:35,SOXL,SOXL 5-min move,-1.69% within five minutes,95.015,regular,high
+2026-10-16 16:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.34x,164.38,regular,high
+2026-10-19 09:35,SOXX,SOXX +0.5% vs prev close,+3.31% from previous close,169.9108,regular,default
+2026-10-19 09:35,SOXX,SOXX +1.0% vs prev close,+3.31% from previous close,169.9108,regular,default
+2026-10-19 09:35,SOXX,SOXX +2.0% vs prev close,+3.31% from previous close,169.9108,regular,default
+2026-10-19 09:35,QQQ,QQQ 1% vs prev close,+1.36% from previous close,719.47,regular,default
+2026-10-19 09:35,AMD,Key semi 3% move,+3.90% from previous close,549.3499,regular,default
+2026-10-19 09:35,MU,Key semi 3% move,+3.71% from previous close,911.4427,regular,default
+2026-10-19 09:35,INTC,Key semi 3% move,+5.56% from previous close,94.85,regular,default
+2026-10-19 09:35,INTC,Research stock 5% move,+5.56% from previous close,94.85,regular,default
+2026-10-19 09:40,SOXX,SOXX VWAP cross,crossed below VWAP 169.85,169.4942,regular,default
+2026-10-19 09:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.51x,169.4833,regular,default
+2026-10-19 10:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.91x,168.38,regular,default
+2026-10-19 10:05,SOXX,SOXX 5-min move,-0.52% within five minutes,167.5,regular,default
+2026-10-19 10:05,SOXX,SOXX opening-range breakdown,below 30-min low 167.97,167.5,regular,default
+2026-10-19 10:05,SOXL,SOXL 5-min move,-1.51% within five minutes,98.9479,regular,high
+2026-10-19 10:25,SOXX,SOXX RVOL > 1.5x,relative volume 34.59x,169.2409,regular,default
+2026-10-19 10:25,SOXX,SOXX RVOL > 2.0x,relative volume 34.59x,169.2409,regular,high
+2026-10-19 11:05,SOXX,SOXX VWAP cross,crossed above VWAP 169.25,169.4533,regular,default
+2026-10-19 11:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.54x,169.4533,regular,default
+2026-10-19 11:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.56x,169.87,regular,high
+2026-10-19 11:10,TSM,Key semi 3% move,+3.14% from previous close,425.56,regular,default
+2026-10-19 11:20,MU,Research stock 5% move,+5.03% from previous close,923.026,regular,default
+2026-10-19 11:25,SOXX,SOXX opening-range breakout,above 30-min high 170.43,170.77,regular,default
+2026-10-19 11:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.46x,170.77,regular,high
+2026-10-19 11:25,AVGO,Key semi 3% move,+3.08% from previous close,338.875,regular,default
+2026-10-19 11:40,SOXX,SOXX RVOL > 1.5x,relative volume 3.36x,170.955,regular,default
+2026-10-19 11:40,SOXX,SOXX RVOL > 2.0x,relative volume 3.36x,170.955,regular,high
+2026-10-19 11:55,SOXX,SOXX RVOL > 2.0x,relative volume 5.85x,170.4833,regular,high
+2026-10-19 12:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.76x,170.0183,regular,high
+2026-10-19 12:30,SOXX,SOXX RVOL > 1.5x,relative volume 2.91x,169.5399,regular,default
+2026-10-19 12:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.91x,169.5399,regular,high
+2026-10-19 12:35,SOXX,SOXX VWAP cross,crossed below VWAP 169.49,169.4367,regular,default
+2026-10-19 12:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.51x,168.6383,regular,default
+2026-10-19 13:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.55x,168.5333,regular,default
+2026-10-19 13:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.73x,168.26,regular,default
+2026-10-19 13:40,SOXX,SOXX RVOL > 2.0x,relative volume 3.27x,167.91,regular,high
+2026-10-19 14:00,SOXX,SOXX RVOL > 2.0x,relative volume 3.26x,167.7933,regular,high
+2026-10-19 14:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.58x,167.5133,regular,default
+2026-10-19 15:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.92x,167.7917,regular,default
+2026-10-19 15:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.60x,167.506,regular,default
+2026-10-19 15:25,SOXX,SOXX RVOL > 1.5x,relative volume 3.70x,168.9542,regular,default
+2026-10-19 15:25,SOXX,SOXX RVOL > 2.0x,relative volume 3.70x,168.9542,regular,high
+2026-10-19 15:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.03x,169.0,regular,default
+2026-10-19 15:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.03x,169.0,regular,high
+2026-10-19 15:55,SOXX,SOXX 5-min move,-0.56% within five minutes,167.6883,regular,default
+2026-10-19 15:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.88x,167.6883,regular,default
+2026-10-19 15:55,SOXL,SOXL 5-min move,-1.64% within five minutes,99.195,regular,high
+2026-10-20 09:35,SOXX,SOXX -0.5% vs prev close,-1.70% from previous close,164.46,regular,default
+2026-10-20 09:35,SOXX,SOXX -1.0% vs prev close,-1.70% from previous close,164.46,regular,default
+2026-10-20 09:45,SOXX,SOXX -2.0% vs prev close,-2.37% from previous close,163.3467,regular,default
+2026-10-20 09:45,SOXX,SOXX 5-min move,-0.74% within five minutes,163.3467,regular,default
+2026-10-20 09:45,SOXX,SOXX RVOL > 1.5x,relative volume 3.39x,163.3467,regular,default
+2026-10-20 09:45,SOXX,SOXX RVOL > 2.0x,relative volume 3.39x,163.3467,regular,high
+2026-10-20 09:45,SOXL,SOXL 5-min move,-2.22% within five minutes,91.57,regular,high
+2026-10-20 09:45,QQQ,QQQ 1% vs prev close,-1.07% from previous close,710.7,regular,default
+2026-10-20 09:45,INTC,Key semi 3% move,-3.46% from previous close,88.85,regular,default
+2026-10-20 09:50,SOXX,SOXX 5-min move,+0.72% within five minutes,164.5217,regular,default
+2026-10-20 09:50,SOXX,SOXX VWAP cross,crossed above VWAP 164.30,164.5217,regular,default
+2026-10-20 09:50,SOXL,SOXL 5-min move,+2.28% within five minutes,93.66,regular,high
+2026-10-20 09:55,SOXX,SOXX RVOL > 2.0x,relative volume 3.56x,164.9733,regular,high
+2026-10-20 10:00,SOXX,SOXX 5-min move,+0.64% within five minutes,166.0233,regular,default
+2026-10-20 10:00,SOXL,SOXL 5-min move,+1.92% within five minutes,96.14,regular,high
+2026-10-20 10:05,SOXX,SOXX opening-range breakout,above 30-min high 166.24,166.335,regular,default
+2026-10-20 10:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.91x,167.6783,regular,default
+2026-10-20 10:30,SOXX,SOXX +0.5% vs prev close,+1.07% from previous close,169.0933,regular,default
+2026-10-20 10:30,SOXX,SOXX +1.0% vs prev close,+1.07% from previous close,169.0933,regular,default
+2026-10-20 10:30,SOXX,SOXX 5-min move,+0.66% within five minutes,169.0933,regular,default
+2026-10-20 10:30,SOXX,SOXX RVOL > 2.0x,relative volume 3.13x,169.0933,regular,high
+2026-10-20 10:30,SOXL,SOXL 5-min move,+2.00% within five minutes,101.73,regular,high
+2026-10-20 11:00,SOXX,SOXX RVOL > 1.5x,relative volume 2.47x,169.3233,regular,default
+2026-10-20 11:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.47x,169.3233,regular,high
+2026-10-20 11:15,SOXX,SOXX 5-min move,-0.63% within five minutes,167.9417,regular,default
+2026-10-20 11:15,SOXX,SOXX RVOL > 1.5x,relative volume 2.68x,167.9417,regular,default
+2026-10-20 11:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.68x,167.9417,regular,high
+2026-10-20 11:15,SOXL,SOXL 5-min move,-1.94% within five minutes,99.6313,regular,high
+2026-10-20 11:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.09x,168.045,regular,default
+2026-10-20 11:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.09x,168.045,regular,high
+2026-10-20 12:00,SOXX,SOXX RVOL > 2.0x,relative volume 3.07x,168.6783,regular,high
+2026-10-20 12:30,SOXX,SOXX RVOL > 1.5x,relative volume 5.38x,168.28,regular,default
+2026-10-20 12:30,SOXX,SOXX RVOL > 2.0x,relative volume 5.38x,168.28,regular,high
+2026-10-20 13:05,SOXX,SOXX RVOL > 1.5x,relative volume 2.30x,167.5783,regular,default
+2026-10-20 13:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.30x,167.5783,regular,high
+2026-10-20 13:30,SOXX,SOXX RVOL > 1.5x,relative volume 1.86x,167.84,regular,default
+2026-10-20 13:55,SOXX,SOXX RVOL > 1.5x,relative volume 2.72x,168.345,regular,default
+2026-10-20 13:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.72x,168.345,regular,high
+2026-10-20 14:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.55x,167.8517,regular,default
+2026-10-20 14:35,SOXX,SOXX RVOL > 1.5x,relative volume 3.05x,167.6367,regular,default
+2026-10-20 14:35,SOXX,SOXX RVOL > 2.0x,relative volume 3.05x,167.6367,regular,high
+2026-10-20 14:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.24x,167.6833,regular,high
+2026-10-20 15:25,SOXX,SOXX RVOL > 1.5x,relative volume 2.43x,167.57,regular,default
+2026-10-20 15:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.43x,167.57,regular,high
+2026-10-20 16:00,SOXX,SOXX VWAP cross,crossed below VWAP 167.13,166.7467,regular,default
+2026-10-21 09:35,SOXX,SOXX +0.5% vs prev close,+2.01% from previous close,170.0183,regular,default
+2026-10-21 09:35,SOXX,SOXX +1.0% vs prev close,+2.01% from previous close,170.0183,regular,default
+2026-10-21 09:35,SOXX,SOXX +2.0% vs prev close,+2.01% from previous close,170.0183,regular,default
+2026-10-21 09:35,AMD,Key semi 3% move,+3.46% from previous close,553.2523,regular,default
+2026-10-21 09:45,SOXX,SOXX 5-min move,-0.62% within five minutes,168.4,regular,default
+2026-10-21 09:45,SOXX,SOXX RVOL > 1.5x,relative volume 2.12x,168.4,regular,default
+2026-10-21 09:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.12x,168.4,regular,high
+2026-10-21 09:45,SOXL,SOXL 5-min move,-1.76% within five minutes,100.47,regular,high
+2026-10-21 10:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.64x,168.8667,regular,default
+2026-10-21 10:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.54x,168.7033,regular,default
+2026-10-21 10:35,SOXX,SOXX VWAP cross,crossed above VWAP 169.14,169.3,regular,default
+2026-10-21 10:40,SOXX,SOXX VWAP cross,crossed below VWAP 169.13,168.6,regular,default
+2026-10-21 10:50,SOXX,SOXX VWAP cross,crossed above VWAP 169.13,169.3567,regular,default
+2026-10-21 10:55,SOXX,SOXX VWAP cross,crossed below VWAP 169.13,169.0467,regular,default
+2026-10-21 11:10,SOXX,SOXX VWAP cross,crossed above VWAP 169.12,169.1467,regular,default
+2026-10-21 11:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.61x,169.3267,regular,default
+2026-10-21 11:20,SOXX,SOXX VWAP cross,crossed below VWAP 169.13,169.0033,regular,default
+2026-10-21 11:30,SOXX,SOXX VWAP cross,crossed above VWAP 169.13,169.1833,regular,default
+2026-10-21 11:35,QQQ,QQQ 1% vs prev close,+1.04% from previous close,725.11,regular,default
+2026-10-21 11:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.15x,170.375,regular,default
+2026-10-21 11:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.15x,170.375,regular,high
+2026-10-21 12:00,SOXX,SOXX RVOL > 1.5x,relative volume 4.81x,170.4383,regular,default
+2026-10-21 12:00,SOXX,SOXX RVOL > 2.0x,relative volume 4.81x,170.4383,regular,high
+2026-10-21 12:40,SOXX,SOXX 5-min move,+0.69% within five minutes,170.6667,regular,default
+2026-10-21 12:40,SOXX,SOXX opening-range breakout,above 30-min high 170.63,170.6667,regular,default
+2026-10-21 12:40,SOXX,SOXX RVOL > 1.5x,relative volume 6.35x,170.6667,regular,default
+2026-10-21 12:40,SOXX,SOXX RVOL > 2.0x,relative volume 6.35x,170.6667,regular,high
+2026-10-21 12:40,SOXL,SOXL 5-min move,+2.01% within five minutes,104.4,regular,high
+2026-10-21 13:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.89x,170.3417,regular,default
+2026-10-21 13:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.23x,170.64,regular,high
+2026-10-21 13:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.83x,170.9433,regular,high
+2026-10-21 14:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.86x,170.4467,regular,default
+2026-10-21 14:50,SOXX,SOXX RVOL > 1.5x,relative volume 6.27x,170.22,regular,default
+2026-10-21 14:50,SOXX,SOXX RVOL > 2.0x,relative volume 6.27x,170.22,regular,high
+2026-10-21 15:00,SOXX,SOXX VWAP cross,crossed below VWAP 169.70,169.6267,regular,default
+2026-10-21 15:05,SOXX,SOXX RVOL > 1.5x,relative volume 2.29x,169.3633,regular,default
+2026-10-21 15:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.29x,169.3633,regular,high
+2026-10-21 15:20,SOXX,SOXX VWAP cross,crossed above VWAP 169.69,169.9733,regular,default
+2026-10-21 15:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.83x,169.9733,regular,default
+2026-10-21 15:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.83x,169.9733,regular,high
+2026-10-22 09:35,SOXX,SOXX -0.5% vs prev close,-4.04% from previous close,163.25,regular,default
+2026-10-22 09:35,SOXX,SOXX -1.0% vs prev close,-4.04% from previous close,163.25,regular,default
+2026-10-22 09:35,SOXX,SOXX -2.0% vs prev close,-4.04% from previous close,163.25,regular,default
+2026-10-22 09:35,SOXX,SOXX RVOL > 1.5x,relative volume 2.15x,163.25,regular,default
+2026-10-22 09:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.15x,163.25,regular,high
+2026-10-22 09:35,QQQ,QQQ 1% vs prev close,-1.52% from previous close,714.177,regular,default
+2026-10-22 09:35,AMD,Key semi 3% move,-5.26% from previous close,523.62,regular,default
+2026-10-22 09:35,AMD,Research stock 5% move,-5.26% from previous close,523.62,regular,default
+2026-10-22 09:35,INTC,Key semi 3% move,-5.16% from previous close,88.165,regular,default
+2026-10-22 09:35,INTC,Research stock 5% move,-5.16% from previous close,88.165,regular,default
+2026-10-22 09:45,SOXX,SOXX VWAP cross,crossed below VWAP 163.12,163.115,regular,default
+2026-10-22 09:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.01x,163.115,regular,high
+2026-10-22 09:50,SOXX,SOXX VWAP cross,crossed above VWAP 163.10,163.245,regular,default
+2026-10-22 09:50,TSM,Key semi 3% move,-3.07% from previous close,418.61,regular,default
+2026-10-22 10:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.60x,163.2667,regular,default
+2026-10-22 10:10,SOXL,SOXL 5-min move,-1.59% within five minutes,90.8808,regular,high
+2026-10-22 10:15,SOXX,SOXX VWAP cross,crossed below VWAP 163.24,162.71,regular,default
+2026-10-22 10:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.93x,162.8783,regular,default
+2026-10-22 10:25,SOXX,SOXX opening-range breakdown,below 30-min low 162.43,162.1867,regular,default
+2026-10-22 10:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.84x,162.1867,regular,high
+2026-10-22 10:30,NVDA,Key semi 3% move,-3.10% from previous close,215.095,regular,default
+2026-10-22 10:30,AVGO,Key semi 3% move,-3.19% from previous close,327.035,regular,default
+2026-10-22 10:35,MU,Key semi 3% move,-3.42% from previous close,882.42,regular,default
+2026-10-22 11:20,SOXX,SOXX 5-min move,+0.54% within five minutes,160.2133,regular,default
+2026-10-22 11:20,SOXL,SOXL 5-min move,+1.80% within five minutes,85.2774,regular,high
+2026-10-22 11:30,SOXL,SOXL 5-min move,-1.61% within five minutes,84.92,regular,high
+2026-10-22 11:45,SOXX,SOXX RVOL > 2.0x,relative volume 3.90x,159.8367,regular,high
+2026-10-22 11:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.38x,160.1233,regular,high
+2026-10-22 12:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.69x,160.96,regular,default
+2026-10-22 12:30,SOXX,SOXX RVOL > 1.5x,relative volume 3.26x,160.5967,regular,default
+2026-10-22 12:30,SOXX,SOXX RVOL > 2.0x,relative volume 3.26x,160.5967,regular,high
+2026-10-22 12:30,MU,Research stock 5% move,-5.18% from previous close,866.3506,regular,default
+2026-10-22 12:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.83x,160.0267,regular,default
+2026-10-22 12:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.83x,160.0267,regular,high
+2026-10-22 13:20,SOXX,SOXX RVOL > 2.0x,relative volume 3.01x,159.6467,regular,high
+2026-10-22 13:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.19x,159.9167,regular,default
+2026-10-22 13:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.19x,159.9167,regular,high
+2026-10-22 13:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.90x,159.5433,regular,high
+2026-10-22 14:35,SOXX,SOXX RVOL > 1.5x,relative volume 3.97x,159.01,regular,default
+2026-10-22 14:35,SOXX,SOXX RVOL > 2.0x,relative volume 3.97x,159.01,regular,high
+2026-10-22 15:35,SOXX,SOXX 5-min move,-0.68% within five minutes,158.1717,regular,default
+2026-10-22 15:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.39x,158.1717,regular,high
+2026-10-22 15:35,SOXL,SOXL 5-min move,-2.35% within five minutes,81.5799,regular,high
+2026-10-22 15:45,SOXX,SOXX RVOL > 1.5x,relative volume 2.39x,157.7167,regular,default
+2026-10-22 15:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.39x,157.7167,regular,high
+2026-10-22 15:55,SOXX,SOXX 5-min move,+0.73% within five minutes,158.8083,regular,default
+2026-10-22 15:55,SOXL,SOXL 5-min move,+2.59% within five minutes,82.74,regular,high
+2026-10-23 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 158.55,158.9494,regular,default
+2026-10-23 09:45,SOXX,SOXX +0.5% vs prev close,+0.80% from previous close,159.83,regular,default
+2026-10-23 09:45,SOXX,SOXX 5-min move,+0.55% within five minutes,159.83,regular,default
+2026-10-23 09:45,SOXL,SOXL 5-min move,+1.82% within five minutes,84.18,regular,high
+2026-10-23 09:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.13x,159.8533,regular,default
+2026-10-23 09:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.13x,159.8533,regular,high
+2026-10-23 10:00,MU,Key semi 3% move,+3.35% from previous close,885.225,regular,default
+2026-10-23 10:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.90x,159.0967,regular,default
+2026-10-23 10:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.90x,159.0967,regular,high
+2026-10-23 10:40,SOXX,SOXX +1.0% vs prev close,+1.44% from previous close,160.8467,regular,default
+2026-10-23 10:40,SOXX,SOXX 5-min move,+0.61% within five minutes,160.8467,regular,default
+2026-10-23 10:40,SOXX,SOXX opening-range breakout,above 30-min high 160.43,160.8467,regular,default
+2026-10-23 10:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.90x,160.8467,regular,default
+2026-10-23 10:40,SOXL,SOXL 5-min move,+1.68% within five minutes,85.5902,regular,high
+2026-10-23 10:45,SOXX,SOXX RVOL > 2.0x,relative volume 4.01x,161.38,regular,high
+2026-10-23 10:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.57x,161.2833,regular,high
+2026-10-23 11:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.61x,160.84,regular,default
+2026-10-23 12:25,SOXX,SOXX RVOL > 1.5x,relative volume 2.09x,160.3433,regular,default
+2026-10-23 12:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.09x,160.3433,regular,high
+2026-10-23 12:55,SOXX,SOXX RVOL > 1.5x,relative volume 4.27x,160.0333,regular,default
+2026-10-23 12:55,SOXX,SOXX RVOL > 2.0x,relative volume 4.27x,160.0333,regular,high
+2026-10-23 13:10,SOXX,SOXX RVOL > 1.5x,relative volume 2.03x,159.9117,regular,default
+2026-10-23 13:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.03x,159.9117,regular,high
+2026-10-23 13:20,SOXX,SOXX RVOL > 2.0x,relative volume 3.54x,160.0067,regular,high
+2026-10-23 13:25,SOXX,SOXX VWAP cross,crossed below VWAP 159.81,159.6633,regular,default
+2026-10-23 13:40,SOXX,SOXX VWAP cross,crossed above VWAP 159.80,159.8633,regular,default
+2026-10-23 14:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.54x,160.3208,regular,default
+2026-10-23 14:55,SOXX,SOXX RVOL > 1.5x,relative volume 2.82x,160.2833,regular,default
+2026-10-23 14:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.82x,160.2833,regular,high
+2026-10-23 15:05,SOXX,SOXX VWAP cross,crossed below VWAP 159.83,159.7517,regular,default
+2026-10-23 15:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.97x,159.7633,regular,default
+2026-10-26 09:35,SOXX,SOXX +0.5% vs prev close,+1.23% from previous close,161.36,regular,default
+2026-10-26 09:35,SOXX,SOXX +1.0% vs prev close,+1.23% from previous close,161.36,regular,default
+2026-10-26 09:40,SOXX,SOXX 5-min move,+0.53% within five minutes,162.22,regular,default
+2026-10-26 09:40,SOXL,SOXL 5-min move,+1.56% within five minutes,87.81,regular,high
+2026-10-26 09:40,MU,Key semi 3% move,+3.08% from previous close,904.605,regular,default
+2026-10-26 09:45,SOXX,SOXX 5-min move,-0.54% within five minutes,161.3417,regular,default
+2026-10-26 09:45,SOXL,SOXL 5-min move,-1.55% within five minutes,86.4495,regular,high
+2026-10-26 09:50,SOXX,SOXX 5-min move,+0.51% within five minutes,162.1567,regular,default
+2026-10-26 10:00,SOXX,SOXX 5-min move,-0.75% within five minutes,160.7622,regular,default
+2026-10-26 10:00,SOXX,SOXX VWAP cross,crossed below VWAP 161.35,160.7622,regular,default
+2026-10-26 10:00,SOXL,SOXL 5-min move,-2.20% within five minutes,85.505,regular,high
+2026-10-26 10:20,SOXX,SOXX VWAP cross,crossed above VWAP 161.26,161.6633,regular,default
+2026-10-26 10:25,SOXX,SOXX VWAP cross,crossed below VWAP 161.26,161.1,regular,default
+2026-10-26 10:40,SOXX,SOXX 5-min move,+0.55% within five minutes,161.6467,regular,default
+2026-10-26 10:40,SOXX,SOXX VWAP cross,crossed above VWAP 161.25,161.6467,regular,default
+2026-10-26 10:40,SOXL,SOXL 5-min move,+1.55% within five minutes,86.91,regular,high
+2026-10-26 10:50,SOXX,SOXX +2.0% vs prev close,+2.26% from previous close,162.9967,regular,default
+2026-10-26 10:50,SOXX,SOXX 5-min move,+0.71% within five minutes,162.9967,regular,default
+2026-10-26 10:50,SOXX,SOXX opening-range breakout,above 30-min high 162.38,162.9967,regular,default
+2026-10-26 10:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.60x,162.9967,regular,default
+2026-10-26 10:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.60x,162.9967,regular,high
+2026-10-26 10:50,SOXL,SOXL 5-min move,+2.06% within five minutes,88.98,regular,high
+2026-10-26 10:50,QQQ,QQQ 1% vs prev close,+1.27% from previous close,713.33,regular,default
+2026-10-26 11:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.76x,163.58,regular,high
+2026-10-26 11:05,NVDA,Key semi 3% move,+3.14% from previous close,217.575,regular,default
+2026-10-26 11:10,INTC,Key semi 3% move,+3.66% from previous close,90.14,regular,default
+2026-10-26 11:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.74x,165.0617,regular,high
+2026-10-26 11:25,AVGO,Key semi 3% move,+3.13% from previous close,331.735,regular,default
+2026-10-26 11:50,SOXX,SOXX RVOL > 1.5x,relative volume 3.16x,164.41,regular,default
+2026-10-26 11:50,SOXX,SOXX RVOL > 2.0x,relative volume 3.16x,164.41,regular,high
+2026-10-26 12:15,SOXX,SOXX RVOL > 1.5x,relative volume 2.48x,164.1767,regular,default
+2026-10-26 12:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.48x,164.1767,regular,high
+2026-10-26 12:45,SOXX,SOXX RVOL > 1.5x,relative volume 3.54x,163.73,regular,default
+2026-10-26 12:45,SOXX,SOXX RVOL > 2.0x,relative volume 3.54x,163.73,regular,high
+2026-10-26 13:00,INTC,Research stock 5% move,+5.04% from previous close,91.345,regular,default
+2026-10-26 13:05,SOXX,SOXX RVOL > 1.5x,relative volume 2.22x,164.72,regular,default
+2026-10-26 13:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.22x,164.72,regular,high
+2026-10-26 13:15,SOXX,SOXX RVOL > 1.5x,relative volume 2.16x,165.1933,regular,default
+2026-10-26 13:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.16x,165.1933,regular,high
+2026-10-26 13:20,AMD,Key semi 3% move,+3.11% from previous close,532.84,regular,default
+2026-10-26 13:35,SOXX,SOXX RVOL > 1.5x,relative volume 2.35x,165.0067,regular,default
+2026-10-26 13:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.35x,165.0067,regular,high
+2026-10-26 13:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.89x,165.29,regular,default
+2026-10-26 14:00,SOXX,SOXX RVOL > 2.0x,relative volume 3.05x,165.5017,regular,high
+2026-10-26 14:15,SOXX,SOXX RVOL > 1.5x,relative volume 2.62x,165.4133,regular,default
+2026-10-26 14:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.62x,165.4133,regular,high
+2026-10-26 14:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.86x,165.14,regular,default
+2026-10-26 14:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.68x,165.24,regular,default
+2026-10-26 15:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.58x,164.9167,regular,default
+2026-10-27 09:35,SOXX,SOXX +0.5% vs prev close,+1.83% from previous close,166.94,regular,default
+2026-10-27 09:35,SOXX,SOXX +1.0% vs prev close,+1.83% from previous close,166.94,regular,default
+2026-10-27 09:35,AVGO,Key semi 3% move,+3.63% from previous close,341.13,regular,default
+2026-10-27 09:35,INTC,Key semi 3% move,+3.06% from previous close,93.24,regular,default
+2026-10-27 09:40,SOXX,SOXX +2.0% vs prev close,+2.46% from previous close,167.98,regular,default
+2026-10-27 09:40,SOXX,SOXX 5-min move,+0.62% within five minutes,167.98,regular,default
+2026-10-27 09:40,SOXL,SOXL 5-min move,+1.85% within five minutes,97.12,regular,high
+2026-10-27 09:40,AMD,Key semi 3% move,+4.09% from previous close,553.01,regular,default
+2026-10-27 09:50,SOXX,SOXX 5-min move,-0.50% within five minutes,167.2733,regular,default
+2026-10-27 10:05,SOXX,SOXX VWAP cross,crossed below VWAP 167.21,167.175,regular,default
+2026-10-27 10:30,SOXX,SOXX VWAP cross,crossed above VWAP 167.14,167.5267,regular,default
+2026-10-27 10:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.54x,167.7783,regular,default
+2026-10-27 10:45,SOXX,SOXX RVOL > 1.5x,relative volume 2.32x,167.2167,regular,default
+2026-10-27 10:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.32x,167.2167,regular,high
+2026-10-27 10:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.23x,168.0367,regular,high
+2026-10-27 11:05,SOXX,SOXX RVOL > 1.5x,relative volume 2.01x,168.1367,regular,default
+2026-10-27 11:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.01x,168.1367,regular,high
+2026-10-27 11:15,SOXX,SOXX opening-range breakout,above 30-min high 168.50,168.685,regular,default
+2026-10-27 11:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.55x,168.685,regular,default
+2026-10-27 11:15,QQQ,QQQ 1% vs prev close,+1.04% from previous close,719.6301,regular,default
+2026-10-27 11:45,AMD,Research stock 5% move,+5.24% from previous close,559.105,regular,default
+2026-10-27 11:45,TSM,Key semi 3% move,+3.02% from previous close,437.1875,regular,default
+2026-10-27 11:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.38x,169.3933,regular,default
+2026-10-27 11:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.38x,169.3933,regular,high
+2026-10-27 12:00,MU,Key semi 3% move,+3.07% from previous close,931.4099,regular,default
+2026-10-27 12:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.48x,169.9133,regular,high
+2026-10-27 12:15,SOXX,SOXX RVOL > 1.5x,relative volume 2.81x,169.5533,regular,default
+2026-10-27 12:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.81x,169.5533,regular,high
+2026-10-27 12:25,SOXX,SOXX RVOL > 2.0x,relative volume 3.28x,169.9198,regular,high
+2026-10-27 12:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.70x,169.3467,regular,default
+2026-10-27 12:50,SOXX,SOXX RVOL > 2.0x,relative volume 3.53x,169.2467,regular,high
+2026-10-27 13:00,SOXX,SOXX RVOL > 1.5x,relative volume 2.44x,169.9133,regular,default
+2026-10-27 13:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.44x,169.9133,regular,high
+2026-10-27 13:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.12x,170.0217,regular,default
+2026-10-27 13:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.12x,170.0217,regular,high
+2026-10-27 14:00,SOXX,SOXX RVOL > 1.5x,relative volume 3.63x,169.84,regular,default
+2026-10-27 14:00,SOXX,SOXX RVOL > 2.0x,relative volume 3.63x,169.84,regular,high
+2026-10-27 14:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.98x,169.9867,regular,default
+2026-10-27 14:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.60x,169.845,regular,default
+2026-10-27 14:55,SOXX,SOXX RVOL > 2.0x,relative volume 3.25x,169.9833,regular,high
+2026-10-27 15:45,SOXX,SOXX RVOL > 1.5x,relative volume 2.73x,170.85,regular,default
+2026-10-27 15:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.73x,170.85,regular,high
+2026-10-27 15:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.84x,170.085,regular,default
+2026-10-28 09:35,SOXX,SOXX +0.5% vs prev close,+1.09% from previous close,172.2067,regular,default
+2026-10-28 09:35,SOXX,SOXX +1.0% vs prev close,+1.09% from previous close,172.2067,regular,default
+2026-10-28 09:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.60x,172.2067,regular,default
+2026-10-28 09:35,MU,Key semi 3% move,+5.12% from previous close,976.35,regular,default
+2026-10-28 09:35,MU,Research stock 5% move,+5.12% from previous close,976.35,regular,default
+2026-10-28 09:50,SOXX,SOXX 5-min move,-0.85% within five minutes,170.6567,regular,default
+2026-10-28 09:50,SOXX,SOXX VWAP cross,crossed below VWAP 171.86,170.6567,regular,default
+2026-10-28 09:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.84x,170.6567,regular,default
+2026-10-28 09:50,SOXL,SOXL 5-min move,-2.43% within five minutes,101.56,regular,high
+2026-10-28 09:55,SOXL,SOXL 5-min move,+1.54% within five minutes,103.12,regular,high
+2026-10-28 10:00,SOXX,SOXX VWAP cross,crossed above VWAP 171.83,172.1234,regular,default
+2026-10-28 10:05,SOXX,SOXX opening-range breakout,above 30-min high 172.48,172.5083,regular,default
+2026-10-28 10:10,SOXX,SOXX VWAP cross,crossed below VWAP 171.85,171.8433,regular,default
+2026-10-28 10:20,SOXX,SOXX VWAP cross,crossed above VWAP 171.84,171.9902,regular,default
+2026-10-28 10:35,SOXX,SOXX VWAP cross,crossed below VWAP 171.85,171.74,regular,default
+2026-10-28 10:55,SOXX,SOXX RVOL > 1.5x,relative volume 3.54x,171.29,regular,default
+2026-10-28 10:55,SOXX,SOXX RVOL > 2.0x,relative volume 3.54x,171.29,regular,high
+2026-10-28 11:05,SOXX,SOXX VWAP cross,crossed above VWAP 171.77,171.8367,regular,default
+2026-10-28 11:05,SOXX,SOXX RVOL > 1.5x,relative volume 3.67x,171.8367,regular,default
+2026-10-28 11:05,SOXX,SOXX RVOL > 2.0x,relative volume 3.67x,171.8367,regular,high
+2026-10-28 12:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.57x,172.3867,regular,default
+2026-10-28 12:55,SOXX,SOXX RVOL > 1.5x,relative volume 6.09x,172.89,regular,default
+2026-10-28 12:55,SOXX,SOXX RVOL > 2.0x,relative volume 6.09x,172.89,regular,high
+2026-10-28 13:25,SOXX,SOXX RVOL > 1.5x,relative volume 2.61x,172.33,regular,default
+2026-10-28 13:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.61x,172.33,regular,high
+2026-10-28 13:30,SOXX,SOXX VWAP cross,crossed below VWAP 171.96,171.9567,regular,default
+2026-10-28 13:35,SOXX,SOXX VWAP cross,crossed above VWAP 171.96,172.0833,regular,default
+2026-10-28 13:45,SOXX,SOXX RVOL > 1.5x,relative volume 3.41x,172.1967,regular,default
+2026-10-28 13:45,SOXX,SOXX RVOL > 2.0x,relative volume 3.41x,172.1967,regular,high
+2026-10-28 14:05,SOXX,SOXX RVOL > 1.5x,relative volume 2.60x,172.2633,regular,default
+2026-10-28 14:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.60x,172.2633,regular,high
+2026-10-28 14:35,SOXX,SOXX RVOL > 1.5x,relative volume 4.01x,173.1967,regular,default
+2026-10-28 14:35,SOXX,SOXX RVOL > 2.0x,relative volume 4.01x,173.1967,regular,high
+2026-10-28 14:45,SOXX,SOXX +2.0% vs prev close,+2.11% from previous close,173.9417,regular,default
+2026-10-28 15:50,AMD,Key semi 3% move,+3.03% from previous close,577.24,regular,default
+2026-10-29 09:35,SOXX,SOXX -0.5% vs prev close,-2.14% from previous close,170.26,regular,default
+2026-10-29 09:35,SOXX,SOXX -1.0% vs prev close,-2.14% from previous close,170.26,regular,default
+2026-10-29 09:35,SOXX,SOXX -2.0% vs prev close,-2.14% from previous close,170.26,regular,default
+2026-10-29 09:35,QQQ,QQQ 1% vs prev close,-1.83% from previous close,712.32,regular,default
+2026-10-29 09:35,AVGO,Key semi 3% move,-3.04% from previous close,341.115,regular,default
+2026-10-29 09:35,MU,Key semi 3% move,-3.03% from previous close,953.4,regular,default
+2026-10-29 09:35,INTC,Key semi 3% move,-3.26% from previous close,92.42,regular,default
+2026-10-29 09:45,SOXX,SOXX VWAP cross,crossed above VWAP 170.37,170.6567,regular,default
+2026-10-29 09:50,SOXX,SOXX 5-min move,-0.73% within five minutes,169.4133,regular,default
+2026-10-29 09:50,SOXX,SOXX VWAP cross,crossed below VWAP 170.29,169.4133,regular,default
+2026-10-29 09:50,SOXL,SOXL 5-min move,-2.33% within five minutes,98.89,regular,high
+2026-10-29 10:00,SOXX,SOXX 5-min move,+0.57% within five minutes,170.1283,regular,default
+2026-10-29 10:00,SOXL,SOXL 5-min move,+1.92% within five minutes,100.3,regular,high
+2026-10-29 10:05,SOXX,SOXX 5-min move,+0.51% within five minutes,171.0,regular,default
+2026-10-29 10:05,SOXX,SOXX VWAP cross,crossed above VWAP 170.21,171.0,regular,default
+2026-10-29 10:05,SOXL,SOXL 5-min move,+1.58% within five minutes,101.88,regular,high
+2026-10-29 10:20,SOXX,SOXX 5-min move,+0.53% within five minutes,171.46,regular,default
+2026-10-29 10:20,SOXX,SOXX opening-range breakout,above 30-min high 171.14,171.46,regular,default
+2026-10-29 10:20,SOXL,SOXL 5-min move,+1.69% within five minutes,102.825,regular,high
+2026-10-29 10:50,SOXX,SOXX 5-min move,-0.53% within five minutes,170.2433,regular,default
+2026-10-29 10:50,SOXX,SOXX VWAP cross,crossed below VWAP 170.38,170.2433,regular,default
+2026-10-29 10:50,SOXL,SOXL 5-min move,-1.67% within five minutes,100.51,regular,high
+2026-10-29 10:55,SOXX,SOXX VWAP cross,crossed above VWAP 170.39,170.9017,regular,default
+2026-10-29 11:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.69x,172.6967,regular,default
+2026-10-29 12:00,SOXX,SOXX RVOL > 1.5x,relative volume 3.16x,172.83,regular,default
+2026-10-29 12:00,SOXX,SOXX RVOL > 2.0x,relative volume 3.16x,172.83,regular,high
+2026-10-29 13:15,SOXX,SOXX VWAP cross,crossed below VWAP 171.00,170.8833,regular,default
+2026-10-29 13:30,SOXX,SOXX VWAP cross,crossed above VWAP 171.00,171.1033,regular,default
+2026-10-29 13:50,SOXX,SOXX VWAP cross,crossed below VWAP 170.99,170.7283,regular,default
+2026-10-29 13:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.71x,170.7283,regular,default
+2026-10-29 14:05,MU,Research stock 5% move,-5.14% from previous close,932.74,regular,default
+2026-10-29 14:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.52x,170.22,regular,default
+2026-10-29 14:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.97x,169.7367,regular,default
+2026-10-29 15:55,SOXX,SOXX VWAP cross,crossed above VWAP 170.86,171.0783,regular,default
+2026-10-30 09:35,SOXX,SOXX -0.5% vs prev close,-6.79% from previous close,159.6567,regular,default
+2026-10-30 09:35,SOXX,SOXX -1.0% vs prev close,-6.79% from previous close,159.6567,regular,default
+2026-10-30 09:35,SOXX,SOXX -2.0% vs prev close,-6.79% from previous close,159.6567,regular,default
+2026-10-30 09:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.97x,159.6567,regular,default
+2026-10-30 09:35,QQQ,QQQ 1% vs prev close,-2.88% from previous close,694.72,regular,default
+2026-10-30 09:35,NVDA,Key semi 3% move,-3.45% from previous close,206.28,regular,default
+2026-10-30 09:35,AMD,Key semi 3% move,-10.14% from previous close,509.0,regular,default
+2026-10-30 09:35,AMD,Research stock 5% move,-10.14% from previous close,509.0,regular,default
+2026-10-30 09:35,AVGO,Key semi 3% move,-4.38% from previous close,329.905,regular,default
+2026-10-30 09:35,MU,Key semi 3% move,-4.92% from previous close,888.3,regular,default
+2026-10-30 09:35,TSM,Key semi 3% move,-3.66% from previous close,416.0,regular,default
+2026-10-30 09:35,INTC,Key semi 3% move,-29.07% from previous close,65.3019,regular,default
+2026-10-30 09:35,INTC,Research stock 5% move,-29.07% from previous close,65.3019,regular,default
+2026-10-30 09:40,SOXX,SOXX 5-min move,+0.87% within five minutes,161.045,regular,default
+2026-10-30 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 159.92,161.045,regular,default
+2026-10-30 09:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.39x,161.045,regular,high
+2026-10-30 09:40,SOXL,SOXL 5-min move,+2.99% within five minutes,83.94,regular,high
+2026-10-30 09:45,SOXX,SOXX 5-min move,-0.70% within five minutes,159.9167,regular,default
+2026-10-30 09:45,SOXX,SOXX VWAP cross,crossed below VWAP 159.96,159.9167,regular,default
+2026-10-30 09:45,SOXL,SOXL 5-min move,-2.31% within five minutes,82.005,regular,high
+2026-10-30 09:55,SOXX,SOXX VWAP cross,crossed above VWAP 159.90,160.025,regular,default
+2026-10-30 10:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.53x,160.33,regular,default
+2026-10-30 10:05,SOXX,SOXX VWAP cross,crossed below VWAP 159.93,159.865,regular,default
+2026-10-30 10:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.30x,159.865,regular,high
+2026-10-30 10:15,SOXX,SOXX 5-min move,-0.51% within five minutes,158.6567,regular,default
+2026-10-30 10:15,SOXX,SOXX opening-range breakdown,below 30-min low 158.93,158.6567,regular,default
+2026-10-30 10:15,SOXX,SOXX RVOL > 1.5x,relative volume 3.20x,158.6567,regular,default
+2026-10-30 10:15,SOXX,SOXX RVOL > 2.0x,relative volume 3.20x,158.6567,regular,high
+2026-10-30 10:15,SOXL,SOXL 5-min move,-1.87% within five minutes,79.695,regular,high
+2026-10-30 10:25,SOXX,SOXX 5-min move,-0.58% within five minutes,158.02,regular,default
+2026-10-30 10:25,SOXL,SOXL 5-min move,-2.01% within five minutes,78.6,regular,high
+2026-10-30 10:25,AVGO,Research stock 5% move,-5.18% from previous close,327.1401,regular,default
+2026-10-30 10:25,MU,Research stock 5% move,-5.10% from previous close,886.5783,regular,default
+2026-10-30 10:40,SOXX,SOXX 5-min move,+0.74% within five minutes,159.5817,regular,default
+2026-10-30 10:40,SOXX,SOXX VWAP cross,crossed above VWAP 159.56,159.5817,regular,default
+2026-10-30 10:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.54x,159.5817,regular,default
+2026-10-30 10:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.54x,159.5817,regular,high
+2026-10-30 10:40,SOXL,SOXL 5-min move,+2.54% within five minutes,81.31,regular,high
+2026-10-30 10:45,SOXX,SOXX VWAP cross,crossed below VWAP 159.54,159.0867,regular,default
+2026-10-30 11:05,SOXX,SOXX RVOL > 1.5x,relative volume 2.02x,158.065,regular,default
+2026-10-30 11:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.02x,158.065,regular,high
+2026-10-30 11:20,TSM,Research stock 5% move,-5.01% from previous close,410.195,regular,default
+2026-10-30 11:25,SOXX,SOXX RVOL > 2.0x,relative volume 3.81x,157.8667,regular,high
+2026-10-30 11:35,SOXX,SOXX RVOL > 2.0x,relative volume 4.17x,157.46,regular,high
+2026-10-30 11:55,SOXX,SOXX RVOL > 1.5x,relative volume 2.31x,157.225,regular,default
+2026-10-30 11:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.31x,157.225,regular,high
+2026-10-30 12:05,SOXX,SOXX RVOL > 1.5x,relative volume 2.91x,156.71,regular,default
+2026-10-30 12:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.91x,156.71,regular,high
+2026-10-30 12:05,SOXL,SOXL 5-min move,-1.64% within five minutes,76.1922,regular,high
+2026-10-30 12:50,SOXX,SOXX 5-min move,-0.64% within five minutes,155.71,regular,default
+2026-10-30 12:50,SOXX,SOXX RVOL > 1.5x,relative volume 10.18x,155.71,regular,default
+2026-10-30 12:50,SOXX,SOXX RVOL > 2.0x,relative volume 10.18x,155.71,regular,high
+2026-10-30 12:50,SOXL,SOXL 5-min move,-2.41% within five minutes,74.38,regular,high
+2026-10-30 13:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.24x,155.105,regular,high
+2026-10-30 13:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.28x,155.64,regular,high
+2026-10-30 13:55,NVDA,Research stock 5% move,-5.16% from previous close,202.6355,regular,default
+2026-10-30 14:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.03x,154.5333,regular,high
+2026-10-30 15:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.93x,155.315,regular,high
+2026-10-30 15:50,SOXL,SOXL 5-min move,+1.79% within five minutes,74.845,regular,high
+2026-10-30 15:55,SOXX,SOXX 5-min move,+0.71% within five minutes,157.03,regular,default
+2026-10-30 15:55,SOXX,SOXX VWAP cross,crossed above VWAP 157.00,157.03,regular,default
+2026-10-30 15:55,SOXL,SOXL 5-min move,+2.60% within five minutes,76.79,regular,high
+2026-11-02 09:35,SOXX,SOXX +0.5% vs prev close,+0.59% from previous close,158.0967,regular,default
+2026-11-02 09:40,SOXX,SOXX VWAP cross,crossed below VWAP 157.94,157.7633,regular,default
+2026-11-02 09:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.86x,157.19,regular,default
+2026-11-02 10:15,SOXX,SOXX VWAP cross,crossed above VWAP 157.74,158.3567,regular,default
+2026-11-02 10:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.17x,158.4933,regular,default
+2026-11-02 10:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.17x,158.4933,regular,high
+2026-11-02 10:25,SOXX,SOXX +1.0% vs prev close,+1.40% from previous close,159.3733,regular,default
+2026-11-02 10:25,SOXX,SOXX 5-min move,+0.56% within five minutes,159.3733,regular,default
+2026-11-02 10:25,SOXX,SOXX opening-range breakout,above 30-min high 158.87,159.3733,regular,default
+2026-11-02 10:25,SOXL,SOXL 5-min move,+1.53% within five minutes,80.1801,regular,high
+2026-11-02 10:25,QQQ,QQQ 1% vs prev close,+1.18% from previous close,698.66,regular,default
+2026-11-02 10:30,SOXX,SOXX RVOL > 1.5x,relative volume 2.44x,159.8433,regular,default
+2026-11-02 10:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.44x,159.8433,regular,high
+2026-11-02 10:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.85x,158.7533,regular,default
+2026-11-02 10:45,INTC,Key semi 3% move,-3.20% from previous close,63.655,regular,default
+2026-11-02 10:50,SOXX,SOXX 5-min move,-0.51% within five minutes,158.0467,regular,default
+2026-11-02 10:50,SOXX,SOXX VWAP cross,crossed below VWAP 158.12,158.0467,regular,default
+2026-11-02 10:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.60x,157.7767,regular,default
+2026-11-02 11:10,SOXX,SOXX RVOL > 1.5x,relative volume 49.51x,157.5267,regular,default
+2026-11-02 11:10,SOXX,SOXX RVOL > 2.0x,relative volume 49.51x,157.5267,regular,high
+2026-11-02 11:25,SOXX,SOXX 5-min move,-0.52% within five minutes,156.5133,regular,default
+2026-11-02 11:25,SOXX,SOXX opening-range breakdown,below 30-min low 156.94,156.5133,regular,default
+2026-11-02 11:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.71x,156.5133,regular,default
+2026-11-02 11:25,SOXL,SOXL 5-min move,-1.58% within five minutes,75.98,regular,high
+2026-11-02 11:25,AMD,Key semi 3% move,-3.05% from previous close,489.42,regular,default
+2026-11-02 11:30,SOXX,SOXX -0.5% vs prev close,-0.53% from previous close,156.3417,regular,default
+2026-11-02 11:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.73x,156.1948,regular,default
+2026-11-02 12:10,MU,Key semi 3% move,-3.06% from previous close,857.68,regular,default
+2026-11-02 12:30,SOXX,SOXX RVOL > 1.5x,relative volume 2.09x,155.8367,regular,default
+2026-11-02 12:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.09x,155.8367,regular,high
+2026-11-02 12:30,INTC,Research stock 5% move,-5.47% from previous close,62.165,regular,default
+2026-11-02 12:35,SOXX,SOXX -1.0% vs prev close,-1.08% from previous close,155.4683,regular,default
+2026-11-02 12:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.92x,154.7433,regular,default
+2026-11-02 12:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.92x,154.7433,regular,high
+2026-11-02 13:35,SOXX,SOXX RVOL > 1.5x,relative volume 125.04x,154.5967,regular,default
+2026-11-02 13:35,SOXX,SOXX RVOL > 2.0x,relative volume 125.04x,154.5967,regular,high
+2026-11-02 13:35,AMD,Research stock 5% move,-5.01% from previous close,479.51,regular,default
+2026-11-02 13:55,SOXX,SOXX -2.0% vs prev close,-2.10% from previous close,153.8633,regular,default
+2026-11-02 13:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.76x,153.8633,regular,default
+2026-11-02 14:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.50x,153.5833,regular,high
+2026-11-02 14:25,MU,Research stock 5% move,-5.03% from previous close,840.245,regular,default
+2026-11-02 14:50,SOXL,SOXL 5-min move,-1.54% within five minutes,68.44,regular,high
+2026-11-02 14:50,QQQ,QQQ 1% vs prev close,-1.09% from previous close,682.94,regular,default
+2026-11-02 14:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.80x,152.0299,regular,high
+2026-11-02 15:35,SOXX,SOXX 5-min move,-0.73% within five minutes,151.2055,regular,default
+2026-11-02 15:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.70x,151.2055,regular,default
+2026-11-02 15:35,SOXL,SOXL 5-min move,-2.27% within five minutes,68.258,regular,high
+2026-11-02 15:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.50x,151.2867,regular,default
+2026-11-02 15:50,SOXL,SOXL 5-min move,+1.50% within five minutes,69.315,regular,high
+2026-11-02 15:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.59x,151.81,regular,default
+2026-11-03 09:35,SOXX,SOXX +0.5% vs prev close,+3.25% from previous close,156.1367,regular,default
+2026-11-03 09:35,SOXX,SOXX +1.0% vs prev close,+3.25% from previous close,156.1367,regular,default
+2026-11-03 09:35,SOXX,SOXX +2.0% vs prev close,+3.25% from previous close,156.1367,regular,default
+2026-11-03 09:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.55x,156.1367,regular,default
+2026-11-03 09:35,NVDA,Key semi 3% move,+3.17% from previous close,208.46,regular,default
+2026-11-03 09:35,AMD,Key semi 3% move,+3.43% from previous close,482.84,regular,default
+2026-11-03 09:35,AVGO,Key semi 3% move,+3.34% from previous close,333.0,regular,default
+2026-11-03 09:35,MU,Key semi 3% move,+4.34% from previous close,869.75,regular,default
+2026-11-03 09:35,INTC,Key semi 3% move,+3.60% from previous close,62.13,regular,default
+2026-11-03 09:40,AMD,Research stock 5% move,+5.11% from previous close,490.685,regular,default
+2026-11-03 09:55,SOXX,SOXX 5-min move,-1.04% within five minutes,155.0,regular,default
+2026-11-03 09:55,SOXX,SOXX VWAP cross,crossed below VWAP 155.83,155.0,regular,default
+2026-11-03 09:55,SOXL,SOXL 5-min move,-2.81% within five minutes,73.26,regular,high
+2026-11-03 10:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.51x,155.74,regular,default
+2026-11-03 10:15,SOXX,SOXX VWAP cross,crossed above VWAP 155.76,155.8067,regular,default
+2026-11-03 10:25,SOXX,SOXX VWAP cross,crossed below VWAP 155.77,155.5483,regular,default
+2026-11-03 10:30,SOXX,SOXX VWAP cross,crossed above VWAP 155.77,156.2267,regular,default
+2026-11-03 10:40,SOXX,SOXX VWAP cross,crossed below VWAP 155.78,155.77,regular,default
+2026-11-03 10:45,SOXX,SOXX 5-min move,+0.56% within five minutes,156.6433,regular,default
+2026-11-03 10:45,SOXX,SOXX VWAP cross,crossed above VWAP 155.81,156.6433,regular,default
+2026-11-03 10:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.64x,156.6433,regular,default
+2026-11-03 10:45,SOXL,SOXL 5-min move,+1.62% within five minutes,75.5,regular,high
+2026-11-03 11:00,QQQ,QQQ 1% vs prev close,+1.03% from previous close,688.0794,regular,default
+2026-11-03 11:05,SOXX,SOXX opening-range breakout,above 30-min high 157.15,157.4,regular,default
+2026-11-03 11:05,SOXX,SOXX RVOL > 1.5x,relative volume 2.07x,157.4,regular,default
+2026-11-03 11:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.07x,157.4,regular,high
+2026-11-03 11:25,SOXX,SOXX RVOL > 1.5x,relative volume 2.07x,156.09,regular,default
+2026-11-03 11:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.07x,156.09,regular,high
+2026-11-03 11:30,SOXX,SOXX VWAP cross,crossed below VWAP 156.05,155.9567,regular,default
+2026-11-03 11:35,SOXX,SOXX 5-min move,-0.62% within five minutes,154.9967,regular,default
+2026-11-03 11:35,SOXL,SOXL 5-min move,-1.74% within five minutes,73.25,regular,high
+2026-11-03 12:00,SOXX,SOXX VWAP cross,crossed above VWAP 155.99,156.1467,regular,default
+2026-11-03 12:05,SOXX,SOXX VWAP cross,crossed below VWAP 155.99,155.8533,regular,default
+2026-11-03 12:10,SOXX,SOXX VWAP cross,crossed above VWAP 155.99,156.45,regular,default
+2026-11-03 12:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.85x,156.1817,regular,default
+2026-11-03 12:30,SOXX,SOXX RVOL > 1.5x,relative volume 2.59x,156.3333,regular,default
+2026-11-03 12:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.59x,156.3333,regular,high
+2026-11-03 12:35,SOXX,SOXX VWAP cross,crossed below VWAP 156.01,155.85,regular,default
+2026-11-03 13:05,SOXX,SOXX VWAP cross,crossed above VWAP 155.97,155.97,regular,default
+2026-11-03 13:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.55x,156.15,regular,high
+2026-11-03 13:15,SOXX,SOXX VWAP cross,crossed below VWAP 155.97,155.9083,regular,default
+2026-11-03 13:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.67x,155.5033,regular,high
+2026-11-03 13:35,SOXX,SOXX VWAP cross,crossed above VWAP 155.94,156.0067,regular,default
+2026-11-03 13:40,SOXX,SOXX VWAP cross,crossed below VWAP 155.94,155.5433,regular,default
+2026-11-03 13:50,SOXX,SOXX RVOL > 2.0x,relative volume 3.25x,155.5,regular,high
+2026-11-03 14:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.57x,154.8679,regular,high
+2026-11-03 14:35,SOXX,SOXX RVOL > 2.0x,relative volume 3.22x,154.51,regular,high
+2026-11-03 14:50,SOXX,SOXX opening-range breakdown,below 30-min low 154.38,154.3333,regular,default
+2026-11-03 15:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.76x,154.6267,regular,high
+2026-11-03 15:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.23x,154.9467,regular,high
+2026-11-04 09:35,SOXX,SOXX -0.5% vs prev close,-2.64% from previous close,150.9133,regular,default
+2026-11-04 09:35,SOXX,SOXX -1.0% vs prev close,-2.64% from previous close,150.9133,regular,default
+2026-11-04 09:35,SOXX,SOXX -2.0% vs prev close,-2.64% from previous close,150.9133,regular,default
+2026-11-04 09:35,SOXX,SOXX RVOL > 1.5x,relative volume 2.62x,150.9133,regular,default
+2026-11-04 09:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.62x,150.9133,regular,high
+2026-11-04 09:35,MU,Key semi 3% move,-4.31% from previous close,818.28,regular,default
+2026-11-04 09:35,INTC,Key semi 3% move,-3.68% from previous close,58.32,regular,default
+2026-11-04 09:40,SOXX,SOXX 5-min move,+1.90% within five minutes,153.7783,regular,default
+2026-11-04 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 151.96,153.7783,regular,default
+2026-11-04 09:40,SOXL,SOXL 5-min move,+6.11% within five minutes,71.5,regular,high
+2026-11-04 09:40,QQQ,QQQ 1% vs prev close,+1.24% from previous close,693.8068,regular,default
+2026-11-04 09:40,AMD,Key semi 3% move,+3.11% from previous close,498.96,regular,default
+2026-11-04 09:45,SOXX,SOXX 5-min move,+1.20% within five minutes,155.62,regular,default
+2026-11-04 09:45,SOXL,SOXL 5-min move,+3.65% within five minutes,74.11,regular,high
+2026-11-04 09:50,AMD,Research stock 5% move,+5.43% from previous close,510.155,regular,default
+2026-11-04 09:55,SOXX,SOXX 5-min move,-1.14% within five minutes,153.5067,regular,default
+2026-11-04 09:55,SOXX,SOXX RVOL > 2.0x,relative volume 3.15x,153.5067,regular,high
+2026-11-04 09:55,SOXL,SOXL 5-min move,-3.49% within five minutes,71.1,regular,high
+2026-11-04 10:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.66x,154.5,regular,default
+2026-11-04 10:20,SOXX,SOXX 5-min move,-0.51% within five minutes,154.01,regular,default
+2026-11-04 10:25,SOXX,SOXX 5-min move,-1.02% within five minutes,152.4467,regular,default
+2026-11-04 10:25,SOXX,SOXX VWAP cross,crossed below VWAP 153.07,152.4467,regular,default
+2026-11-04 10:25,SOXX,SOXX RVOL > 2.0x,relative volume 3.52x,152.4467,regular,high
+2026-11-04 10:25,SOXL,SOXL 5-min move,-3.02% within five minutes,69.64,regular,high
+2026-11-04 10:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.98x,152.0646,regular,default
+2026-11-04 10:45,SOXX,SOXX 5-min move,-1.00% within five minutes,150.7633,regular,default
+2026-11-04 10:45,SOXX,SOXX opening-range breakdown,below 30-min low 150.82,150.7633,regular,default
+2026-11-04 10:45,SOXX,SOXX RVOL > 1.5x,relative volume 2.52x,150.7633,regular,default
+2026-11-04 10:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.52x,150.7633,regular,high
+2026-11-04 10:45,SOXL,SOXL 5-min move,-3.25% within five minutes,67.18,regular,high
+2026-11-04 10:50,SOXX,SOXX 5-min move,-0.86% within five minutes,149.47,regular,default
+2026-11-04 10:50,SOXL,SOXL 5-min move,-2.68% within five minutes,65.38,regular,high
+2026-11-04 10:50,MU,Research stock 5% move,-5.89% from previous close,804.7701,regular,default
+2026-11-04 10:50,INTC,Research stock 5% move,-5.09% from previous close,57.47,regular,default
+2026-11-04 11:05,SOXL,SOXL 5-min move,-1.54% within five minutes,63.58,regular,high
+2026-11-04 11:15,SOXX,SOXX 5-min move,+0.51% within five minutes,149.5467,regular,default
+2026-11-04 11:15,SOXL,SOXL 5-min move,+1.74% within five minutes,65.5399,regular,high
+2026-11-04 11:20,SOXX,SOXX RVOL > 1.5x,relative volume 108.56x,150.1667,regular,default
+2026-11-04 11:20,SOXX,SOXX RVOL > 2.0x,relative volume 108.56x,150.1667,regular,high
+2026-11-04 11:25,SOXX,SOXX 5-min move,-0.58% within five minutes,149.3,regular,default
+2026-11-04 11:25,SOXL,SOXL 5-min move,-1.85% within five minutes,65.155,regular,high
+2026-11-04 11:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.13x,149.45,regular,high
+2026-11-04 11:45,SOXX,SOXX 5-min move,+0.82% within five minutes,150.6817,regular,default
+2026-11-04 11:45,SOXL,SOXL 5-min move,+2.66% within five minutes,67.12,regular,high
+2026-11-04 11:55,SOXX,SOXX 5-min move,+0.81% within five minutes,151.5333,regular,default
+2026-11-04 11:55,SOXX,SOXX VWAP cross,crossed above VWAP 150.84,151.5333,regular,default
+2026-11-04 11:55,SOXX,SOXX RVOL > 2.0x,relative volume 3.37x,151.5333,regular,high
+2026-11-04 11:55,SOXL,SOXL 5-min move,+2.57% within five minutes,68.31,regular,high
+2026-11-04 12:05,SOXX,SOXX 5-min move,-0.68% within five minutes,150.2017,regular,default
+2026-11-04 12:05,SOXX,SOXX VWAP cross,crossed below VWAP 150.85,150.2017,regular,default
+2026-11-04 12:05,SOXL,SOXL 5-min move,-2.14% within five minutes,66.44,regular,high
+2026-11-04 12:10,SOXX,SOXX RVOL > 1.5x,relative volume 3.26x,150.48,regular,default
+2026-11-04 12:10,SOXX,SOXX RVOL > 2.0x,relative volume 3.26x,150.48,regular,high
+2026-11-04 12:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.53x,150.1683,regular,default
+2026-11-04 12:25,SOXX,SOXX 5-min move,+0.61% within five minutes,151.08,regular,default
+2026-11-04 12:25,SOXX,SOXX VWAP cross,crossed above VWAP 150.84,151.08,regular,default
+2026-11-04 12:25,SOXL,SOXL 5-min move,+1.92% within five minutes,67.655,regular,high
+2026-11-04 12:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.44x,151.5183,regular,high
+2026-11-04 12:40,SOXX,SOXX VWAP cross,crossed below VWAP 150.84,150.7067,regular,default
+2026-11-04 12:50,SOXX,SOXX VWAP cross,crossed above VWAP 150.84,151.0117,regular,default
+2026-11-04 12:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.80x,151.0117,regular,default
+2026-11-04 13:05,SOXX,SOXX VWAP cross,crossed below VWAP 150.85,150.7233,regular,default
+2026-11-04 13:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.87x,150.38,regular,default
+2026-11-04 13:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.68x,150.03,regular,default
+2026-11-04 13:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.54x,149.7067,regular,default
+2026-11-04 14:10,SOXX,SOXX RVOL > 1.5x,relative volume 2.51x,150.3328,regular,default
+2026-11-04 14:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.51x,150.3328,regular,high
+2026-11-04 15:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.80x,149.0683,regular,default
+2026-11-04 15:20,SOXX,SOXX RVOL > 2.0x,relative volume 3.75x,149.5867,regular,high
+2026-11-04 15:40,SOXX,SOXX 5-min move,-0.53% within five minutes,148.5792,regular,default
+2026-11-04 15:40,SOXL,SOXL 5-min move,-1.70% within five minutes,64.185,regular,high
+2026-11-04 15:50,SOXL,SOXL 5-min move,+1.62% within five minutes,65.41,regular,high
+2026-11-04 16:00,SOXX,SOXX 5-min move,+0.78% within five minutes,150.35,regular,default
+2026-11-04 16:00,SOXL,SOXL 5-min move,+2.54% within five minutes,66.6691,regular,high
+2026-11-04 16:00,NVDA,Key semi 3% move,-3.10% from previous close,200.285,regular,default
+2026-11-05 09:35,SOXX,SOXX -0.5% vs prev close,-5.55% from previous close,141.81,regular,default
+2026-11-05 09:35,SOXX,SOXX -1.0% vs prev close,-5.55% from previous close,141.81,regular,default
+2026-11-05 09:35,SOXX,SOXX -2.0% vs prev close,-5.55% from previous close,141.81,regular,default
+2026-11-05 09:35,SOXX,SOXX RVOL > 1.5x,relative volume 3.65x,141.81,regular,default
+2026-11-05 09:35,SOXX,SOXX RVOL > 2.0x,relative volume 3.65x,141.81,regular,high
+2026-11-05 09:35,QQQ,QQQ 1% vs prev close,-2.07% from previous close,677.635,regular,default
+2026-11-05 09:35,NVDA,Key semi 3% move,-3.25% from previous close,193.635,regular,default
+2026-11-05 09:35,AMD,Key semi 3% move,-9.84% from previous close,440.7,regular,default
+2026-11-05 09:35,AMD,Research stock 5% move,-9.84% from previous close,440.7,regular,default
+2026-11-05 09:35,AVGO,Key semi 3% move,-4.23% from previous close,311.7,regular,default
+2026-11-05 09:35,MU,Key semi 3% move,-5.87% from previous close,748.5447,regular,default
+2026-11-05 09:35,MU,Research stock 5% move,-5.87% from previous close,748.5447,regular,default
+2026-11-05 09:35,TSM,Key semi 3% move,-4.31% from previous close,378.705,regular,default
+2026-11-05 09:35,INTC,Key semi 3% move,-5.18% from previous close,55.25,regular,default
+2026-11-05 09:35,INTC,Research stock 5% move,-5.18% from previous close,55.25,regular,default
+2026-11-05 09:45,TSM,Research stock 5% move,-5.54% from previous close,373.82,regular,default
+2026-11-05 09:50,SOXL,SOXL 5-min move,-1.90% within five minutes,53.08,regular,high
+2026-11-05 09:50,AVGO,Research stock 5% move,-5.01% from previous close,309.165,regular,default
+2026-11-05 09:55,SOXX,SOXX 5-min move,-0.56% within five minutes,139.41,regular,default
+2026-11-05 09:55,SOXL,SOXL 5-min move,-1.85% within five minutes,52.1,regular,high
+2026-11-05 10:05,NVDA,Research stock 5% move,-5.49% from previous close,189.15,regular,default
+2026-11-05 10:15,SOXX,SOXX opening-range breakdown,below 30-min low 138.09,137.62,regular,default
+2026-11-05 10:15,SOXL,SOXL 5-min move,-1.62% within five minutes,49.71,regular,high
+2026-11-05 10:25,SOXX,SOXX 5-min move,-0.85% within five minutes,135.95,regular,default
+2026-11-05 10:25,SOXL,SOXL 5-min move,-3.15% within five minutes,47.48,regular,high
+2026-11-05 10:35,SOXL,SOXL 5-min move,+1.73% within five minutes,48.93,regular,high
+2026-11-05 10:40,SOXX,SOXX 5-min move,-0.85% within five minutes,135.825,regular,default
+2026-11-05 10:40,SOXL,SOXL 5-min move,-3.16% within five minutes,47.385,regular,high
+2026-11-05 10:45,SOXL,SOXL 5-min move,-1.57% within five minutes,46.64,regular,high
+2026-11-05 10:50,SOXX,SOXX 5-min move,-0.60% within five minutes,134.48,regular,default
+2026-11-05 10:50,SOXL,SOXL 5-min move,-2.32% within five minutes,45.56,regular,high
+2026-11-05 10:55,SOXX,SOXX 5-min move,-0.88% within five minutes,133.3,regular,default
+2026-11-05 10:55,SOXL,SOXL 5-min move,-3.40% within five minutes,44.01,regular,high
+2026-11-05 11:10,SOXX,SOXX 5-min move,+0.63% within five minutes,133.585,regular,default
+2026-11-05 11:10,SOXL,SOXL 5-min move,+2.54% within five minutes,44.41,regular,high
+2026-11-05 11:15,SOXX,SOXX 5-min move,+1.42% within five minutes,135.48,regular,default
+2026-11-05 11:15,SOXL,SOXL 5-min move,+5.70% within five minutes,46.94,regular,high
+2026-11-05 11:20,SOXX,SOXX 5-min move,+0.64% within five minutes,136.35,regular,default
+2026-11-05 11:20,SOXL,SOXL 5-min move,+2.18% within five minutes,47.965,regular,high
+2026-11-05 11:25,SOXL,SOXL 5-min move,+2.01% within five minutes,48.9302,regular,high
+2026-11-05 11:45,SOXX,SOXX 5-min move,-0.61% within five minutes,136.1,regular,default
+2026-11-05 11:45,SOXL,SOXL 5-min move,-2.37% within five minutes,47.65,regular,high
+2026-11-05 12:05,SOXX,SOXX 5-min move,-0.99% within five minutes,134.4,regular,default
+2026-11-05 12:05,SOXL,SOXL 5-min move,-3.77% within five minutes,45.4202,regular,high
+2026-11-05 12:15,SOXL,SOXL 5-min move,+1.66% within five minutes,46.408,regular,high
+2026-11-05 12:40,SOXX,SOXX 5-min move,-0.59% within five minutes,134.29,regular,default
+2026-11-05 12:40,SOXL,SOXL 5-min move,-2.38% within five minutes,45.235,regular,high
+2026-11-05 13:15,SOXL,SOXL 5-min move,+1.90% within five minutes,45.4187,regular,high
+2026-11-05 14:05,SOXL,SOXL 5-min move,-1.71% within five minutes,44.95,regular,high
+2026-11-05 14:10,SOXL,SOXL 5-min move,+1.51% within five minutes,45.63,regular,high
+2026-11-05 14:15,SOXX,SOXX 5-min move,+0.58% within five minutes,135.365,regular,default
+2026-11-05 14:15,SOXL,SOXL 5-min move,+2.37% within five minutes,46.71,regular,high
+2026-11-05 14:25,SOXX,SOXX 5-min move,-0.55% within five minutes,134.35,regular,default
+2026-11-05 14:25,SOXL,SOXL 5-min move,-2.13% within five minutes,45.36,regular,high
+2026-11-05 14:45,SOXX,SOXX 5-min move,+0.70% within five minutes,135.95,regular,default
+2026-11-05 14:45,SOXL,SOXL 5-min move,+2.59% within five minutes,47.41,regular,high
+2026-11-05 15:05,SOXX,SOXX 5-min move,-0.56% within five minutes,135.15,regular,default
+2026-11-05 15:05,SOXL,SOXL 5-min move,-2.13% within five minutes,46.4,regular,high
+2026-11-05 15:10,SOXX,SOXX 5-min move,-1.09% within five minutes,133.6801,regular,default
+2026-11-05 15:10,SOXL,SOXL 5-min move,-4.19% within five minutes,44.455,regular,high
+2026-11-05 16:00,SOXX,SOXX 5-min move,-1.82% within five minutes,130.935,regular,default
+2026-11-05 16:00,SOXL,SOXL 5-min move,-7.01% within five minutes,40.9,regular,high
+2026-11-06 09:35,SOXX,SOXX +0.5% vs prev close,+3.63% from previous close,136.69,regular,default
+2026-11-06 09:35,SOXX,SOXX +1.0% vs prev close,+3.63% from previous close,136.69,regular,default
+2026-11-06 09:35,SOXX,SOXX +2.0% vs prev close,+3.63% from previous close,136.69,regular,default
+2026-11-06 09:35,QQQ,QQQ 1% vs prev close,+1.45% from previous close,656.422,regular,default
+2026-11-06 09:35,NVDA,Key semi 3% move,+5.67% from previous close,191.8939,regular,default
+2026-11-06 09:35,NVDA,Research stock 5% move,+5.67% from previous close,191.8939,regular,default
+2026-11-06 09:35,AMD,Key semi 3% move,+7.54% from previous close,434.9,regular,default
+2026-11-06 09:35,AMD,Research stock 5% move,+7.54% from previous close,434.9,regular,default
+2026-11-06 09:35,AVGO,Key semi 3% move,+4.39% from previous close,304.33,regular,default
+2026-11-06 09:35,MU,Key semi 3% move,+5.74% from previous close,694.035,regular,default
+2026-11-06 09:35,MU,Research stock 5% move,+5.74% from previous close,694.035,regular,default
+2026-11-06 09:35,TSM,Key semi 3% move,+6.30% from previous close,375.355,regular,default
+2026-11-06 09:35,TSM,Research stock 5% move,+6.30% from previous close,375.355,regular,default
+2026-11-06 09:35,INTC,Key semi 3% move,+6.27% from previous close,55.525,regular,default
+2026-11-06 09:35,INTC,Research stock 5% move,+6.27% from previous close,55.525,regular,default
+2026-11-06 09:40,SOXX,SOXX 5-min move,+1.40% within five minutes,138.61,regular,default
+2026-11-06 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 137.60,138.61,regular,default
+2026-11-06 09:40,SOXL,SOXL 5-min move,+3.93% within five minutes,47.9005,regular,high
+2026-11-06 09:50,SOXX,SOXX 5-min move,+0.52% within five minutes,139.6401,regular,default
+2026-11-06 09:50,SOXL,SOXL 5-min move,+1.51% within five minutes,48.89,regular,high
+2026-11-06 09:55,SOXX,SOXX 5-min move,-0.70% within five minutes,138.665,regular,default
+2026-11-06 09:55,SOXL,SOXL 5-min move,-1.92% within five minutes,47.95,regular,high
+2026-11-06 10:05,SOXX,SOXX 5-min move,-0.66% within five minutes,137.94,regular,default
+2026-11-06 10:05,SOXX,SOXX VWAP cross,crossed below VWAP 138.07,137.94,regular,default
+2026-11-06 10:05,SOXL,SOXL 5-min move,-1.78% within five minutes,47.22,regular,high
+2026-11-06 10:10,SOXX,SOXX 5-min move,-0.62% within five minutes,137.0804,regular,default
+2026-11-06 10:10,SOXL,SOXL 5-min move,-1.63% within five minutes,46.45,regular,high
+2026-11-06 10:30,SOXX,SOXX 5-min move,-0.71% within five minutes,135.59,regular,default
+2026-11-06 10:30,SOXX,SOXX opening-range breakdown,below 30-min low 136.10,135.59,regular,default
+2026-11-06 10:30,SOXL,SOXL 5-min move,-1.96% within five minutes,45.0695,regular,high
+2026-11-06 10:35,SOXX,SOXX 5-min move,-0.80% within five minutes,134.51,regular,default
+2026-11-06 10:35,SOXL,SOXL 5-min move,-2.31% within five minutes,44.03,regular,high
+2026-11-06 10:50,SOXX,SOXX 5-min move,+0.87% within five minutes,136.62,regular,default
+2026-11-06 10:50,SOXL,SOXL 5-min move,+2.44% within five minutes,46.0486,regular,high
+2026-11-06 11:25,SOXX,SOXX 5-min move,+1.18% within five minutes,136.8,regular,default
+2026-11-06 11:25,SOXL,SOXL 5-min move,+3.43% within five minutes,46.2364,regular,high
+2026-11-06 11:45,SOXX,SOXX 5-min move,-0.50% within five minutes,136.33,regular,default
+2026-11-06 12:05,SOXX,SOXX 5-min move,-0.54% within five minutes,136.06,regular,default
+2026-11-06 12:30,SOXX,SOXX RVOL > 1.5x,relative volume 3.06x,136.45,regular,default
+2026-11-06 12:30,SOXX,SOXX RVOL > 2.0x,relative volume 3.06x,136.45,regular,high
+2026-11-06 12:40,SOXX,SOXX 5-min move,-0.80% within five minutes,134.935,regular,default
+2026-11-06 12:40,SOXL,SOXL 5-min move,-2.21% within five minutes,44.44,regular,high
+2026-11-06 13:00,SOXX,SOXX 5-min move,+0.75% within five minutes,135.06,regular,default
+2026-11-06 13:00,SOXL,SOXL 5-min move,+2.14% within five minutes,44.57,regular,high
+2026-11-06 13:35,SOXX,SOXX 5-min move,+0.66% within five minutes,136.02,regular,default
+2026-11-06 13:35,SOXL,SOXL 5-min move,+1.86% within five minutes,45.47,regular,high
+2026-11-06 14:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.81x,136.46,regular,high
+2026-11-06 15:00,SOXX,SOXX 5-min move,+0.60% within five minutes,136.85,regular,default
+2026-11-06 15:00,SOXL,SOXL 5-min move,+1.67% within five minutes,46.26,regular,high
+2026-11-06 15:10,SOXX,SOXX VWAP cross,crossed above VWAP 136.90,137.06,regular,default
+2026-11-06 15:15,SOXX,SOXX VWAP cross,crossed below VWAP 136.90,136.78,regular,default
+2026-11-09 09:35,SOXX,SOXX +0.5% vs prev close,+2.07% from previous close,139.3599,regular,default
+2026-11-09 09:35,SOXX,SOXX +1.0% vs prev close,+2.07% from previous close,139.3599,regular,default
+2026-11-09 09:35,SOXX,SOXX +2.0% vs prev close,+2.07% from previous close,139.3599,regular,default
+2026-11-09 09:35,QQQ,QQQ 1% vs prev close,+1.43% from previous close,665.46,regular,default
+2026-11-09 09:35,NVDA,Key semi 3% move,-6.45% from previous close,174.6,regular,default
+2026-11-09 09:35,NVDA,Research stock 5% move,-6.45% from previous close,174.6,regular,default
+2026-11-09 09:35,AMD,Key semi 3% move,+4.76% from previous close,470.42,regular,default
+2026-11-09 09:35,AVGO,Key semi 3% move,+5.67% from previous close,310.35,regular,default
+2026-11-09 09:35,AVGO,Research stock 5% move,+5.67% from previous close,310.35,regular,default
+2026-11-09 09:40,SOXX,SOXX 5-min move,+0.70% within five minutes,140.34,regular,default
+2026-11-09 09:40,SOXL,SOXL 5-min move,+2.03% within five minutes,49.74,regular,high
+2026-11-09 09:40,AMD,Research stock 5% move,+5.88% from previous close,475.4545,regular,default
+2026-11-09 09:45,SOXX,SOXX 5-min move,+0.72% within five minutes,141.35,regular,default
+2026-11-09 09:45,SOXL,SOXL 5-min move,+2.11% within five minutes,50.79,regular,high
+2026-11-09 09:45,TSM,Key semi 3% move,+3.12% from previous close,387.1401,regular,default
+2026-11-09 09:50,SOXX,SOXX 5-min move,+0.85% within five minutes,142.545,regular,default
+2026-11-09 09:50,SOXL,SOXL 5-min move,+2.31% within five minutes,51.965,regular,high
+2026-11-09 09:50,MU,Key semi 3% move,+4.20% from previous close,719.0,regular,default
+2026-11-09 09:55,INTC,Key semi 3% move,+3.37% from previous close,58.175,regular,default
+2026-11-09 10:00,MU,Research stock 5% move,+5.44% from previous close,727.5201,regular,default
+2026-11-09 10:15,SOXX,SOXX 5-min move,+0.65% within five minutes,144.28,regular,default
+2026-11-09 10:15,SOXX,SOXX opening-range breakout,above 30-min high 143.80,144.28,regular,default
+2026-11-09 10:15,SOXL,SOXL 5-min move,+1.74% within five minutes,53.7199,regular,high
+2026-11-09 11:00,SOXX,SOXX 5-min move,+0.58% within five minutes,146.51,regular,default
+2026-11-09 11:00,SOXL,SOXL 5-min move,+1.52% within five minutes,55.96,regular,high
+2026-11-09 11:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.80x,145.83,regular,high
+2026-11-09 12:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.79x,145.88,regular,high
+2026-11-09 12:55,SOXX,SOXX RVOL > 2.0x,relative volume 3.05x,145.87,regular,high
+2026-11-09 14:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.83x,145.535,regular,default
+2026-11-09 14:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.83x,145.71,regular,default
+2026-11-09 14:40,SOXX,SOXX 5-min move,+0.78% within five minutes,146.85,regular,default
+2026-11-09 14:40,SOXX,SOXX RVOL > 2.0x,relative volume 10.90x,146.85,regular,high
+2026-11-09 14:40,SOXL,SOXL 5-min move,+2.09% within five minutes,56.315,regular,high
+2026-11-09 14:55,SOXX,SOXX RVOL > 2.0x,relative volume 4.24x,146.1,regular,high
+2026-11-09 15:15,SOXX,SOXX 5-min move,+0.52% within five minutes,147.24,regular,default
+2026-11-09 15:15,INTC,Research stock 5% move,+5.13% from previous close,59.165,regular,default
+2026-11-09 15:55,SOXX,SOXX 5-min move,-0.79% within five minutes,146.2905,regular,default
+2026-11-09 15:55,SOXL,SOXL 5-min move,-2.04% within five minutes,55.75,regular,high
+2026-11-10 09:35,SOXX,SOXX -0.5% vs prev close,-1.30% from previous close,144.85,regular,default
+2026-11-10 09:35,SOXX,SOXX -1.0% vs prev close,-1.30% from previous close,144.85,regular,default
+2026-11-10 09:35,NVDA,Key semi 3% move,-3.71% from previous close,172.05,regular,default
+2026-11-10 09:45,SOXX,SOXX 5-min move,+0.83% within five minutes,146.235,regular,default
+2026-11-10 09:45,SOXL,SOXL 5-min move,+2.56% within five minutes,55.62,regular,high
+2026-11-10 09:55,SOXX,SOXX 5-min move,+0.99% within five minutes,147.31,regular,default
+2026-11-10 09:55,SOXL,SOXL 5-min move,+3.03% within five minutes,56.8727,regular,high
+2026-11-10 09:55,AMD,Key semi 3% move,+3.32% from previous close,525.4683,regular,default
+2026-11-10 09:55,AVGO,Key semi 3% move,+3.01% from previous close,329.085,regular,default
+2026-11-10 10:00,SOXX,SOXX +0.5% vs prev close,+1.60% from previous close,149.11,regular,default
+2026-11-10 10:00,SOXX,SOXX +1.0% vs prev close,+1.60% from previous close,149.11,regular,default
+2026-11-10 10:00,SOXX,SOXX 5-min move,+1.22% within five minutes,149.11,regular,default
+2026-11-10 10:00,SOXL,SOXL 5-min move,+3.63% within five minutes,58.9357,regular,high
+2026-11-10 10:00,AMD,Research stock 5% move,+5.06% from previous close,534.305,regular,default
+2026-11-10 10:20,SOXX,SOXX 5-min move,-0.63% within five minutes,147.98,regular,default
+2026-11-10 10:20,SOXL,SOXL 5-min move,-1.85% within five minutes,57.635,regular,high
+2026-11-10 10:40,SOXX,SOXX 5-min move,-0.92% within five minutes,146.61,regular,default
+2026-11-10 10:40,SOXL,SOXL 5-min move,-2.70% within five minutes,56.0501,regular,high
+2026-11-10 10:45,SOXX,SOXX VWAP cross,crossed below VWAP 146.45,146.1,regular,default
+2026-11-10 10:45,NVDA,Research stock 5% move,-5.01% from previous close,169.71,regular,default
+2026-11-10 10:55,QQQ,QQQ 1% vs prev close,-1.00% from previous close,672.55,regular,default
+2026-11-10 11:00,MU,Key semi 3% move,-3.33% from previous close,708.73,regular,default
+2026-11-10 11:05,SOXX,SOXX 5-min move,+0.70% within five minutes,146.21,regular,default
+2026-11-10 11:05,SOXL,SOXL 5-min move,+2.19% within five minutes,55.63,regular,high
+2026-11-10 11:10,SOXX,SOXX VWAP cross,crossed above VWAP 146.35,146.53,regular,default
+2026-11-10 11:15,SOXX,SOXX VWAP cross,crossed below VWAP 146.35,146.28,regular,default
+2026-11-10 11:40,SOXX,SOXX 5-min move,-0.63% within five minutes,144.99,regular,default
+2026-11-10 11:40,SOXL,SOXL 5-min move,-1.99% within five minutes,54.19,regular,high
+2026-11-10 11:45,SOXX,SOXX RVOL > 1.5x,relative volume 3.98x,145.085,regular,default
+2026-11-10 11:45,SOXX,SOXX RVOL > 2.0x,relative volume 3.98x,145.085,regular,high
+2026-11-10 11:50,SOXX,SOXX 5-min move,-0.62% within five minutes,144.18,regular,default
+2026-11-10 11:50,SOXL,SOXL 5-min move,-1.95% within five minutes,53.23,regular,high
+2026-11-10 11:50,INTC,Key semi 3% move,-3.27% from previous close,57.43,regular,default
+2026-11-10 12:00,SOXX,SOXX -2.0% vs prev close,-2.13% from previous close,143.64,regular,default
+2026-11-10 12:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.34x,143.64,regular,high
+2026-11-10 12:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.80x,143.875,regular,high
+2026-11-10 12:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.18x,144.33,regular,high
+2026-11-10 12:40,SOXX,SOXX 5-min move,-0.53% within five minutes,143.45,regular,default
+2026-11-10 12:40,SOXL,SOXL 5-min move,-1.61% within five minutes,52.4299,regular,high
+2026-11-10 12:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.21x,144.055,regular,high
+2026-11-10 13:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.72x,145.5034,regular,default
+2026-11-10 14:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.67x,145.45,regular,default
+2026-11-10 14:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.58x,145.5331,regular,high
+2026-11-10 15:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.57x,145.65,regular,default
+2026-11-10 15:15,SOXX,SOXX VWAP cross,crossed above VWAP 145.97,146.0285,regular,default
+2026-11-10 15:20,SOXX,SOXX VWAP cross,crossed below VWAP 145.97,145.95,regular,default
+2026-11-10 15:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.83x,145.95,regular,default
+2026-11-10 15:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.83x,145.95,regular,high
+2026-11-10 15:25,SOXX,SOXX VWAP cross,crossed above VWAP 145.97,146.43,regular,default
+2026-11-10 15:30,SOXX,SOXX RVOL > 2.0x,relative volume 4.15x,146.455,regular,high
+2026-11-10 15:40,SOXX,SOXX VWAP cross,crossed below VWAP 145.98,145.84,regular,default
+2026-11-10 15:50,SOXX,SOXX VWAP cross,crossed above VWAP 145.98,146.19,regular,default
+2026-11-10 15:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.71x,146.61,regular,default
+2026-11-10 16:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.79x,146.45,regular,high
+2026-11-11 09:35,SOXX,SOXX +0.5% vs prev close,+4.09% from previous close,152.58,regular,default
+2026-11-11 09:35,SOXX,SOXX +1.0% vs prev close,+4.09% from previous close,152.58,regular,default
+2026-11-11 09:35,SOXX,SOXX +2.0% vs prev close,+4.09% from previous close,152.58,regular,default
+2026-11-11 09:35,QQQ,QQQ 1% vs prev close,+1.84% from previous close,687.19,regular,default
+2026-11-11 09:35,AMD,Key semi 3% move,+3.30% from previous close,532.22,regular,default
+2026-11-11 09:35,AVGO,Key semi 3% move,+5.95% from previous close,351.722,regular,default
+2026-11-11 09:35,AVGO,Research stock 5% move,+5.95% from previous close,351.722,regular,default
+2026-11-11 09:35,MU,Key semi 3% move,+6.05% from previous close,768.965,regular,default
+2026-11-11 09:35,MU,Research stock 5% move,+6.05% from previous close,768.965,regular,default
+2026-11-11 09:35,TSM,Key semi 3% move,+4.01% from previous close,412.36,regular,default
+2026-11-11 09:35,INTC,Key semi 3% move,+6.10% from previous close,61.675,regular,default
+2026-11-11 09:35,INTC,Research stock 5% move,+6.10% from previous close,61.675,regular,default
+2026-11-11 09:40,NVDA,Key semi 3% move,+3.36% from previous close,174.57,regular,default
+2026-11-11 09:45,SOXX,SOXX 5-min move,-0.68% within five minutes,151.72,regular,default
+2026-11-11 09:45,SOXL,SOXL 5-min move,-1.86% within five minutes,61.85,regular,high
+2026-11-11 10:00,SOXX,SOXX VWAP cross,crossed above VWAP 152.50,152.875,regular,default
+2026-11-11 10:10,AMD,Research stock 5% move,+5.43% from previous close,543.17,regular,default
+2026-11-11 10:30,SOXX,SOXX 5-min move,+0.85% within five minutes,154.45,regular,default
+2026-11-11 10:30,SOXX,SOXX opening-range breakout,above 30-min high 154.04,154.45,regular,default
+2026-11-11 10:30,SOXL,SOXL 5-min move,+2.34% within five minutes,64.985,regular,high
+2026-11-11 12:35,TSM,Research stock 5% move,+5.03% from previous close,416.435,regular,default
+2026-11-11 13:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.39x,158.155,regular,high
+2026-11-11 14:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.81x,157.82,regular,default
+2026-11-11 14:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.22x,157.39,regular,high
+2026-11-11 14:20,SOXX,SOXX RVOL > 2.0x,relative volume 4.54x,156.46,regular,high
+2026-11-11 15:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.16x,155.89,regular,high
+2026-11-11 15:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.81x,155.68,regular,high
+2026-11-12 09:35,SOXX,SOXX -0.5% vs prev close,-1.87% from previous close,152.495,regular,default
+2026-11-12 09:35,SOXX,SOXX -1.0% vs prev close,-1.87% from previous close,152.495,regular,default
+2026-11-12 09:35,NVDA,Key semi 3% move,-10.06% from previous close,156.258,regular,default
+2026-11-12 09:35,NVDA,Research stock 5% move,-10.06% from previous close,156.258,regular,default
+2026-11-12 09:35,AVGO,Key semi 3% move,+4.74% from previous close,361.6,regular,default
+2026-11-12 09:35,MU,Key semi 3% move,-3.24% from previous close,785.0033,regular,default
+2026-11-12 09:35,INTC,Key semi 3% move,-3.46% from previous close,60.34,regular,default
+2026-11-12 09:40,SOXX,SOXX 5-min move,+0.97% within five minutes,153.97,regular,default
+2026-11-12 09:40,SOXL,SOXL 5-min move,+3.03% within five minutes,64.2999,regular,high
+2026-11-12 09:40,AMD,Key semi 3% move,+3.35% from previous close,571.4,regular,default
+2026-11-12 09:40,AVGO,Research stock 5% move,+5.48% from previous close,364.14,regular,default
+2026-11-12 09:50,SOXX,SOXX 5-min move,-0.69% within five minutes,152.62,regular,default
+2026-11-12 09:50,SOXL,SOXL 5-min move,-2.11% within five minutes,62.55,regular,high
+2026-11-12 10:05,SOXX,SOXX 5-min move,-0.54% within five minutes,152.55,regular,default
+2026-11-12 10:05,SOXX,SOXX VWAP cross,crossed below VWAP 152.62,152.55,regular,default
+2026-11-12 10:05,SOXL,SOXL 5-min move,-1.67% within five minutes,62.43,regular,high
+2026-11-12 10:10,SOXX,SOXX -2.0% vs prev close,-2.36% from previous close,151.725,regular,default
+2026-11-12 10:10,SOXX,SOXX 5-min move,-0.54% within five minutes,151.725,regular,default
+2026-11-12 10:10,SOXL,SOXL 5-min move,-1.63% within five minutes,61.4095,regular,high
+2026-11-12 10:10,MU,Research stock 5% move,-5.34% from previous close,767.94,regular,default
+2026-11-12 10:20,SOXX,SOXX 5-min move,+0.60% within five minutes,153.27,regular,default
+2026-11-12 10:20,SOXX,SOXX VWAP cross,crossed above VWAP 152.51,153.27,regular,default
+2026-11-12 10:20,SOXL,SOXL 5-min move,+1.87% within five minutes,63.375,regular,high
+2026-11-12 10:45,SOXX,SOXX 5-min move,+0.61% within five minutes,154.15,regular,default
+2026-11-12 10:45,SOXL,SOXL 5-min move,+1.90% within five minutes,64.5,regular,high
+2026-11-12 10:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.46x,153.85,regular,high
+2026-11-12 10:55,SOXX,SOXX 5-min move,+1.09% within five minutes,155.52,regular,default
+2026-11-12 10:55,SOXX,SOXX opening-range breakout,above 30-min high 154.57,155.52,regular,default
+2026-11-12 10:55,SOXL,SOXL 5-min move,+3.32% within five minutes,66.21,regular,high
+2026-11-12 11:00,SOXX,SOXX +0.5% vs prev close,+0.57% from previous close,156.28,regular,default
+2026-11-12 11:00,AMD,Research stock 5% move,+5.62% from previous close,583.99,regular,default
+2026-11-12 11:05,SOXX,SOXX 5-min move,-0.56% within five minutes,155.4041,regular,default
+2026-11-12 11:05,SOXL,SOXL 5-min move,-1.66% within five minutes,66.0821,regular,high
+2026-11-12 11:10,SOXX,SOXX +1.0% vs prev close,+1.03% from previous close,157.001,regular,default
+2026-11-12 11:10,SOXX,SOXX 5-min move,+1.03% within five minutes,157.001,regular,default
+2026-11-12 11:10,SOXL,SOXL 5-min move,+3.10% within five minutes,68.128,regular,high
+2026-11-12 12:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.11x,155.8157,regular,high
+2026-11-12 14:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.30x,155.05,regular,default
+2026-11-12 14:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.30x,155.05,regular,high
+2026-11-12 14:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.66x,154.92,regular,default
+2026-11-12 15:30,SOXX,SOXX RVOL > 1.5x,relative volume 2.45x,154.35,regular,default
+2026-11-12 15:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.45x,154.35,regular,high
+2026-11-12 15:35,SOXX,SOXX VWAP cross,crossed below VWAP 154.06,154.04,regular,default
+2026-11-12 15:40,SOXX,SOXX VWAP cross,crossed above VWAP 154.06,154.49,regular,default
+2026-11-12 15:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.57x,154.5596,regular,default
+2026-11-12 16:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.79x,154.99,regular,default
+2026-11-13 09:35,SOXX,SOXX -0.5% vs prev close,-1.16% from previous close,153.185,regular,default
+2026-11-13 09:35,SOXX,SOXX -1.0% vs prev close,-1.16% from previous close,153.185,regular,default
+2026-11-13 09:35,AMD,Key semi 3% move,-3.72% from previous close,563.535,regular,default
+2026-11-13 09:40,SOXX,SOXX RVOL > 2.0x,relative volume 3.89x,152.44,regular,high
+2026-11-13 09:40,SOXL,SOXL 5-min move,-1.53% within five minutes,62.2182,regular,high
+2026-11-13 09:40,AVGO,Key semi 3% move,-3.25% from previous close,352.525,regular,default
+2026-11-13 09:45,SOXX,SOXX -2.0% vs prev close,-2.65% from previous close,150.88,regular,default
+2026-11-13 09:45,SOXX,SOXX 5-min move,-1.02% within five minutes,150.88,regular,default
+2026-11-13 09:45,SOXL,SOXL 5-min move,-3.08% within five minutes,60.3013,regular,high
+2026-11-13 09:45,AMD,Research stock 5% move,-5.82% from previous close,551.245,regular,default
+2026-11-13 09:50,SOXX,SOXX 5-min move,-0.58% within five minutes,150.01,regular,default
+2026-11-13 09:50,SOXL,SOXL 5-min move,-1.92% within five minutes,59.145,regular,high
+2026-11-13 09:50,AVGO,Research stock 5% move,-5.08% from previous close,345.85,regular,default
+2026-11-13 09:55,INTC,Key semi 3% move,-3.09% from previous close,59.31,regular,default
+2026-11-13 10:00,SOXX,SOXX 5-min move,-0.97% within five minutes,148.8,regular,default
+2026-11-13 10:00,SOXL,SOXL 5-min move,-3.18% within five minutes,57.6294,regular,high
+2026-11-13 10:00,QQQ,QQQ 1% vs prev close,-1.02% from previous close,681.16,regular,default
+2026-11-13 10:00,MU,Key semi 3% move,-3.19% from previous close,772.955,regular,default
+2026-11-13 10:05,SOXX,SOXX 5-min move,-0.64% within five minutes,147.85,regular,default
+2026-11-13 10:05,SOXX,SOXX opening-range breakdown,below 30-min low 148.52,147.85,regular,default
+2026-11-13 10:05,SOXL,SOXL 5-min move,-2.06% within five minutes,56.44,regular,high
+2026-11-13 10:15,SOXX,SOXX 5-min move,-1.03% within five minutes,146.55,regular,default
+2026-11-13 10:15,SOXL,SOXL 5-min move,-3.40% within five minutes,54.7938,regular,high
+2026-11-13 10:15,NVDA,Key semi 3% move,-3.56% from previous close,160.27,regular,default
+2026-11-13 10:15,INTC,Research stock 5% move,-5.57% from previous close,57.79,regular,default
+2026-11-13 10:20,TSM,Key semi 3% move,-3.02% from previous close,393.26,regular,default
+2026-11-13 10:35,SOXX,SOXX 5-min move,-0.63% within five minutes,146.2125,regular,default
+2026-11-13 10:35,SOXL,SOXL 5-min move,-2.13% within five minutes,54.36,regular,high
+2026-11-13 10:40,SOXX,SOXX 5-min move,-0.50% within five minutes,145.475,regular,default
+2026-11-13 10:40,SOXL,SOXL 5-min move,-1.73% within five minutes,53.42,regular,high
+2026-11-13 10:40,MU,Research stock 5% move,-5.10% from previous close,757.7286,regular,default
+2026-11-13 11:05,SOXX,SOXX 5-min move,-0.76% within five minutes,145.115,regular,default
+2026-11-13 11:05,SOXL,SOXL 5-min move,-2.61% within five minutes,52.96,regular,high
+2026-11-13 11:10,SOXX,SOXX 5-min move,+0.53% within five minutes,145.89,regular,default
+2026-11-13 11:10,SOXL,SOXL 5-min move,+1.87% within five minutes,53.95,regular,high
+2026-11-13 11:30,SOXX,SOXX 5-min move,+0.51% within five minutes,146.79,regular,default
+2026-11-13 11:30,SOXL,SOXL 5-min move,+1.67% within five minutes,55.04,regular,high
+2026-11-13 11:40,SOXX,SOXX 5-min move,-0.55% within five minutes,146.12,regular,default
+2026-11-13 11:40,SOXL,SOXL 5-min move,-1.77% within five minutes,54.255,regular,high
+2026-11-13 11:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.73x,146.97,regular,default
+2026-11-13 12:10,SOXX,SOXX 5-min move,+0.66% within five minutes,147.97,regular,default
+2026-11-13 12:10,SOXX,SOXX RVOL > 2.0x,relative volume 4.93x,147.97,regular,high
+2026-11-13 12:10,SOXL,SOXL 5-min move,+2.17% within five minutes,56.55,regular,high
+2026-11-13 12:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.00x,147.86,regular,high
+2026-11-13 13:00,SOXX,SOXX RVOL > 1.5x,relative volume 2.06x,147.655,regular,default
+2026-11-13 13:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.06x,147.655,regular,high
+2026-11-13 13:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.54x,147.58,regular,default
+2026-11-13 13:35,SOXX,SOXX VWAP cross,crossed above VWAP 148.03,148.095,regular,default
+2026-11-13 13:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.24x,148.25,regular,default
+2026-11-13 13:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.24x,148.25,regular,high
+2026-11-13 14:00,SOXX,SOXX RVOL > 1.5x,relative volume 2.48x,148.7298,regular,default
+2026-11-13 14:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.48x,148.7298,regular,high
+2026-11-13 14:20,SOXX,SOXX RVOL > 2.0x,relative volume 5.15x,149.47,regular,high
+2026-11-13 14:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.58x,148.49,regular,default
+2026-11-13 15:00,SOXX,SOXX 5-min move,+0.51% within five minutes,149.19,regular,default
+2026-11-13 15:00,SOXX,SOXX RVOL > 1.5x,relative volume 2.25x,149.19,regular,default
+2026-11-13 15:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.25x,149.19,regular,high
+2026-11-13 15:00,SOXL,SOXL 5-min move,+1.69% within five minutes,58.14,regular,high
+2026-11-13 15:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.26x,149.49,regular,high
+2026-11-13 15:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.70x,148.77,regular,default
+2026-11-13 15:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.07x,148.84,regular,high
+2026-11-13 15:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.16x,149.44,regular,high
+2026-11-13 16:00,SOXX,SOXX 5-min move,-0.52% within five minutes,149.34,regular,default
+2026-11-13 16:00,SOXL,SOXL 5-min move,-1.62% within five minutes,58.3499,regular,high
+2026-11-16 09:35,SOXX,SOXX -0.5% vs prev close,-5.39% from previous close,141.25,regular,default
+2026-11-16 09:35,SOXX,SOXX -1.0% vs prev close,-5.39% from previous close,141.25,regular,default
+2026-11-16 09:35,SOXX,SOXX -2.0% vs prev close,-5.39% from previous close,141.25,regular,default
+2026-11-16 09:35,QQQ,QQQ 1% vs prev close,-1.76% from previous close,667.94,regular,default
+2026-11-16 09:35,AMD,Key semi 3% move,-4.44% from previous close,510.345,regular,default
+2026-11-16 09:35,AVGO,Key semi 3% move,-5.09% from previous close,329.36,regular,default
+2026-11-16 09:35,AVGO,Research stock 5% move,-5.09% from previous close,329.36,regular,default
+2026-11-16 09:35,MU,Key semi 3% move,-7.40% from previous close,720.71,regular,default
+2026-11-16 09:35,MU,Research stock 5% move,-7.40% from previous close,720.71,regular,default
+2026-11-16 09:35,TSM,Key semi 3% move,-5.02% from previous close,378.701,regular,default
+2026-11-16 09:35,TSM,Research stock 5% move,-5.02% from previous close,378.701,regular,default
+2026-11-16 09:35,INTC,Key semi 3% move,-6.40% from previous close,55.8414,regular,default
+2026-11-16 09:35,INTC,Research stock 5% move,-6.40% from previous close,55.8414,regular,default
+2026-11-16 09:40,SOXX,SOXX 5-min move,+1.56% within five minutes,143.455,regular,default
+2026-11-16 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 142.07,143.455,regular,default
+2026-11-16 09:40,SOXL,SOXL 5-min move,+5.22% within five minutes,51.4,regular,high
+2026-11-16 09:45,SOXX,SOXX 5-min move,+0.67% within five minutes,144.415,regular,default
+2026-11-16 09:45,SOXL,SOXL 5-min move,+2.20% within five minutes,52.53,regular,high
+2026-11-16 09:50,SOXX,SOXX 5-min move,-0.63% within five minutes,143.5,regular,default
+2026-11-16 09:50,SOXL,SOXL 5-min move,-2.11% within five minutes,51.42,regular,high
+2026-11-16 10:05,SOXX,SOXX 5-min move,-0.87% within five minutes,141.57,regular,default
+2026-11-16 10:05,SOXX,SOXX VWAP cross,crossed below VWAP 142.51,141.57,regular,default
+2026-11-16 10:05,SOXL,SOXL 5-min move,-2.89% within five minutes,49.205,regular,high
+2026-11-16 10:30,AMD,Research stock 5% move,-5.33% from previous close,505.6,regular,default
+2026-11-16 10:35,SOXX,SOXX RVOL > 2.0x,relative volume 3.16x,141.46,regular,high
+2026-11-16 10:50,SOXX,SOXX 5-min move,+0.53% within five minutes,142.63,regular,default
+2026-11-16 10:50,SOXX,SOXX VWAP cross,crossed above VWAP 142.27,142.63,regular,default
+2026-11-16 10:50,SOXL,SOXL 5-min move,+1.72% within five minutes,50.44,regular,high
+2026-11-16 11:25,SOXX,SOXX 5-min move,+0.56% within five minutes,143.825,regular,default
+2026-11-16 11:25,SOXL,SOXL 5-min move,+1.80% within five minutes,51.8271,regular,high
+2026-11-16 11:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.61x,143.915,regular,high
+2026-11-16 12:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.70x,143.19,regular,default
+2026-11-16 12:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.28x,142.72,regular,default
+2026-11-16 12:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.28x,142.72,regular,high
+2026-11-16 12:20,NVDA,Key semi 3% move,-3.15% from previous close,157.725,regular,default
+2026-11-16 12:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.07x,142.6,regular,high
+2026-11-16 13:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.78x,142.4901,regular,default
+2026-11-16 13:05,SOXX,SOXX VWAP cross,crossed below VWAP 142.48,142.15,regular,default
+2026-11-16 13:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.40x,142.15,regular,high
+2026-11-16 13:50,SOXX,SOXX VWAP cross,crossed above VWAP 142.43,142.4697,regular,default
+2026-11-16 14:05,SOXX,SOXX VWAP cross,crossed below VWAP 142.43,142.365,regular,default
+2026-11-16 14:10,SOXX,SOXX VWAP cross,crossed above VWAP 142.43,142.565,regular,default
+2026-11-16 14:25,SOXX,SOXX RVOL > 1.5x,relative volume 1.78x,142.62,regular,default
+2026-11-16 14:35,SOXX,SOXX VWAP cross,crossed below VWAP 142.43,142.18,regular,default
+2026-11-16 14:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.51x,141.97,regular,default
+2026-11-16 14:55,SOXX,SOXX 5-min move,+0.65% within five minutes,142.935,regular,default
+2026-11-16 14:55,SOXX,SOXX VWAP cross,crossed above VWAP 142.43,142.935,regular,default
+2026-11-16 14:55,SOXX,SOXX RVOL > 1.5x,relative volume 2.42x,142.935,regular,default
+2026-11-16 14:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.42x,142.935,regular,high
+2026-11-16 14:55,SOXL,SOXL 5-min move,+2.09% within five minutes,50.79,regular,high
+2026-11-16 15:05,SOXX,SOXX VWAP cross,crossed below VWAP 142.43,142.43,regular,default
+2026-11-16 15:10,SOXX,SOXX VWAP cross,crossed above VWAP 142.43,142.54,regular,default
+2026-11-16 15:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.84x,142.54,regular,default
+2026-11-16 15:15,SOXX,SOXX 5-min move,-0.72% within five minutes,141.52,regular,default
+2026-11-16 15:15,SOXX,SOXX VWAP cross,crossed below VWAP 142.43,141.52,regular,default
+2026-11-16 15:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.15x,141.52,regular,high
+2026-11-16 15:15,SOXL,SOXL 5-min move,-2.33% within five minutes,49.135,regular,high
+2026-11-16 15:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.94x,141.08,regular,default
+2026-11-16 15:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.06x,141.15,regular,high
+2026-11-16 15:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.24x,141.645,regular,high
+2026-11-17 09:40,SOXX,SOXX 5-min move,+0.50% within five minutes,141.86,regular,default
+2026-11-17 09:40,SOXX,SOXX VWAP cross,crossed above VWAP 141.68,141.86,regular,default
+2026-11-17 09:40,SOXL,SOXL 5-min move,+1.65% within five minutes,49.43,regular,high
+2026-11-17 09:45,SOXX,SOXX VWAP cross,crossed below VWAP 141.77,141.74,regular,default
+2026-11-17 09:45,SOXX,SOXX RVOL > 1.5x,relative volume 2.11x,141.74,regular,default
+2026-11-17 09:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.11x,141.74,regular,high
+2026-11-17 09:50,SOXX,SOXX +0.5% vs prev close,+0.68% from previous close,142.18,regular,default
+2026-11-17 09:50,SOXX,SOXX VWAP cross,crossed above VWAP 141.79,142.18,regular,default
+2026-11-17 09:55,SOXX,SOXX VWAP cross,crossed below VWAP 141.78,141.73,regular,default
+2026-11-17 10:00,SOXX,SOXX 5-min move,+0.51% within five minutes,142.45,regular,default
+2026-11-17 10:00,SOXX,SOXX VWAP cross,crossed above VWAP 141.82,142.45,regular,default
+2026-11-17 10:00,SOXX,SOXX RVOL > 1.5x,relative volume 3.45x,142.45,regular,default
+2026-11-17 10:00,SOXX,SOXX RVOL > 2.0x,relative volume 3.45x,142.45,regular,high
+2026-11-17 10:00,SOXL,SOXL 5-min move,+1.71% within five minutes,50.06,regular,high
+2026-11-17 10:05,SOXX,SOXX VWAP cross,crossed below VWAP 141.83,141.74,regular,default
+2026-11-17 10:05,SOXL,SOXL 5-min move,-1.51% within five minutes,49.305,regular,high
+2026-11-17 10:10,SOXX,SOXX 5-min move,-0.73% within five minutes,140.71,regular,default
+2026-11-17 10:10,SOXX,SOXX opening-range breakdown,below 30-min low 140.87,140.71,regular,default
+2026-11-17 10:10,SOXL,SOXL 5-min move,-2.24% within five minutes,48.1999,regular,high
+2026-11-17 10:10,MU,Key semi 3% move,-3.06% from previous close,697.0,regular,default
+2026-11-17 10:35,SOXX,SOXX -0.5% vs prev close,-1.30% from previous close,139.39,regular,default
+2026-11-17 10:35,SOXX,SOXX -1.0% vs prev close,-1.30% from previous close,139.39,regular,default
+2026-11-17 10:35,SOXX,SOXX 5-min move,-0.97% within five minutes,139.39,regular,default
+2026-11-17 10:35,SOXX,SOXX RVOL > 1.5x,relative volume 6.47x,139.39,regular,default
+2026-11-17 10:35,SOXX,SOXX RVOL > 2.0x,relative volume 6.47x,139.39,regular,high
+2026-11-17 10:35,SOXL,SOXL 5-min move,-2.84% within five minutes,46.8888,regular,high
+2026-11-17 10:35,TSM,Key semi 3% move,-3.62% from previous close,359.915,regular,default
+2026-11-17 10:40,QQQ,QQQ 1% vs prev close,-1.03% from previous close,654.95,regular,default
+2026-11-17 10:45,SOXX,SOXX -2.0% vs prev close,-2.28% from previous close,138.0,regular,default
+2026-11-17 10:45,SOXX,SOXX 5-min move,-0.83% within five minutes,138.0,regular,default
+2026-11-17 10:45,SOXL,SOXL 5-min move,-2.52% within five minutes,45.44,regular,high
+2026-11-17 10:45,NVDA,Key semi 3% move,-3.11% from previous close,151.2901,regular,default
+2026-11-17 10:45,MU,Research stock 5% move,-5.69% from previous close,678.1001,regular,default
+2026-11-17 10:45,INTC,Key semi 3% move,-3.70% from previous close,53.4201,regular,default
+2026-11-17 10:50,SOXX,SOXX 5-min move,-0.60% within five minutes,137.17,regular,default
+2026-11-17 10:50,SOXL,SOXL 5-min move,-1.94% within five minutes,44.56,regular,high
+2026-11-17 10:50,AMD,Key semi 3% move,-3.88% from previous close,484.69,regular,default
+2026-11-17 10:55,TSM,Research stock 5% move,-5.05% from previous close,354.6,regular,default
+2026-11-17 10:55,INTC,Research stock 5% move,-5.07% from previous close,52.66,regular,default
+2026-11-17 11:00,SOXX,SOXX 5-min move,+1.68% within five minutes,138.95,regular,default
+2026-11-17 11:00,SOXL,SOXL 5-min move,+5.33% within five minutes,46.385,regular,high
+2026-11-17 11:05,SOXX,SOXX 5-min move,+0.85% within five minutes,140.13,regular,default
+2026-11-17 11:05,SOXL,SOXL 5-min move,+2.75% within five minutes,47.66,regular,high
+2026-11-17 11:10,SOXX,SOXX VWAP cross,crossed above VWAP 140.26,140.44,regular,default
+2026-11-17 11:15,SOXX,SOXX VWAP cross,crossed below VWAP 140.25,140.17,regular,default
+2026-11-17 11:30,SOXX,SOXX RVOL > 1.5x,relative volume 2.40x,139.81,regular,default
+2026-11-17 11:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.40x,139.81,regular,high
+2026-11-17 11:50,SOXX,SOXX RVOL > 2.0x,relative volume 4.50x,138.95,regular,high
+2026-11-17 11:50,SOXL,SOXL 5-min move,-1.51% within five minutes,46.4,regular,high
+2026-11-17 12:00,SOXX,SOXX 5-min move,+0.54% within five minutes,139.13,regular,default
+2026-11-17 12:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.42x,139.13,regular,high
+2026-11-17 12:00,SOXL,SOXL 5-min move,+1.71% within five minutes,46.562,regular,high
+2026-11-17 12:10,SOXX,SOXX 5-min move,+0.70% within five minutes,139.6241,regular,default
+2026-11-17 12:10,SOXX,SOXX RVOL > 2.0x,relative volume 7.37x,139.6241,regular,high
+2026-11-17 12:10,SOXL,SOXL 5-min move,+2.13% within five minutes,47.07,regular,high
+2026-11-17 12:20,SOXX,SOXX 5-min move,+0.94% within five minutes,141.23,regular,default
+2026-11-17 12:20,SOXX,SOXX VWAP cross,crossed above VWAP 140.06,141.23,regular,default
+2026-11-17 12:20,SOXX,SOXX RVOL > 2.0x,relative volume 3.30x,141.23,regular,high
+2026-11-17 12:20,SOXL,SOXL 5-min move,+2.98% within five minutes,48.7899,regular,high
+2026-11-17 12:40,SOXX,SOXX VWAP cross,crossed below VWAP 140.10,139.99,regular,default
+2026-11-17 13:25,SOXX,SOXX VWAP cross,crossed above VWAP 140.08,140.095,regular,default
+2026-11-17 13:30,SOXX,SOXX RVOL > 1.5x,relative volume 1.61x,140.55,regular,default
+2026-11-17 13:40,SOXX,SOXX VWAP cross,crossed below VWAP 140.08,139.82,regular,default
+2026-11-17 13:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.23x,139.82,regular,default
+2026-11-17 13:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.23x,139.82,regular,high
+2026-11-17 13:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.01x,139.54,regular,default
+2026-11-17 13:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.01x,139.54,regular,high
+2026-11-17 14:05,SOXX,SOXX RVOL > 1.5x,relative volume 3.36x,139.46,regular,default
+2026-11-17 14:05,SOXX,SOXX RVOL > 2.0x,relative volume 3.36x,139.46,regular,high
+2026-11-17 14:15,SOXX,SOXX VWAP cross,crossed above VWAP 140.06,140.28,regular,default
+2026-11-17 14:20,SOXX,SOXX VWAP cross,crossed below VWAP 140.06,139.76,regular,default
+2026-11-17 14:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.40x,139.27,regular,high
+2026-11-17 14:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.68x,139.04,regular,default
+2026-11-17 15:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.12x,138.82,regular,high
+2026-11-17 15:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.58x,138.861,regular,default
+2026-11-17 15:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.84x,139.3599,regular,high
+2026-11-17 15:55,SOXX,SOXX RVOL > 2.0x,relative volume 3.25x,139.42,regular,high
+2026-11-17 16:00,SOXX,SOXX 5-min move,+1.46% within five minutes,141.45,regular,default
+2026-11-17 16:00,SOXX,SOXX VWAP cross,crossed above VWAP 139.98,141.45,regular,default
+2026-11-17 16:00,SOXL,SOXL 5-min move,+4.67% within five minutes,49.07,regular,high
+2026-11-18 09:40,SOXX,SOXX -0.5% vs prev close,-0.62% from previous close,140.58,regular,default
+2026-11-18 09:40,SOXX,SOXX 5-min move,-1.05% within five minutes,140.58,regular,default
+2026-11-18 09:40,SOXL,SOXL 5-min move,-3.10% within five minutes,48.08,regular,high
+2026-11-18 09:45,SOXX,SOXX -1.0% vs prev close,-1.28% from previous close,139.6424,regular,default
+2026-11-18 09:45,SOXX,SOXX 5-min move,-0.67% within five minutes,139.6424,regular,default
+2026-11-18 09:45,SOXL,SOXL 5-min move,-2.08% within five minutes,47.08,regular,high
+2026-11-18 09:55,SOXX,SOXX 5-min move,+0.61% within five minutes,141.01,regular,default
+2026-11-18 09:55,SOXL,SOXL 5-min move,+1.78% within five minutes,48.5083,regular,high
+2026-11-18 10:00,SOXX,SOXX +0.5% vs prev close,+0.72% from previous close,142.48,regular,default
+2026-11-18 10:00,SOXX,SOXX 5-min move,+1.04% within five minutes,142.48,regular,default
+2026-11-18 10:00,SOXX,SOXX VWAP cross,crossed above VWAP 141.73,142.48,regular,default
+2026-11-18 10:00,SOXL,SOXL 5-min move,+3.22% within five minutes,50.07,regular,high
+2026-11-18 10:10,SOXX,SOXX VWAP cross,crossed below VWAP 141.77,141.5823,regular,default
+2026-11-18 10:15,SOXX,SOXX VWAP cross,crossed above VWAP 141.78,142.18,regular,default
+2026-11-18 10:20,AVGO,Key semi 3% move,+3.26% from previous close,352.72,regular,default
+2026-11-18 10:25,SOXX,SOXX 5-min move,-0.51% within five minutes,141.79,regular,default
+2026-11-18 10:25,SOXX,SOXX VWAP cross,crossed below VWAP 142.03,141.79,regular,default
+2026-11-18 10:25,SOXX,SOXX RVOL > 1.5x,relative volume 52.77x,141.79,regular,default
+2026-11-18 10:25,SOXX,SOXX RVOL > 2.0x,relative volume 52.77x,141.79,regular,high
+2026-11-18 10:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.36x,141.6,regular,high
+2026-11-18 10:40,SOXX,SOXX 5-min move,-0.58% within five minutes,140.78,regular,default
+2026-11-18 10:40,SOXL,SOXL 5-min move,-1.75% within five minutes,48.2628,regular,high
+2026-11-18 11:00,SOXX,SOXX 5-min move,+0.58% within five minutes,141.66,regular,default
+2026-11-18 11:00,SOXX,SOXX RVOL > 1.5x,relative volume 2.42x,141.66,regular,default
+2026-11-18 11:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.42x,141.66,regular,high
+2026-11-18 11:00,SOXL,SOXL 5-min move,+1.78% within five minutes,49.1586,regular,high
+2026-11-18 11:15,SOXX,SOXX 5-min move,-0.51% within five minutes,140.6829,regular,default
+2026-11-18 11:20,SOXX,SOXX RVOL > 1.5x,relative volume 3.29x,140.1416,regular,default
+2026-11-18 11:20,SOXX,SOXX RVOL > 2.0x,relative volume 3.29x,140.1416,regular,high
+2026-11-18 11:40,MU,Key semi 3% move,-3.24% from previous close,689.345,regular,default
+2026-11-18 11:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.74x,139.7,regular,default
+2026-11-18 11:55,SOXX,SOXX RVOL > 1.5x,relative volume 2.70x,139.2999,regular,default
+2026-11-18 11:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.70x,139.2999,regular,high
+2026-11-18 12:00,SOXX,SOXX 5-min move,+0.59% within five minutes,140.12,regular,default
+2026-11-18 12:00,SOXL,SOXL 5-min move,+1.89% within five minutes,47.58,regular,high
+2026-11-18 12:25,SOXX,SOXX 5-min move,+0.51% within five minutes,141.655,regular,default
+2026-11-18 12:25,SOXX,SOXX RVOL > 1.5x,relative volume 3.13x,141.655,regular,default
+2026-11-18 12:25,SOXX,SOXX RVOL > 2.0x,relative volume 3.13x,141.655,regular,high
+2026-11-18 12:25,SOXL,SOXL 5-min move,+1.55% within five minutes,49.1799,regular,high
+2026-11-18 12:30,SOXX,SOXX 5-min move,+0.50% within five minutes,142.37,regular,default
+2026-11-18 12:30,SOXX,SOXX VWAP cross,crossed above VWAP 141.70,142.37,regular,default
+2026-11-18 12:30,AMD,Key semi 3% move,+3.53% from previous close,521.195,regular,default
+2026-11-18 12:40,SOXX,SOXX 5-min move,-0.62% within five minutes,141.56,regular,default
+2026-11-18 12:40,SOXX,SOXX VWAP cross,crossed below VWAP 141.71,141.56,regular,default
+2026-11-18 12:40,SOXL,SOXL 5-min move,-1.84% within five minutes,49.0679,regular,high
+2026-11-18 12:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.85x,141.27,regular,default
+2026-11-18 13:10,SOXX,SOXX RVOL > 1.5x,relative volume 2.13x,140.6,regular,default
+2026-11-18 13:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.13x,140.6,regular,high
+2026-11-18 13:45,SOXX,SOXX VWAP cross,crossed above VWAP 141.68,141.81,regular,default
+2026-11-18 13:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.90x,141.81,regular,default
+2026-11-18 13:50,SOXX,SOXX VWAP cross,crossed below VWAP 141.68,141.65,regular,default
+2026-11-18 13:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.85x,141.49,regular,default
+2026-11-18 14:05,SOXX,SOXX 5-min move,-0.50% within five minutes,140.73,regular,default
+2026-11-18 14:05,SOXL,SOXL 5-min move,-1.51% within five minutes,48.19,regular,high
+2026-11-18 14:10,SOXX,SOXX RVOL > 1.5x,relative volume 2.56x,140.23,regular,default
+2026-11-18 14:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.56x,140.23,regular,high
+2026-11-18 14:30,SOXX,SOXX RVOL > 1.5x,relative volume 1.53x,141.225,regular,default
+2026-11-18 14:50,NVDA,Key semi 3% move,-3.06% from previous close,150.7,regular,default
+2026-11-18 15:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.60x,141.4,regular,default
+2026-11-18 16:00,SOXX,SOXX VWAP cross,crossed above VWAP 141.62,141.83,regular,default
+2026-11-18 16:00,AMD,Research stock 5% move,+5.44% from previous close,530.81,regular,default
+2026-11-19 09:35,SOXX,SOXX +0.5% vs prev close,+3.88% from previous close,147.35,regular,default
+2026-11-19 09:35,SOXX,SOXX +1.0% vs prev close,+3.88% from previous close,147.35,regular,default
+2026-11-19 09:35,SOXX,SOXX +2.0% vs prev close,+3.88% from previous close,147.35,regular,default
+2026-11-19 09:35,QQQ,QQQ 1% vs prev close,+2.28% from previous close,674.54,regular,default
+2026-11-19 09:35,NVDA,Key semi 3% move,+3.94% from previous close,156.91,regular,default
+2026-11-19 09:35,AVGO,Key semi 3% move,+3.64% from previous close,366.945,regular,default
+2026-11-19 09:35,MU,Key semi 3% move,+6.27% from previous close,749.477,regular,default
+2026-11-19 09:35,MU,Research stock 5% move,+6.27% from previous close,749.477,regular,default
+2026-11-19 09:35,INTC,Key semi 3% move,+7.21% from previous close,58.61,regular,default
+2026-11-19 09:35,INTC,Research stock 5% move,+7.21% from previous close,58.61,regular,default
+2026-11-19 09:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.07x,147.005,regular,default
+2026-11-19 09:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.07x,147.005,regular,high
+2026-11-19 09:45,SOXX,SOXX 5-min move,+0.70% within five minutes,148.04,regular,default
+2026-11-19 09:45,SOXL,SOXL 5-min move,+1.90% within five minutes,55.75,regular,high
+2026-11-19 09:45,AMD,Key semi 3% move,+3.69% from previous close,549.705,regular,default
+2026-11-19 09:45,TSM,Key semi 3% move,+3.06% from previous close,373.7,regular,default
+2026-11-19 09:55,SOXX,SOXX 5-min move,-0.71% within five minutes,147.36,regular,default
+2026-11-19 09:55,SOXL,SOXL 5-min move,-1.99% within five minutes,55.0805,regular,high
+2026-11-19 10:05,SOXX,SOXX 5-min move,+0.63% within five minutes,148.245,regular,default
+2026-11-19 10:05,SOXL,SOXL 5-min move,+1.83% within five minutes,56.0,regular,high
+2026-11-19 10:15,SOXX,SOXX 5-min move,-0.89% within five minutes,146.27,regular,default
+2026-11-19 10:15,SOXX,SOXX VWAP cross,crossed below VWAP 147.31,146.27,regular,default
+2026-11-19 10:15,SOXX,SOXX RVOL > 1.5x,relative volume 2.40x,146.27,regular,default
+2026-11-19 10:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.40x,146.27,regular,high
+2026-11-19 10:15,SOXL,SOXL 5-min move,-2.37% within five minutes,54.0,regular,high
+2026-11-19 10:20,SOXX,SOXX 5-min move,-0.75% within five minutes,145.17,regular,default
+2026-11-19 10:20,SOXX,SOXX opening-range breakdown,below 30-min low 145.53,145.17,regular,default
+2026-11-19 10:20,SOXL,SOXL 5-min move,-2.27% within five minutes,52.7768,regular,high
+2026-11-19 10:30,SOXX,SOXX 5-min move,-0.64% within five minutes,144.3755,regular,default
+2026-11-19 10:30,SOXL,SOXL 5-min move,-1.91% within five minutes,51.94,regular,high
+2026-11-19 10:35,SOXX,SOXX 5-min move,-1.10% within five minutes,142.785,regular,default
+2026-11-19 10:35,SOXL,SOXL 5-min move,-3.09% within five minutes,50.335,regular,high
+2026-11-19 10:35,AMD,Key semi 3% move,-3.95% from previous close,509.2,regular,default
+2026-11-19 10:40,SOXX,SOXX 5-min move,-0.96% within five minutes,141.41,regular,default
+2026-11-19 10:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.98x,141.41,regular,high
+2026-11-19 10:40,SOXL,SOXL 5-min move,-2.93% within five minutes,48.86,regular,high
+2026-11-19 10:40,AMD,Research stock 5% move,-7.38% from previous close,491.015,regular,default
+2026-11-19 10:45,SOXX,SOXX 5-min move,+0.57% within five minutes,142.22,regular,default
+2026-11-19 10:45,SOXL,SOXL 5-min move,+1.82% within five minutes,49.7499,regular,high
+2026-11-19 10:50,SOXL,SOXL 5-min move,-1.51% within five minutes,49.0001,regular,high
+2026-11-19 11:00,SOXX,SOXX 5-min move,+1.10% within five minutes,143.3182,regular,default
+2026-11-19 11:00,SOXL,SOXL 5-min move,+3.28% within five minutes,50.867,regular,high
+2026-11-19 11:10,SOXX,SOXX 5-min move,-0.52% within five minutes,142.565,regular,default
+2026-11-19 11:10,SOXL,SOXL 5-min move,-1.53% within five minutes,50.08,regular,high
+2026-11-19 11:15,SOXX,SOXX 5-min move,+0.50% within five minutes,143.28,regular,default
+2026-11-19 11:15,SOXL,SOXL 5-min move,+1.51% within five minutes,50.835,regular,high
+2026-11-19 11:40,SOXX,SOXX 5-min move,+0.60% within five minutes,144.055,regular,default
+2026-11-19 11:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.33x,144.055,regular,default
+2026-11-19 11:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.33x,144.055,regular,high
+2026-11-19 11:40,SOXL,SOXL 5-min move,+1.75% within five minutes,51.63,regular,high
+2026-11-19 11:55,SOXX,SOXX 5-min move,-1.16% within five minutes,141.96,regular,default
+2026-11-19 11:55,SOXX,SOXX RVOL > 1.5x,relative volume 5.92x,141.96,regular,default
+2026-11-19 11:55,SOXX,SOXX RVOL > 2.0x,relative volume 5.92x,141.96,regular,high
+2026-11-19 11:55,SOXL,SOXL 5-min move,-3.35% within five minutes,49.4449,regular,high
+2026-11-19 12:00,SOXX,SOXX -0.5% vs prev close,-0.82% from previous close,140.69,regular,default
+2026-11-19 12:00,SOXX,SOXX 5-min move,-0.89% within five minutes,140.69,regular,default
+2026-11-19 12:00,SOXL,SOXL 5-min move,-2.72% within five minutes,48.0999,regular,high
+2026-11-19 12:05,SOXX,SOXX -1.0% vs prev close,-2.23% from previous close,138.69,regular,default
+2026-11-19 12:05,SOXX,SOXX -2.0% vs prev close,-2.23% from previous close,138.69,regular,default
+2026-11-19 12:05,SOXX,SOXX 5-min move,-1.42% within five minutes,138.69,regular,default
+2026-11-19 12:05,SOXL,SOXL 5-min move,-4.24% within five minutes,46.06,regular,high
+2026-11-19 12:05,QQQ,QQQ 1% vs prev close,-1.45% from previous close,649.97,regular,default
+2026-11-19 12:25,SOXX,SOXX 5-min move,+1.69% within five minutes,140.64,regular,default
+2026-11-19 12:25,SOXL,SOXL 5-min move,+5.31% within five minutes,48.065,regular,high
+2026-11-19 12:40,SOXX,SOXX 5-min move,-0.90% within five minutes,139.98,regular,default
+2026-11-19 12:40,SOXL,SOXL 5-min move,-2.68% within five minutes,47.38,regular,high
+2026-11-19 12:50,SOXL,SOXL 5-min move,+1.63% within five minutes,47.5291,regular,high
+2026-11-19 13:00,SOXX,SOXX 5-min move,-0.63% within five minutes,139.8448,regular,default
+2026-11-19 13:00,SOXL,SOXL 5-min move,-1.87% within five minutes,47.2499,regular,high
+2026-11-19 13:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.76x,139.43,regular,default
+2026-11-19 13:15,SOXX,SOXX RVOL > 2.0x,relative volume 3.91x,138.95,regular,high
+2026-11-19 13:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.99x,140.03,regular,high
+2026-11-19 13:30,SOXL,SOXL 5-min move,+1.52% within five minutes,47.44,regular,high
+2026-11-19 13:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.17x,139.41,regular,high
+2026-11-19 14:20,SOXX,SOXX RVOL > 1.5x,relative volume 3.94x,139.13,regular,default
+2026-11-19 14:20,SOXX,SOXX RVOL > 2.0x,relative volume 3.94x,139.13,regular,high
+2026-11-19 14:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.71x,139.715,regular,default
+2026-11-19 14:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.42x,139.14,regular,high
+2026-11-19 15:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.53x,138.17,regular,default
+2026-11-19 15:05,SOXL,SOXL 5-min move,-1.54% within five minutes,45.4785,regular,high
+2026-11-19 15:20,SOXL,SOXL 5-min move,+1.52% within five minutes,46.14,regular,high
+2026-11-19 15:25,SOXX,SOXX RVOL > 1.5x,relative volume 3.22x,138.77,regular,default
+2026-11-19 15:25,SOXX,SOXX RVOL > 2.0x,relative volume 3.22x,138.77,regular,high
+2026-11-19 15:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.55x,138.85,regular,default
+2026-11-19 16:00,SOXL,SOXL 5-min move,-1.54% within five minutes,45.3,regular,high
+2026-11-19 16:00,NVDA,Key semi 3% move,-3.29% from previous close,146.0,regular,default
+2026-11-20 09:35,SOXX,SOXX -0.5% vs prev close,-4.13% from previous close,132.255,regular,default
+2026-11-20 09:35,SOXX,SOXX -1.0% vs prev close,-4.13% from previous close,132.255,regular,default
+2026-11-20 09:35,SOXX,SOXX -2.0% vs prev close,-4.13% from previous close,132.255,regular,default
+2026-11-20 09:35,SOXX,SOXX RVOL > 1.5x,relative volume 2.20x,132.255,regular,default
+2026-11-20 09:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.20x,132.255,regular,high
+2026-11-20 09:35,QQQ,QQQ 1% vs prev close,-1.55% from previous close,635.01,regular,default
+2026-11-20 09:35,NVDA,Key semi 3% move,-3.53% from previous close,140.82,regular,default
+2026-11-20 09:35,AMD,Key semi 3% move,-6.35% from previous close,458.11,regular,default
+2026-11-20 09:35,AMD,Research stock 5% move,-6.35% from previous close,458.11,regular,default
+2026-11-20 09:35,AVGO,Key semi 3% move,-3.03% from previous close,336.13,regular,default
+2026-11-20 09:35,MU,Key semi 3% move,-6.44% from previous close,645.9695,regular,default
+2026-11-20 09:35,MU,Research stock 5% move,-6.44% from previous close,645.9695,regular,default
+2026-11-20 09:35,TSM,Key semi 3% move,-4.67% from previous close,335.65,regular,default
+2026-11-20 09:35,INTC,Key semi 3% move,-3.74% from previous close,53.635,regular,default
+2026-11-20 09:50,SOXX,SOXX 5-min move,+0.88% within five minutes,133.13,regular,default
+2026-11-20 09:50,SOXX,SOXX VWAP cross,crossed above VWAP 132.84,133.13,regular,default
+2026-11-20 09:50,SOXL,SOXL 5-min move,+2.86% within five minutes,40.455,regular,high
+2026-11-20 09:55,SOXX,SOXX 5-min move,+0.77% within five minutes,134.15,regular,default
+2026-11-20 09:55,SOXL,SOXL 5-min move,+2.52% within five minutes,41.475,regular,high
+2026-11-20 10:05,SOXX,SOXX 5-min move,-0.59% within five minutes,133.66,regular,default
+2026-11-20 10:05,SOXL,SOXL 5-min move,-1.82% within five minutes,40.96,regular,high
+2026-11-20 10:10,SOXX,SOXX VWAP cross,crossed below VWAP 133.39,133.0,regular,default
+2026-11-20 10:10,SOXL,SOXL 5-min move,-1.59% within five minutes,40.31,regular,high
+2026-11-20 10:10,AVGO,Research stock 5% move,-5.32% from previous close,328.2,regular,default
+2026-11-20 10:15,SOXX,SOXX 5-min move,-0.72% within five minutes,132.04,regular,default
+2026-11-20 10:15,SOXL,SOXL 5-min move,-2.31% within five minutes,39.3771,regular,high
+2026-11-20 10:20,SOXX,SOXX 5-min move,-1.23% within five minutes,130.42,regular,default
+2026-11-20 10:20,SOXX,SOXX opening-range breakdown,below 30-min low 131.51,130.42,regular,default
+2026-11-20 10:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.26x,130.42,regular,high
+2026-11-20 10:20,SOXL,SOXL 5-min move,-3.75% within five minutes,37.9,regular,high
+2026-11-20 10:20,TSM,Research stock 5% move,-5.06% from previous close,334.29,regular,default
+2026-11-20 10:25,SOXX,SOXX 5-min move,-0.61% within five minutes,129.62,regular,default
+2026-11-20 10:25,SOXL,SOXL 5-min move,-2.32% within five minutes,37.02,regular,high
+2026-11-20 10:25,NVDA,Research stock 5% move,-5.20% from previous close,138.385,regular,default
+2026-11-20 10:35,SOXX,SOXX 5-min move,-0.54% within five minutes,129.42,regular,default
+2026-11-20 10:35,SOXL,SOXL 5-min move,-1.83% within five minutes,36.795,regular,high
+2026-11-20 10:45,SOXL,SOXL 5-min move,-1.51% within five minutes,36.141,regular,high
+2026-11-20 11:05,SOXX,SOXX 5-min move,-0.81% within five minutes,128.04,regular,default
+2026-11-20 11:05,SOXL,SOXL 5-min move,-2.74% within five minutes,35.44,regular,high
+2026-11-20 11:10,SOXX,SOXX 5-min move,+0.55% within five minutes,128.74,regular,default
+2026-11-20 11:10,SOXL,SOXL 5-min move,+1.85% within five minutes,36.0972,regular,high
+2026-11-20 11:15,SOXX,SOXX RVOL > 2.0x,relative volume 5.11x,129.18,regular,high
+2026-11-20 11:20,SOXX,SOXX 5-min move,-0.51% within five minutes,128.52,regular,default
+2026-11-20 11:20,SOXL,SOXL 5-min move,-1.79% within five minutes,35.91,regular,high
+2026-11-20 11:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.23x,127.87,regular,high
+2026-11-20 11:35,SOXL,SOXL 5-min move,-1.50% within five minutes,34.75,regular,high
+2026-11-20 12:00,SOXX,SOXX 5-min move,+0.55% within five minutes,127.24,regular,default
+2026-11-20 12:00,SOXL,SOXL 5-min move,+1.96% within five minutes,34.6411,regular,high
+2026-11-20 12:05,SOXX,SOXX 5-min move,-1.50% within five minutes,125.33,regular,default
+2026-11-20 12:05,SOXL,SOXL 5-min move,-5.39% within five minutes,32.775,regular,high
+2026-11-20 12:05,INTC,Research stock 5% move,-5.53% from previous close,52.64,regular,default
+2026-11-20 12:10,SOXX,SOXX 5-min move,+1.06% within five minutes,126.66,regular,default
+2026-11-20 12:10,SOXL,SOXL 5-min move,+3.97% within five minutes,34.075,regular,high
+2026-11-20 12:15,SOXX,SOXX 5-min move,-0.76% within five minutes,125.7015,regular,default
+2026-11-20 12:15,SOXL,SOXL 5-min move,-2.71% within five minutes,33.15,regular,high
+2026-11-20 12:35,SOXL,SOXL 5-min move,+1.71% within five minutes,33.845,regular,high
+2026-11-20 13:20,SOXX,SOXX 5-min move,+0.73% within five minutes,126.545,regular,default
+2026-11-20 13:20,SOXL,SOXL 5-min move,+2.66% within five minutes,33.96,regular,high
+2026-11-20 13:45,SOXL,SOXL 5-min move,-1.72% within five minutes,33.7405,regular,high
+2026-11-20 13:55,SOXX,SOXX 5-min move,+0.77% within five minutes,127.42,regular,default
+2026-11-20 13:55,SOXL,SOXL 5-min move,+2.77% within five minutes,34.83,regular,high
+2026-11-20 14:15,SOXX,SOXX 5-min move,-0.53% within five minutes,125.675,regular,default
+2026-11-20 14:15,SOXL,SOXL 5-min move,-1.98% within five minutes,33.125,regular,high
+2026-11-20 14:30,SOXX,SOXX 5-min move,-0.54% within five minutes,124.87,regular,default
+2026-11-20 14:30,SOXL,SOXL 5-min move,-1.97% within five minutes,32.32,regular,high
+2026-11-20 14:35,SOXL,SOXL 5-min move,-1.58% within five minutes,31.8082,regular,high
+2026-11-20 14:40,SOXX,SOXX 5-min move,+0.61% within five minutes,125.1,regular,default
+2026-11-20 14:40,SOXL,SOXL 5-min move,+2.28% within five minutes,32.535,regular,high
+2026-11-20 14:55,SOXX,SOXX RVOL > 2.0x,relative volume 4.63x,125.4,regular,high
+2026-11-20 15:05,SOXL,SOXL 5-min move,-1.52% within five minutes,32.125,regular,high
+2026-11-20 15:35,SOXX,SOXX 5-min move,-0.57% within five minutes,123.3,regular,default
+2026-11-20 15:35,SOXL,SOXL 5-min move,-2.23% within five minutes,30.7783,regular,high
+2026-11-20 15:40,SOXL,SOXL 5-min move,+1.81% within five minutes,31.335,regular,high
+2026-11-20 15:45,SOXL,SOXL 5-min move,-1.64% within five minutes,30.8217,regular,high
+2026-11-20 15:50,SOXX,SOXX 5-min move,+0.92% within five minutes,124.5,regular,default
+2026-11-20 15:50,SOXL,SOXL 5-min move,+3.64% within five minutes,31.945,regular,high
+2026-11-20 15:55,SOXX,SOXX 5-min move,-0.71% within five minutes,123.62,regular,default
+2026-11-20 15:55,SOXL,SOXL 5-min move,-2.80% within five minutes,31.05,regular,high
+2026-11-23 09:35,SOXX,SOXX +0.5% vs prev close,+12.26% from previous close,138.53,regular,default
+2026-11-23 09:35,SOXX,SOXX +1.0% vs prev close,+12.26% from previous close,138.53,regular,default
+2026-11-23 09:35,SOXX,SOXX +2.0% vs prev close,+12.26% from previous close,138.53,regular,default
+2026-11-23 09:35,QQQ,QQQ 1% vs prev close,+6.57% from previous close,648.41,regular,default
+2026-11-23 09:35,NVDA,Key semi 3% move,+27.29% from previous close,159.79,regular,default
+2026-11-23 09:35,NVDA,Research stock 5% move,+27.29% from previous close,159.79,regular,default
+2026-11-23 09:35,AMD,Key semi 3% move,+8.16% from previous close,459.035,regular,default
+2026-11-23 09:35,AMD,Research stock 5% move,+8.16% from previous close,459.035,regular,default
+2026-11-23 09:35,AVGO,Key semi 3% move,+3.24% from previous close,314.275,regular,default
+2026-11-23 09:35,MU,Key semi 3% move,+14.91% from previous close,683.1663,regular,default
+2026-11-23 09:35,MU,Research stock 5% move,+14.91% from previous close,683.1663,regular,default
+2026-11-23 09:35,TSM,Key semi 3% move,+14.72% from previous close,365.63,regular,default
+2026-11-23 09:35,TSM,Research stock 5% move,+14.72% from previous close,365.63,regular,default
+2026-11-23 09:35,INTC,Key semi 3% move,+13.15% from previous close,58.025,regular,default
+2026-11-23 09:35,INTC,Research stock 5% move,+13.15% from previous close,58.025,regular,default
+2026-11-23 10:00,SOXX,SOXX 5-min move,+1.03% within five minutes,139.2799,regular,default
+2026-11-23 10:00,SOXX,SOXX VWAP cross,crossed above VWAP 139.12,139.2799,regular,default
+2026-11-23 10:00,SOXL,SOXL 5-min move,+2.47% within five minutes,42.605,regular,high
+2026-11-23 10:10,SOXX,SOXX VWAP cross,crossed below VWAP 139.15,138.88,regular,default
+2026-11-23 10:15,SOXX,SOXX 5-min move,+1.00% within five minutes,140.275,regular,default
+2026-11-23 10:15,SOXX,SOXX VWAP cross,crossed above VWAP 139.18,140.275,regular,default
+2026-11-23 10:15,SOXL,SOXL 5-min move,+2.44% within five minutes,43.395,regular,high
+2026-11-23 10:25,SOXX,SOXX 5-min move,+0.56% within five minutes,141.64,regular,default
+2026-11-23 10:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.57x,141.37,regular,default
+2026-11-23 10:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.57x,141.37,regular,high
+2026-11-23 10:50,SOXX,SOXX 5-min move,-0.57% within five minutes,140.04,regular,default
+2026-11-23 11:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.45x,139.61,regular,high
+2026-11-23 11:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.64x,140.0705,regular,high
+2026-11-23 11:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.89x,140.449,regular,high
+2026-11-23 11:40,SOXX,SOXX 5-min move,-0.96% within five minutes,138.91,regular,default
+2026-11-23 11:40,SOXX,SOXX VWAP cross,crossed below VWAP 139.68,138.91,regular,default
+2026-11-23 11:40,SOXL,SOXL 5-min move,-2.36% within five minutes,42.37,regular,high
+2026-11-23 11:55,SOXX,SOXX VWAP cross,crossed above VWAP 139.64,139.74,regular,default
+2026-11-23 12:45,SOXX,SOXX VWAP cross,crossed below VWAP 139.67,139.24,regular,default
+2026-11-23 12:55,SOXX,SOXX 5-min move,+0.71% within five minutes,139.87,regular,default
+2026-11-23 12:55,SOXX,SOXX VWAP cross,crossed above VWAP 139.66,139.87,regular,default
+2026-11-23 12:55,SOXL,SOXL 5-min move,+1.76% within five minutes,43.1,regular,high
+2026-11-23 13:00,SOXX,SOXX VWAP cross,crossed below VWAP 139.66,139.61,regular,default
+2026-11-23 13:20,SOXX,SOXX VWAP cross,crossed above VWAP 139.66,139.69,regular,default
+2026-11-23 13:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.25x,139.935,regular,high
+2026-11-23 13:30,SOXX,SOXX VWAP cross,crossed below VWAP 139.66,139.475,regular,default
+2026-11-23 13:40,SOXX,SOXX 5-min move,-0.54% within five minutes,138.905,regular,default
+2026-11-23 13:40,SOXX,SOXX RVOL > 1.5x,relative volume 3.79x,138.905,regular,default
+2026-11-23 13:40,SOXX,SOXX RVOL > 2.0x,relative volume 3.79x,138.905,regular,high
+2026-11-23 14:05,SOXX,SOXX 5-min move,+0.84% within five minutes,139.88,regular,default
+2026-11-23 14:05,SOXX,SOXX VWAP cross,crossed above VWAP 139.65,139.88,regular,default
+2026-11-23 14:05,SOXX,SOXX RVOL > 1.5x,relative volume 4.58x,139.88,regular,default
+2026-11-23 14:05,SOXX,SOXX RVOL > 2.0x,relative volume 4.58x,139.88,regular,high
+2026-11-23 14:05,SOXL,SOXL 5-min move,+2.06% within five minutes,43.1086,regular,high
+2026-11-23 14:10,SOXX,SOXX VWAP cross,crossed below VWAP 139.64,139.42,regular,default
+2026-11-23 14:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.94x,138.565,regular,default
+2026-11-23 14:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.81x,138.39,regular,high
+2026-11-23 15:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.15x,138.66,regular,high
+2026-11-23 15:15,SOXX,SOXX 5-min move,+1.06% within five minutes,139.65,regular,default
+2026-11-23 15:15,SOXX,SOXX VWAP cross,crossed above VWAP 139.60,139.65,regular,default
+2026-11-23 15:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.62x,139.65,regular,high
+2026-11-23 15:15,SOXL,SOXL 5-min move,+2.63% within five minutes,42.96,regular,high
+2026-11-23 15:20,SOXX,SOXX VWAP cross,crossed below VWAP 139.60,139.58,regular,default
+2026-11-23 15:25,SOXX,SOXX VWAP cross,crossed above VWAP 139.60,140.07,regular,default
+2026-11-23 15:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.01x,140.07,regular,high
+2026-11-23 15:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.69x,140.35,regular,default
+2026-11-23 15:55,SOXX,SOXX 5-min move,-0.64% within five minutes,139.15,regular,default
+2026-11-23 15:55,SOXX,SOXX VWAP cross,crossed below VWAP 139.61,139.15,regular,default
+2026-11-23 15:55,SOXX,SOXX RVOL > 2.0x,relative volume 3.63x,139.15,regular,high
+2026-11-23 15:55,SOXL,SOXL 5-min move,-1.58% within five minutes,42.5676,regular,high
+2026-11-23 16:00,SOXX,SOXX 5-min move,+0.78% within five minutes,140.24,regular,default
+2026-11-23 16:00,SOXX,SOXX VWAP cross,crossed above VWAP 139.62,140.24,regular,default
+2026-11-23 16:00,SOXL,SOXL 5-min move,+1.88% within five minutes,43.37,regular,high
+2026-11-24 09:35,SOXX,SOXX -0.5% vs prev close,-5.59% from previous close,132.385,regular,default
+2026-11-24 09:35,SOXX,SOXX -1.0% vs prev close,-5.59% from previous close,132.385,regular,default
+2026-11-24 09:35,SOXX,SOXX -2.0% vs prev close,-5.59% from previous close,132.385,regular,default
+2026-11-24 09:35,QQQ,QQQ 1% vs prev close,-1.81% from previous close,639.22,regular,default
+2026-11-24 09:35,NVDA,Key semi 3% move,-5.61% from previous close,155.785,regular,default
+2026-11-24 09:35,NVDA,Research stock 5% move,-5.61% from previous close,155.785,regular,default
+2026-11-24 09:35,AMD,Key semi 3% move,-8.56% from previous close,414.6599,regular,default
+2026-11-24 09:35,AMD,Research stock 5% move,-8.56% from previous close,414.6599,regular,default
+2026-11-24 09:35,AVGO,Key semi 3% move,-3.69% from previous close,301.985,regular,default
+2026-11-24 09:35,MU,Key semi 3% move,-7.69% from previous close,653.281,regular,default
+2026-11-24 09:35,MU,Research stock 5% move,-7.69% from previous close,653.281,regular,default
+2026-11-24 09:35,INTC,Key semi 3% move,-5.20% from previous close,56.555,regular,default
+2026-11-24 09:35,INTC,Research stock 5% move,-5.20% from previous close,56.555,regular,default
+2026-11-24 09:40,SOXX,SOXX 5-min move,-1.40% within five minutes,130.53,regular,default
+2026-11-24 09:40,SOXL,SOXL 5-min move,-4.77% within five minutes,34.3314,regular,high
+2026-11-24 09:40,TSM,Key semi 3% move,-3.94% from previous close,349.28,regular,default
+2026-11-24 09:45,SOXX,SOXX 5-min move,+0.82% within five minutes,131.595,regular,default
+2026-11-24 09:45,SOXL,SOXL 5-min move,+2.97% within five minutes,35.35,regular,high
+2026-11-24 10:05,SOXX,SOXX 5-min move,-0.55% within five minutes,130.82,regular,default
+2026-11-24 10:05,SOXL,SOXL 5-min move,-1.87% within five minutes,34.64,regular,high
+2026-11-24 10:10,SOXX,SOXX 5-min move,-0.58% within five minutes,130.055,regular,default
+2026-11-24 10:10,SOXX,SOXX opening-range breakdown,below 30-min low 130.18,130.055,regular,default
+2026-11-24 10:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.57x,130.055,regular,default
+2026-11-24 10:10,SOXL,SOXL 5-min move,-2.08% within five minutes,33.92,regular,high
+2026-11-24 10:20,SOXX,SOXX 5-min move,-1.16% within five minutes,128.645,regular,default
+2026-11-24 10:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.24x,128.645,regular,default
+2026-11-24 10:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.24x,128.645,regular,high
+2026-11-24 10:20,SOXL,SOXL 5-min move,-4.12% within five minutes,32.6283,regular,high
+2026-11-24 10:20,TSM,Research stock 5% move,-5.21% from previous close,344.64,regular,default
+2026-11-24 10:30,SOXX,SOXX RVOL > 1.5x,relative volume 2.09x,128.51,regular,default
+2026-11-24 10:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.09x,128.51,regular,high
+2026-11-24 10:45,SOXX,SOXX 5-min move,-0.92% within five minutes,127.23,regular,default
+2026-11-24 10:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.96x,127.23,regular,default
+2026-11-24 10:45,SOXL,SOXL 5-min move,-3.38% within five minutes,31.315,regular,high
+2026-11-24 11:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.81x,126.7,regular,default
+2026-11-24 11:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.21x,126.98,regular,high
+2026-11-24 11:15,SOXX,SOXX 5-min move,-0.58% within five minutes,126.24,regular,default
+2026-11-24 11:15,SOXL,SOXL 5-min move,-2.34% within five minutes,30.36,regular,high
+2026-11-24 11:25,SOXX,SOXX 5-min move,+0.82% within five minutes,127.35,regular,default
+2026-11-24 11:25,SOXX,SOXX RVOL > 1.5x,relative volume 2.36x,127.35,regular,default
+2026-11-24 11:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.36x,127.35,regular,high
+2026-11-24 11:25,SOXL,SOXL 5-min move,+2.99% within five minutes,31.37,regular,high
+2026-11-24 11:40,SOXX,SOXX 5-min move,-0.53% within five minutes,126.23,regular,default
+2026-11-24 11:40,SOXL,SOXL 5-min move,-1.87% within five minutes,30.4098,regular,high
+2026-11-24 11:45,SOXX,SOXX 5-min move,+0.77% within five minutes,127.2,regular,default
+2026-11-24 11:45,SOXL,SOXL 5-min move,+2.80% within five minutes,31.26,regular,high
+2026-11-24 11:50,SOXX,SOXX 5-min move,+0.61% within five minutes,127.97,regular,default
+2026-11-24 11:50,SOXL,SOXL 5-min move,+2.27% within five minutes,31.97,regular,high
+2026-11-24 12:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.57x,127.07,regular,default
+2026-11-24 12:10,SOXX,SOXX 5-min move,+1.25% within five minutes,128.655,regular,default
+2026-11-24 12:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.30x,128.655,regular,high
+2026-11-24 12:10,SOXL,SOXL 5-min move,+4.66% within five minutes,32.6001,regular,high
+2026-11-24 12:30,SOXL,SOXL 5-min move,+1.78% within five minutes,33.098,regular,high
+2026-11-24 12:35,SOXX,SOXX RVOL > 2.0x,relative volume 3.87x,129.69,regular,high
+2026-11-24 12:45,SOXX,SOXX VWAP cross,crossed above VWAP 129.71,129.81,regular,default
+2026-11-24 12:50,SOXX,SOXX VWAP cross,crossed below VWAP 129.71,129.52,regular,default
+2026-11-24 12:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.81x,129.52,regular,default
+2026-11-24 13:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.55x,129.54,regular,default
+2026-11-24 13:00,SOXL,SOXL 5-min move,+1.56% within five minutes,33.464,regular,high
+2026-11-24 13:35,SOXX,SOXX VWAP cross,crossed above VWAP 129.69,129.89,regular,default
+2026-11-24 13:45,SOXX,SOXX VWAP cross,crossed below VWAP 129.69,129.6101,regular,default
+2026-11-24 14:00,SOXX,SOXX RVOL > 1.5x,relative volume 2.15x,129.27,regular,default
+2026-11-24 14:00,SOXX,SOXX RVOL > 2.0x,relative volume 2.15x,129.27,regular,high
+2026-11-24 14:20,SOXX,SOXX VWAP cross,crossed above VWAP 129.68,130.08,regular,default
+2026-11-24 14:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.66x,130.08,regular,default
+2026-11-24 14:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.59x,129.73,regular,default
+2026-11-24 14:40,SOXX,SOXX VWAP cross,crossed below VWAP 129.69,129.4097,regular,default
+2026-11-24 14:45,SOXX,SOXX VWAP cross,crossed above VWAP 129.69,129.72,regular,default
+2026-11-24 14:50,SOXX,SOXX VWAP cross,crossed below VWAP 129.69,129.51,regular,default
+2026-11-24 15:15,SOXX,SOXX 5-min move,+0.52% within five minutes,129.13,regular,default
+2026-11-24 15:15,SOXX,SOXX RVOL > 1.5x,relative volume 2.35x,129.13,regular,default
+2026-11-24 15:15,SOXX,SOXX RVOL > 2.0x,relative volume 2.35x,129.13,regular,high
+2026-11-24 15:15,SOXL,SOXL 5-min move,+2.02% within five minutes,33.045,regular,high
+2026-11-24 15:20,SOXL,SOXL 5-min move,-1.53% within five minutes,32.54,regular,high
+2026-11-24 15:40,SOXX,SOXX RVOL > 1.5x,relative volume 2.34x,128.32,regular,default
+2026-11-24 15:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.34x,128.32,regular,high
+2026-11-24 15:50,SOXL,SOXL 5-min move,+1.53% within five minutes,32.81,regular,high
+2026-11-25 09:35,SOXX,SOXX -0.5% vs prev close,-7.55% from previous close,118.9118,regular,default
+2026-11-25 09:35,SOXX,SOXX -1.0% vs prev close,-7.55% from previous close,118.9118,regular,default
+2026-11-25 09:35,SOXX,SOXX -2.0% vs prev close,-7.55% from previous close,118.9118,regular,default
+2026-11-25 09:35,QQQ,QQQ 1% vs prev close,-4.05% from previous close,612.245,regular,default
+2026-11-25 09:35,NVDA,Key semi 3% move,-8.53% from previous close,142.13,regular,default
+2026-11-25 09:35,NVDA,Research stock 5% move,-8.53% from previous close,142.13,regular,default
+2026-11-25 09:35,AMD,Key semi 3% move,-9.78% from previous close,372.8321,regular,default
+2026-11-25 09:35,AMD,Research stock 5% move,-9.78% from previous close,372.8321,regular,default
+2026-11-25 09:35,AVGO,Key semi 3% move,-6.88% from previous close,280.355,regular,default
+2026-11-25 09:35,AVGO,Research stock 5% move,-6.88% from previous close,280.355,regular,default
+2026-11-25 09:35,MU,Key semi 3% move,-10.47% from previous close,563.84,regular,default
+2026-11-25 09:35,MU,Research stock 5% move,-10.47% from previous close,563.84,regular,default
+2026-11-25 09:35,TSM,Key semi 3% move,-6.64% from previous close,326.02,regular,default
+2026-11-25 09:35,TSM,Research stock 5% move,-6.64% from previous close,326.02,regular,default
+2026-11-25 09:35,INTC,Key semi 3% move,-8.19% from previous close,50.3101,regular,default
+2026-11-25 09:35,INTC,Research stock 5% move,-8.19% from previous close,50.3101,regular,default
+2026-11-25 09:40,SOXL,SOXL 5-min move,+1.81% within five minutes,25.59,regular,high
+2026-11-25 09:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.76x,119.52,regular,default
+2026-11-25 09:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.76x,119.52,regular,high
+2026-11-25 09:50,SOXL,SOXL 5-min move,+1.62% within five minutes,25.6386,regular,high
+2026-11-25 09:55,SOXX,SOXX 5-min move,+0.81% within five minutes,120.485,regular,default
+2026-11-25 09:55,SOXX,SOXX VWAP cross,crossed above VWAP 119.62,120.485,regular,default
+2026-11-25 09:55,SOXL,SOXL 5-min move,+2.77% within five minutes,26.35,regular,high
+2026-11-25 10:00,SOXX,SOXX 5-min move,+1.56% within five minutes,122.37,regular,default
+2026-11-25 10:00,SOXL,SOXL 5-min move,+5.46% within five minutes,27.79,regular,high
+2026-11-25 10:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.90x,121.94,regular,default
+2026-11-25 10:10,SOXX,SOXX 5-min move,-1.20% within five minutes,120.48,regular,default
+2026-11-25 10:10,SOXL,SOXL 5-min move,-4.04% within five minutes,26.35,regular,high
+2026-11-25 10:20,SOXX,SOXX 5-min move,-0.83% within five minutes,119.47,regular,default
+2026-11-25 10:20,SOXX,SOXX VWAP cross,crossed below VWAP 120.07,119.47,regular,default
+2026-11-25 10:20,SOXL,SOXL 5-min move,-2.79% within five minutes,25.585,regular,high
+2026-11-25 10:35,SOXX,SOXX 5-min move,+0.58% within five minutes,120.18,regular,default
+2026-11-25 10:35,SOXX,SOXX VWAP cross,crossed above VWAP 120.04,120.18,regular,default
+2026-11-25 10:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.51x,120.18,regular,default
+2026-11-25 10:35,SOXL,SOXL 5-min move,+2.15% within five minutes,26.14,regular,high
+2026-11-25 10:40,SOXX,SOXX VWAP cross,crossed below VWAP 120.04,119.585,regular,default
+2026-11-25 10:40,SOXL,SOXL 5-min move,-1.76% within five minutes,25.68,regular,high
+2026-11-25 11:10,SOXX,SOXX 5-min move,-0.52% within five minutes,118.74,regular,default
+2026-11-25 11:10,SOXL,SOXL 5-min move,-1.82% within five minutes,25.05,regular,high
+2026-11-25 11:25,SOXL,SOXL 5-min move,+1.62% within five minutes,25.515,regular,high
+2026-11-25 11:30,SOXX,SOXX RVOL > 1.5x,relative volume 1.99x,119.17,regular,default
+2026-11-25 11:45,SOXX,SOXX 5-min move,-0.59% within five minutes,118.295,regular,default
+2026-11-25 11:45,SOXX,SOXX opening-range breakdown,below 30-min low 118.66,118.295,regular,default
+2026-11-25 11:45,SOXX,SOXX RVOL > 1.5x,relative volume 1.66x,118.295,regular,default
+2026-11-25 11:45,SOXL,SOXL 5-min move,-2.12% within five minutes,24.695,regular,high
+2026-11-25 11:50,SOXX,SOXX RVOL > 2.0x,relative volume 3.42x,118.665,regular,high
+2026-11-25 12:00,SOXX,SOXX RVOL > 1.5x,relative volume 1.82x,119.59,regular,default
+2026-11-25 12:00,SOXL,SOXL 5-min move,+1.54% within five minutes,25.69,regular,high
+2026-11-25 12:05,SOXX,SOXX 5-min move,+0.78% within five minutes,120.52,regular,default
+2026-11-25 12:05,SOXX,SOXX VWAP cross,crossed above VWAP 119.79,120.52,regular,default
+2026-11-25 12:05,SOXX,SOXX RVOL > 2.0x,relative volume 2.81x,120.52,regular,high
+2026-11-25 12:05,SOXL,SOXL 5-min move,+2.72% within five minutes,26.3883,regular,high
+2026-11-25 12:10,SOXX,SOXX 5-min move,+0.78% within five minutes,121.465,regular,default
+2026-11-25 12:10,SOXL,SOXL 5-min move,+2.70% within five minutes,27.1016,regular,high
+2026-11-25 12:20,SOXX,SOXX 5-min move,+0.69% within five minutes,122.7,regular,default
+2026-11-25 12:20,SOXX,SOXX opening-range breakout,above 30-min high 122.48,122.7,regular,default
+2026-11-25 12:20,SOXL,SOXL 5-min move,+2.26% within five minutes,28.025,regular,high
+2026-11-25 12:25,SOXX,SOXX 5-min move,-0.70% within five minutes,121.84,regular,default
+2026-11-25 12:25,SOXL,SOXL 5-min move,-2.30% within five minutes,27.38,regular,high
+2026-11-25 12:35,SOXX,SOXX RVOL > 1.5x,relative volume 2.39x,122.01,regular,default
+2026-11-25 12:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.39x,122.01,regular,high
+2026-11-25 12:40,SOXX,SOXX 5-min move,+0.54% within five minutes,122.67,regular,default
+2026-11-25 12:40,SOXL,SOXL 5-min move,+1.84% within five minutes,28.02,regular,high
+2026-11-25 12:45,SOXX,SOXX 5-min move,+0.60% within five minutes,123.41,regular,default
+2026-11-25 12:45,SOXL,SOXL 5-min move,+1.98% within five minutes,28.575,regular,high
+2026-11-25 12:55,SOXX,SOXX 5-min move,+0.51% within five minutes,123.76,regular,default
+2026-11-25 12:55,SOXL,SOXL 5-min move,+1.59% within five minutes,28.84,regular,high
+2026-11-25 13:00,SOXX,SOXX 5-min move,-0.52% within five minutes,123.12,regular,default
+2026-11-25 13:00,SOXL,SOXL 5-min move,-1.62% within five minutes,28.3716,regular,high
+2026-11-25 13:20,SOXX,SOXX 5-min move,+0.82% within five minutes,124.47,regular,default
+2026-11-25 13:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.88x,124.47,regular,high
+2026-11-25 13:20,SOXL,SOXL 5-min move,+2.80% within five minutes,29.39,regular,high
+2026-11-25 13:30,SOXX,SOXX RVOL > 2.0x,relative volume 2.14x,125.015,regular,high
+2026-11-25 13:40,SOXX,SOXX RVOL > 2.0x,relative volume 2.87x,124.91,regular,high
+2026-11-25 13:45,SOXL,SOXL 5-min move,+1.51% within five minutes,30.16,regular,high
+2026-11-25 13:50,SOXX,SOXX 5-min move,+0.66% within five minutes,126.32,regular,default
+2026-11-25 13:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.33x,126.32,regular,default
+2026-11-25 13:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.33x,126.32,regular,high
+2026-11-25 13:50,SOXL,SOXL 5-min move,+2.12% within five minutes,30.8,regular,high
+2026-11-25 14:05,SOXX,SOXX 5-min move,+0.77% within five minutes,126.735,regular,default
+2026-11-25 14:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.96x,126.735,regular,default
+2026-11-25 14:05,SOXL,SOXL 5-min move,+2.40% within five minutes,31.1,regular,high
+2026-11-25 14:25,SOXX,SOXX RVOL > 1.5x,relative volume 2.18x,126.89,regular,default
+2026-11-25 14:25,SOXX,SOXX RVOL > 2.0x,relative volume 2.18x,126.89,regular,high
+2026-11-25 14:45,SOXX,SOXX RVOL > 1.5x,relative volume 2.06x,126.655,regular,default
+2026-11-25 14:45,SOXX,SOXX RVOL > 2.0x,relative volume 2.06x,126.655,regular,high
+2026-11-25 14:55,SOXX,SOXX 5-min move,+0.95% within five minutes,127.29,regular,default
+2026-11-25 14:55,SOXL,SOXL 5-min move,+2.90% within five minutes,31.54,regular,high
+2026-11-25 15:00,SOXX,SOXX 5-min move,-0.58% within five minutes,126.55,regular,default
+2026-11-25 15:00,SOXL,SOXL 5-min move,-1.84% within five minutes,30.9608,regular,high
+2026-11-25 15:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.65x,126.87,regular,default
+2026-11-25 15:35,SOXX,SOXX RVOL > 1.5x,relative volume 2.07x,125.92,regular,default
+2026-11-25 15:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.07x,125.92,regular,high
+2026-11-25 16:00,SOXX,SOXX 5-min move,+0.99% within five minutes,127.96,regular,default
+2026-11-25 16:00,SOXL,SOXL 5-min move,+3.06% within five minutes,32.02,regular,high
+2026-11-27 09:35,SOXX,SOXX +0.5% vs prev close,+1.52% from previous close,129.92,regular,default
+2026-11-27 09:35,SOXX,SOXX +1.0% vs prev close,+1.52% from previous close,129.92,regular,default
+2026-11-27 09:35,QQQ,QQQ 1% vs prev close,+1.08% from previous close,640.75,regular,default
+2026-11-27 09:40,SOXX,SOXX 5-min move,-0.69% within five minutes,129.02,regular,default
+2026-11-27 09:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.54x,129.02,regular,default
+2026-11-27 09:40,SOXL,SOXL 5-min move,-2.04% within five minutes,32.7813,regular,high
+2026-11-27 09:45,SOXX,SOXX 5-min move,+0.57% within five minutes,129.76,regular,default
+2026-11-27 09:45,SOXL,SOXL 5-min move,+1.70% within five minutes,33.34,regular,high
+2026-11-27 09:50,SOXX,SOXX 5-min move,-0.99% within five minutes,128.48,regular,default
+2026-11-27 09:50,SOXX,SOXX RVOL > 1.5x,relative volume 1.89x,128.48,regular,default
+2026-11-27 09:50,SOXL,SOXL 5-min move,-2.88% within five minutes,32.38,regular,high
+2026-11-27 09:55,SOXX,SOXX 5-min move,+0.75% within five minutes,129.445,regular,default
+2026-11-27 09:55,SOXL,SOXL 5-min move,+2.31% within five minutes,33.1285,regular,high
+2026-11-27 10:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.55x,128.93,regular,default
+2026-11-27 10:15,SOXX,SOXX 5-min move,+1.12% within five minutes,130.38,regular,default
+2026-11-27 10:15,SOXX,SOXX VWAP cross,crossed above VWAP 129.73,130.38,regular,default
+2026-11-27 10:15,SOXL,SOXL 5-min move,+3.29% within five minutes,33.7942,regular,high
+2026-11-27 10:15,MU,Key semi 3% move,+3.88% from previous close,624.59,regular,default
+2026-11-27 10:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.12x,130.35,regular,default
+2026-11-27 10:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.12x,130.35,regular,high
+2026-11-27 10:35,SOXX,SOXX +2.0% vs prev close,+2.03% from previous close,130.58,regular,default
+2026-11-27 10:40,SOXX,SOXX 5-min move,+0.90% within five minutes,131.756,regular,default
+2026-11-27 10:40,SOXL,SOXL 5-min move,+2.58% within five minutes,34.82,regular,high
+2026-11-27 10:40,AVGO,Key semi 3% move,+3.48% from previous close,311.33,regular,default
+2026-11-27 10:40,MU,Research stock 5% move,+5.63% from previous close,635.12,regular,default
+2026-11-27 10:40,INTC,Key semi 3% move,+3.68% from previous close,56.475,regular,default
+2026-11-27 11:30,SOXX,SOXX RVOL > 1.5x,relative volume 1.58x,132.2,regular,default
+2026-11-27 11:35,SOXX,SOXX opening-range breakout,above 30-min high 132.30,132.71,regular,default
+2026-11-27 11:35,SOXX,SOXX RVOL > 2.0x,relative volume 2.20x,132.71,regular,high
+2026-11-27 11:35,AMD,Key semi 3% move,+3.14% from previous close,418.77,regular,default
+2026-11-27 11:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.89x,133.17,regular,default
+2026-11-27 11:55,TSM,Key semi 3% move,+3.23% from previous close,353.41,regular,default
+2026-11-27 12:00,SOXX,SOXX 5-min move,-0.66% within five minutes,132.29,regular,default
+2026-11-27 12:00,SOXL,SOXL 5-min move,-1.89% within five minutes,35.225,regular,high
+2026-11-27 12:55,SOXX,SOXX RVOL > 1.5x,relative volume 2.55x,132.17,regular,default
+2026-11-27 12:55,SOXX,SOXX RVOL > 2.0x,relative volume 2.55x,132.17,regular,high
+2026-11-27 13:00,SOXX,SOXX 5-min move,+1.41% within five minutes,134.03,regular,default
+2026-11-27 13:00,INTC,Research stock 5% move,+6.20% from previous close,57.845,regular,default
+2026-11-30 09:35,SOXX,SOXX +0.5% vs prev close,+2.92% from previous close,137.98,regular,default
+2026-11-30 09:35,SOXX,SOXX +1.0% vs prev close,+2.92% from previous close,137.98,regular,default
+2026-11-30 09:35,SOXX,SOXX +2.0% vs prev close,+2.92% from previous close,137.98,regular,default
+2026-11-30 09:35,AVGO,Key semi 3% move,+4.02% from previous close,324.8892,regular,default
+2026-11-30 09:35,MU,Key semi 3% move,+6.07% from previous close,686.23,regular,default
+2026-11-30 09:35,MU,Research stock 5% move,+6.07% from previous close,686.23,regular,default
+2026-11-30 09:35,TSM,Key semi 3% move,+3.97% from previous close,367.38,regular,default
+2026-11-30 09:40,SOXX,SOXX RVOL > 1.5x,relative volume 1.80x,137.695,regular,default
+2026-11-30 09:45,SOXX,SOXX VWAP cross,crossed below VWAP 137.61,137.36,regular,default
+2026-11-30 09:50,SOXX,SOXX VWAP cross,crossed above VWAP 137.62,137.98,regular,default
+2026-11-30 10:00,SOXX,SOXX VWAP cross,crossed below VWAP 137.65,137.63,regular,default
+2026-11-30 10:50,SOXX,SOXX VWAP cross,crossed above VWAP 137.58,137.61,regular,default
+2026-11-30 10:55,QQQ,QQQ 1% vs prev close,+1.02% from previous close,657.6537,regular,default
+2026-11-30 11:15,SOXX,SOXX opening-range breakout,above 30-min high 138.69,138.73,regular,default
+2026-11-30 12:15,SOXX,SOXX RVOL > 1.5x,relative volume 1.61x,139.37,regular,default
+2026-11-30 12:15,AVGO,Research stock 5% move,+5.06% from previous close,328.1414,regular,default
+2026-11-30 12:15,INTC,Key semi 3% move,+3.21% from previous close,59.24,regular,default
+2026-11-30 12:35,SOXX,SOXX RVOL > 1.5x,relative volume 1.56x,139.16,regular,default
+2026-11-30 13:20,SOXX,SOXX RVOL > 1.5x,relative volume 1.58x,139.74,regular,default
+2026-11-30 15:10,SOXX,SOXX RVOL > 1.5x,relative volume 1.96x,138.15,regular,default
+2026-11-30 15:30,SOXX,SOXX VWAP cross,crossed below VWAP 138.08,138.07,regular,default
+2026-11-30 15:35,SOXX,SOXX VWAP cross,crossed above VWAP 138.08,138.46,regular,default
+2026-11-30 16:00,SOXX,SOXX 5-min move,-0.71% within five minutes,137.8,regular,default
+2026-11-30 16:00,SOXX,SOXX VWAP cross,crossed below VWAP 138.11,137.8,regular,default
+2026-11-30 16:00,SOXL,SOXL 5-min move,-1.98% within five minutes,39.6,regular,high
+2026-12-01 09:35,SOXX,SOXX +0.5% vs prev close,+1.90% from previous close,140.53,regular,default
+2026-12-01 09:35,SOXX,SOXX +1.0% vs prev close,+1.90% from previous close,140.53,regular,default
+2026-12-01 09:35,NVDA,Key semi 3% move,+3.42% from previous close,157.765,regular,default
+2026-12-01 09:45,SOXX,SOXX +2.0% vs prev close,+2.44% from previous close,141.28,regular,default
+2026-12-01 09:45,SOXX,SOXX 5-min move,+0.91% within five minutes,141.28,regular,default
+2026-12-01 09:45,SOXX,SOXX VWAP cross,crossed above VWAP 140.66,141.28,regular,default
+2026-12-01 09:45,SOXL,SOXL 5-min move,+2.74% within five minutes,42.6083,regular,high
+2026-12-01 09:45,AMD,Key semi 3% move,+3.13% from previous close,441.17,regular,default
+2026-12-01 09:50,SOXX,SOXX 5-min move,+0.72% within five minutes,142.3,regular,default
+2026-12-01 09:50,SOXL,SOXL 5-min move,+2.01% within five minutes,43.465,regular,high
+2026-12-01 09:50,QQQ,QQQ 1% vs prev close,+1.00% from previous close,664.74,regular,default
+2026-12-01 09:50,AMD,Research stock 5% move,+5.09% from previous close,449.54,regular,default
+2026-12-01 09:50,AVGO,Key semi 3% move,+3.83% from previous close,336.71,regular,default
+2026-12-01 10:00,MU,Key semi 3% move,+3.02% from previous close,711.3,regular,default
+2026-12-01 10:05,SOXX,SOXX 5-min move,-1.03% within five minutes,141.325,regular,default
+2026-12-01 10:05,SOXL,SOXL 5-min move,-2.80% within five minutes,42.6399,regular,high
+2026-12-01 10:10,SOXX,SOXX VWAP cross,crossed below VWAP 141.22,141.215,regular,default
+2026-12-01 10:10,SOXX,SOXX RVOL > 1.5x,relative volume 2.30x,141.215,regular,default
+2026-12-01 10:10,SOXX,SOXX RVOL > 2.0x,relative volume 2.30x,141.215,regular,high
+2026-12-01 10:15,SOXX,SOXX 5-min move,-0.75% within five minutes,140.16,regular,default
+2026-12-01 10:15,SOXL,SOXL 5-min move,-2.10% within five minutes,41.645,regular,high
+2026-12-01 10:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.40x,140.77,regular,high
+2026-12-01 10:30,SOXX,SOXX VWAP cross,crossed above VWAP 141.06,141.07,regular,default
+2026-12-01 10:35,SOXX,SOXX 5-min move,+0.57% within five minutes,141.87,regular,default
+2026-12-01 10:35,SOXL,SOXL 5-min move,+1.60% within five minutes,43.12,regular,high
+2026-12-01 10:45,INTC,Key semi 3% move,+3.29% from previous close,61.145,regular,default
+2026-12-01 11:05,SOXX,SOXX opening-range breakout,above 30-min high 143.08,143.1001,regular,default
+2026-12-01 11:05,AVGO,Research stock 5% move,+5.29% from previous close,341.4525,regular,default
+2026-12-01 11:50,INTC,Research stock 5% move,+5.39% from previous close,62.3901,regular,default
+2026-12-01 11:55,TSM,Key semi 3% move,+3.12% from previous close,376.77,regular,default
+2026-12-01 13:50,SOXX,SOXX RVOL > 1.5x,relative volume 2.80x,144.34,regular,default
+2026-12-01 13:50,SOXX,SOXX RVOL > 2.0x,relative volume 2.80x,144.34,regular,high
+2026-12-01 14:05,SOXX,SOXX RVOL > 1.5x,relative volume 3.03x,144.8,regular,default
+2026-12-01 14:05,SOXX,SOXX RVOL > 2.0x,relative volume 3.03x,144.8,regular,high
+2026-12-01 14:05,MU,Research stock 5% move,+5.07% from previous close,725.445,regular,default
+2026-12-01 14:15,SOXX,SOXX RVOL > 2.0x,relative volume 3.32x,144.72,regular,high
+2026-12-01 15:05,SOXX,SOXX RVOL > 1.5x,relative volume 1.98x,145.36,regular,default
+2026-12-02 09:35,SOXX,SOXX -0.5% vs prev close,-1.95% from previous close,142.04,regular,default
+2026-12-02 09:35,SOXX,SOXX -1.0% vs prev close,-1.95% from previous close,142.04,regular,default
+2026-12-02 09:35,NVDA,Key semi 3% move,-3.09% from previous close,151.83,regular,default
+2026-12-02 09:40,SOXX,SOXX -2.0% vs prev close,-2.15% from previous close,141.74,regular,default
+2026-12-02 09:40,INTC,Key semi 3% move,-3.82% from previous close,60.15,regular,default
+2026-12-02 09:50,SOXX,SOXX 5-min move,+1.04% within five minutes,142.925,regular,default
+2026-12-02 09:50,SOXX,SOXX VWAP cross,crossed above VWAP 141.95,142.925,regular,default
+2026-12-02 09:50,SOXL,SOXL 5-min move,+3.28% within five minutes,43.83,regular,high
+2026-12-02 09:55,SOXX,SOXX RVOL > 1.5x,relative volume 1.52x,143.12,regular,default
+2026-12-02 10:00,SOXX,SOXX 5-min move,-0.73% within five minutes,142.07,regular,default
+2026-12-02 10:00,SOXX,SOXX VWAP cross,crossed below VWAP 142.20,142.07,regular,default
+2026-12-02 10:00,SOXL,SOXL 5-min move,-2.37% within five minutes,43.04,regular,high
+2026-12-02 10:05,SOXX,SOXX VWAP cross,crossed above VWAP 142.18,142.24,regular,default
+2026-12-02 10:10,SOXX,SOXX VWAP cross,crossed below VWAP 142.16,141.64,regular,default
+2026-12-02 10:20,SOXX,SOXX opening-range breakdown,below 30-min low 140.84,140.455,regular,default
+2026-12-02 10:20,SOXX,SOXX RVOL > 1.5x,relative volume 2.02x,140.455,regular,default
+2026-12-02 10:20,SOXX,SOXX RVOL > 2.0x,relative volume 2.02x,140.455,regular,high
+2026-12-02 10:20,INTC,Research stock 5% move,-5.13% from previous close,59.3312,regular,default
+2026-12-02 10:25,SOXX,SOXX 5-min move,-0.79% within five minutes,139.34,regular,default
+2026-12-02 10:25,SOXL,SOXL 5-min move,-2.63% within five minutes,40.41,regular,high
+2026-12-02 10:25,QQQ,QQQ 1% vs prev close,-1.15% from previous close,662.312,regular,default
+2026-12-02 10:25,TSM,Key semi 3% move,-3.30% from previous close,365.82,regular,default
+2026-12-02 10:35,SOXX,SOXX 5-min move,+0.65% within five minutes,140.63,regular,default
+2026-12-02 10:35,SOXL,SOXL 5-min move,+2.03% within five minutes,41.6429,regular,high
+2026-12-02 11:15,SOXX,SOXX VWAP cross,crossed above VWAP 141.50,141.5999,regular,default
+2026-12-02 11:20,SOXX,SOXX VWAP cross,crossed below VWAP 141.50,141.31,regular,default
+2026-12-02 11:25,SOXX,SOXX 5-min move,-0.59% within five minutes,140.4701,regular,default
+2026-12-02 11:25,SOXL,SOXL 5-min move,-1.84% within five minutes,41.52,regular,high
+2026-12-02 11:50,SOXX,SOXX VWAP cross,crossed above VWAP 141.47,141.57,regular,default
+2026-12-02 12:00,SOXX,SOXX VWAP cross,crossed below VWAP 141.47,141.25,regular,default
+2026-12-02 12:10,SOXX,SOXX VWAP cross,crossed above VWAP 141.47,141.645,regular,default
+2026-12-02 12:15,SOXX,SOXX VWAP cross,crossed below VWAP 141.47,141.39,regular,default
+2026-10-14 16:00,^VIX,VIX +10% risk review,+10.48% from previous close,16.87,daily close,high
+2026-10-16 16:00,^VIX,VIX +10% risk review,+21.45% from previous close,19.99,daily close,high
+2026-10-22 16:00,^VIX,VIX +10% risk review,+14.09% from previous close,19.03,daily close,high
+2026-10-30 16:00,^VIX,VIX +10% risk review,+12.91% from previous close,19.42,daily close,high
+2026-11-05 16:00,^VIX,VIX +10% risk review,+69.66% from previous close,28.18,daily close,high
+2026-11-16 16:00,^VIX,VIX +10% risk review,+18.70% from previous close,22.91,daily close,high
+2026-11-17 16:00,^VIX,VIX +10% risk review,+11.13% from previous close,25.46,daily close,high
+2026-11-19 16:00,^VIX,VIX +10% risk review,+15.80% from previous close,28.44,daily close,high
+2026-11-20 16:00,^VIX,VIX +10% risk review,+26.20% from previous close,35.89,daily close,high
