@@ -72,7 +72,10 @@ def test_state_and_pages(client):
     assert st["plans"]["SOXL"]["shares"] > 0 and st["plans"]["SOXL"]["planned_loss"] <= 500.0 + 1
     assert client.get("/").status_code == 200 and "PAPER" in client.get("/").text
     html = client.get("/").text
-    assert 'id="cv_sphere"' in html and "Signal shell" in html and 'id="sh-cards"' in html
+    assert 'id="cv_sphere"' in html and 'id="sh-cards"' in html
+    assert "MARKET WATCH" in html and ">SIGNAL<" in html and "Place a paper order" in html
+    assert "POSITIONS" in html and "EMERGENCY" in html and 'id="p-danger"' in html
+    assert html.find('id="b-kill"') > html.find('id="p-danger"')
     assert client.get("/static/office.js").status_code == 200
     assert "drawLiveSphere" in client.get("/static/office.js").text
     assert client.get("/assets/desk_v2.css").status_code == 200

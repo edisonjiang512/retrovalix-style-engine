@@ -29,7 +29,8 @@ SHOTS = [
     ("office_desk.png", "#desk", "", 4, 1600),
     ("office_ticket_check.png", "#desk",
      "document.querySelector('#o-tk').value='SOXL';document.querySelector('#o-qty').value='900';"
-     "document.querySelector('#o-note').value='too big on purpose: the governor blocks it';preview();", 3, 1600),
+     "document.querySelector('#o-note').value='too big on purpose: the governor blocks it';preview();"
+     "document.querySelector('#p-ticket').scrollIntoView();", 3, 1600),
     ("office_alert_settings.png", "#desk",
      "document.querySelector('#al-set-b').click();setTimeout(()=>document.querySelector('#al-est').click(),300);"
      "setTimeout(()=>document.querySelector('#p-alerts').scrollIntoView(),2500);", 6, 1600),

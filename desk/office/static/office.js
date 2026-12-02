@@ -82,8 +82,9 @@ function renderHeader() {
 // ------------------------------------------------------------------ watchlist
 function renderWatch() {
   const c = S.clock || {};
-  $("#wl-banner").innerHTML = c.is_open ? "" :
-    `<div class="banner">MARKET CLOSED<small>Showing the last regular-session close. Next open: ${fmtOpen(c.next_open)}${c.status && c.status !== "CLOSED" ? " · now " + c.status.toLowerCase() + " (extended-hours price shown small)" : ""}</small></div>`;
+  $("#wl-banner").innerHTML = c.is_open
+    ? `<div class="banner ok">MARKET OPEN<small>Regular session · ${(c.window || "").replaceAll("_", " ")} · closes ${hm(c.close)}${c.half_day ? " · half day" : ""}. Quotes are delayed. This zone is for looking — place orders in Trade.</small></div>`
+    : `<div class="banner">MARKET CLOSED<small>Showing the last regular-session close. Next open: ${fmtOpen(c.next_open)}${c.status && c.status !== "CLOSED" ? " · now " + c.status.toLowerCase() + " (extended-hours price shown small)" : ""}</small></div>`;
   $("#wl").innerHTML = S.watchlist.map(q => {
     if (q.price == null) return `<tr data-s="${esc(q.symbol)}"><td class="sym">${esc(q.symbol)}</td><td colspan="4" class="mut">waiting for quote…</td><td class="x" data-x="${esc(q.symbol)}">✕</td></tr>`;
     const p = q.display_price ?? q.price, vw = q.vwap ? p / q.vwap - 1 : null, m5 = q.price_5m_ago && q.session === "regular" ? q.price / q.price_5m_ago - 1 : null;
@@ -97,6 +98,7 @@ function renderWatch() {
   $$("#wl tr").forEach(tr => tr.onclick = e => {
     if (e.target.dataset.x) { api("/api/watchlist/" + encodeURIComponent(e.target.dataset.x), {method: "DELETE"}); return; }
     $("#o-tk").value = tr.dataset.s; $("#o-stop").value = ""; $("#o-tgt").value = ""; preview();
+    const ticket = $("#p-ticket"); if (ticket) ticket.scrollIntoView({behavior: "smooth", block: "start"});
   });
   $("#wl-tag").textContent = `DELAYED · ${S.data.poll_seconds}s POLL`;
 }
@@ -129,6 +131,7 @@ function loadTicket(t) {
   $("#o-tk").value = p.ticker; $("#o-type").value = "limit"; $("#o-lim").disabled = false; $("#o-lim").value = p.entry;
   $("#o-qty").value = p.shares; $("#o-stop").value = p.stop; $("#o-tgt").value = p.target;
   $("#o-note").value = `checklist ${s.score}/8 ${s.decision}: ${s.reason}`; preview();
+  const ticket = $("#p-ticket"); if (ticket) ticket.scrollIntoView({behavior: "smooth", block: "start"});
 }
 function planCard(t, s) {
   const p = s.plans[t]; const cc = t === "SOXL" ? "var(--g)" : "var(--c)";
