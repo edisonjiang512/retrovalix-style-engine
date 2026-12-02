@@ -1,17 +1,23 @@
-"""Self-contained dark 'trading desk' HTML dashboard (Plotly, inlined JS - opens offline)."""
+"""Self-contained dark 'trading desk' HTML dashboard (opens offline).
+
+V2 = the retrovalix-style HUD (replay desk, hand-drawn canvas panels, data from `replay_data`) on top, and the
+V1 Plotly analytics (equity, drawdown, metrics, intraday chart, journal, alerts, ...) below, restyled.
+"""
 from __future__ import annotations
 
 import html
 import json
+import os
 
 import pandas as pd
 import plotly.graph_objects as go
 from plotly.offline import get_plotlyjs
 
+from .replay_data import bootstrap_mean, build_payload, correlation_matrix
 from .strategy.checklist import ITEMS
 
-BG, PANEL, GRID, TXT, DIM = "#05080c", "#0a1118", "#16222d", "#cfe3f1", "#6f8798"
-GREEN, RED, CYAN, AMBER, VIOLET = "#19e68c", "#ff4d6a", "#29d3ff", "#ffb020", "#a78bfa"
+BG, PANEL, GRID, TXT, DIM = "#060a12", "#0a111c", "#1a2438", "#d3e2f1", "#6b7f95"   # palette sampled from the retrovalix video
+GREEN, RED, CYAN, AMBER, VIOLET = "#3de8a8", "#ff3050", "#35d6ff", "#f0b020", "#a58bf5"
 
 
 def _layout(fig, h=300, **kw):
@@ -177,7 +183,37 @@ def checklist_panel(res):
     return block(last, "LAST BAR IN DATA"), block(best, "LAST STRONGEST SETUP")
 
 
-def build(res, sm: dict, alerts: pd.DataFrame, valuation: list, out_path: str, sample_days: int = 8):
+def _asset(name: str) -> str:
+    with open(os.path.join(os.path.dirname(__file__), "assets", name), encoding="utf-8") as f:
+        return f.read()
+
+
+def _payload(res, sm, alerts, daily, cap):
+    cfg = res.config
+    rk = cfg["risk"]
+    tr = res.trades
+    pay = build_payload(res, daily or {}, alerts, cfg)
+    pay["cfg"] = {"start": cap, "daily_loss": rk["daily_loss_limit"], "dd_review": rk["dd_review"],
+                  "dd_suspend": rk["dd_suspend"], "max_trades": rk["max_trades_per_day"],
+                  "max_losses": rk["max_losses_per_day"], "risk_per_trade": rk["risk_per_trade"],
+                  "monthly_target": rk["monthly_target"]}
+    pay["trades"] = [{"d": r.date, "tk": r.ticker, "net": float(r.net_profit),
+                      "ret": float(r.net_profit / r.position_value * 100), "mins": int(r.minutes_held),
+                      "why": str(r.exit_reason)} for r in tr.itertuples()] if len(tr) else []
+    labels = dict(ITEMS)
+    pay["pass"] = [{"n": labels[k][:22].replace("Relative volume is at least 1.5x normal", "RVOL >= 1.5x"), "v": float(v)}
+                   for k, v in sm["check_pass_rate"].items()]
+    short = {"time": "After 10:00 / before cutoff", "vwap": "Above rising VWAP", "breakout": "Above 30-min range",
+             "hhhl": "Higher highs / lows", "rvol": "RVOL >= 1.5x", "qqq": "QQQ above VWAP",
+             "semis": ">= 4 of 6 semis > VWAP", "catalyst": "No catalyst"}
+    pay["pass"] = [{"n": short.get(k, k), "v": float(v)} for k, v in sm["check_pass_rate"].items()]
+    pay["corr"] = correlation_matrix(res.bars, ["SOXX", "SOXL", "QQQ", "SPY", "NVDA", "AVGO"])
+    pay["boot"] = bootstrap_mean(tr) if len(tr) else {"n": 0}
+    pay["fund"] = {"compliance": f"{sm.get('rule_compliance_pass', 0)}/{sm['trades']}"}
+    return pay
+
+
+def build(res, sm: dict, alerts: pd.DataFrame, valuation: list, out_path: str, sample_days: int = 8, daily: dict | None = None):
     cfg = res.config
     cap = cfg["risk"]["starting_capital"]
     tr = res.trades
@@ -187,9 +223,10 @@ def build(res, sm: dict, alerts: pd.DataFrame, valuation: list, out_path: str, s
     if last_day not in days:
         days = days + [last_day]
     chk_last, chk_best = checklist_panel(res)
+    pay = _payload(res, sm, alerts, daily, cap)
 
     def kpi(label, val, color=TXT):
-        return f'<div class="kpi"><div class="kl">{label}</div><div class="kv" style="color:{color}">{val}</div></div>'
+        return f'<div class="kpi"><div class="kl">{label}</div><div class="kv2" style="color:{color}">{val}</div></div>'
 
     nr = sm["net_return"]
     kpis = "".join([
@@ -237,46 +274,98 @@ def build(res, sm: dict, alerts: pd.DataFrame, valuation: list, out_path: str, s
         "intra": _div(intraday_fig(res, days)), "score": _div(score_fig(sm)), "pass": _div(passrate_fig(sm)),
     }
     gen = pd.Timestamp.now(tz="America/New_York").strftime("%Y-%m-%d %H:%M ET")
-    page = f"""<!doctype html><html><head><meta charset="utf-8"><title>Trading Desk V1</title>
+    net = float(tr["net_profit"].sum()) if len(tr) else 0.0
+    avg_trade = float(tr["net_profit"].mean()) if len(tr) else 0.0
+    avg_hold = float(tr["minutes_held"].mean()) if len(tr) else 0.0
+    ncol = "glow-g" if net >= 0 else "glow-r"
+    data_json = json.dumps(pay, separators=(",", ":")).replace("</", "<\\/")
+    bottom = (f"PNL <b class=\"{'g' if net >= 0 else 'r'}\">{net:+,.0f}</b> &nbsp;&middot;&nbsp; WIN RATE <b>{sm.get('win_rate', 0):.1%}</b>"
+              f" &nbsp;&middot;&nbsp; PROFIT FACTOR <b>{sm.get('profit_factor') or '-'}</b> &nbsp;&middot;&nbsp; TRADES <b>{sm['trades']}</b>"
+              f" &nbsp;&middot;&nbsp; B&amp;H SOXX <b>{sm['buy_hold_SOXX']:+.1%}</b> &nbsp;&middot;&nbsp; SOXX / SOXL / QQQ / SPY / NVDA / AMD / AVGO / MU / TSM / INTC"
+              " &nbsp;&middot;&nbsp; 5-MIN BARS &nbsp;&middot;&nbsp; SOXX TELLS US WHEN TO TRADE &middot; SOXL AMPLIFIES &middot; VOLUME CONFIRMS &middot; SIZING CONTROLS LOSS &middot; CASH IS DEFAULT"
+              " &nbsp;&middot;&nbsp; BACKTEST / PAPER ONLY &nbsp;&middot;&nbsp; ")
+    page = f"""<!doctype html><html><head><meta charset="utf-8"><title>Trading Desk V2</title>
+<meta name="viewport" content="width=1600">
 <script>{get_plotlyjs()}</script>
-<style>
-*{{box-sizing:border-box}} body{{margin:0;background:{BG};color:{TXT};font:12px 'JetBrains Mono',Menlo,Consolas,monospace}}
-.top{{display:flex;align-items:center;gap:14px;padding:8px 14px;border-bottom:1px solid {GRID};background:#070d13}}
-.logo{{background:{CYAN};color:#000;font-weight:800;padding:3px 7px;border-radius:3px}}
-.ttl{{font-weight:700;letter-spacing:1px}} .mut{{color:{DIM}}} .live{{color:{GREEN}}}
-.strip{{display:flex;gap:0;border-bottom:1px solid {GRID};overflow-x:auto}}
-.kpi{{padding:8px 16px;border-right:1px solid {GRID};min-width:120px}} .kl{{color:{DIM};font-size:10px;letter-spacing:1px}} .kv{{font-size:20px;font-weight:700}}
-.grid{{display:grid;grid-template-columns:repeat(12,1fr);gap:8px;padding:8px}}
-.p{{background:{PANEL};border:1px solid {GRID};border-radius:4px;overflow:hidden}}
-.ph{{display:flex;justify-content:space-between;padding:6px 10px;border-bottom:1px solid {GRID};font-size:11px;letter-spacing:1px;color:{CYAN}}}
-.ph span.tag{{color:{AMBER}}} .pb{{padding:8px 10px}}
-.c3{{grid-column:span 3}} .c4{{grid-column:span 4}} .c5{{grid-column:span 5}} .c6{{grid-column:span 6}} .c7{{grid-column:span 7}} .c8{{grid-column:span 8}} .c9{{grid-column:span 9}} .c12{{grid-column:span 12}}
-table{{width:100%;border-collapse:collapse;font-size:11px}} td,th{{padding:3px 6px;border-bottom:1px solid #111c26;text-align:left;white-space:nowrap}}
-th{{color:{DIM};font-weight:500;position:sticky;top:0;background:{PANEL}}} .scroll{{max-height:330px;overflow:auto}}
-.chk{{padding:3px 0;display:flex;gap:8px}} .chk span{{width:14px;font-weight:800}} .ok span{{color:{GREEN}}} .no span{{color:{RED}}} .no{{color:{DIM}}}
-.score{{font-size:26px;font-weight:800;margin:4px 0}} .chkhead{{margin-bottom:2px}}
-.note{{color:{DIM};padding:6px 14px 14px;font-size:11px}}
-</style></head><body>
-<div class="top"><span class="logo">TD</span><span class="ttl">TRADING DESK // SOXX SIGNAL &#8594; SOXL MOMENTUM</span>
-<span class="mut">V1 backtest replay &middot; 5-min bars &middot; ET</span><span style="flex:1"></span>
-<span class="live">&#9679; PAPER / BACKTEST ONLY</span><span class="mut">generated {gen}</span></div>
+<style>{_asset('desk_v2.css')}</style></head><body>
+<div class="top"><span class="logo">TD</span>
+ <div class="brand"><small>SOXX SIGNAL &rarr; SOXL MOMENTUM &middot; DECEMBER MANDATE</small><b>TRADING DESK <i>//</i> MOMENTUM BOT</b></div>
+ <div class="hk"><div><small>SOXX <span class="rtag" style="font-size:8px"></span></small><b id="hk_soxx"></b></div><div><small>SOXL</small><b id="hk_soxl"></b></div>
+ <div><small>CHECKLIST</small><b id="hk_score"></b></div><div><small>RVOL</small><b id="hk_rvol"></b></div><div><small>NAV</small><b id="hk_nav"></b></div>
+ <div class="clock" id="clk"></div></div></div>
+<div class="ctl"><span class="rtag" id="rstat">PAUSED</span><span class="mut">REPLAY DAY</span><select id="daysel"></select>
+ <button id="b_start" title="first bar">&#9198;</button><button id="b_prev" title="back one bar (left arrow)">&#9664;</button>
+ <button id="playbtn" class="play">&#9654; PLAY</button><button id="b_next" title="forward one bar (right arrow)">&#9654;</button><button id="b_end" title="last bar">&#9197;</button>
+ <select id="speed"><option value="1">1x (0.7 s / bar)</option><option value="3">3x</option><option value="8">8x</option><option value="20">20x</option></select>
+ <input id="scrub" type="range" min="0" max="77" value="0"><span class="mut">space = play / pause &middot; arrows = step &middot; every number below is the backtest's own output for that bar</span></div>
+<div class="mq"><span class="chip">LIVE FEED</span><div class="tr" id="mq1"></div></div>
+<div class="desk">
+ <div class="col" style="grid-column:span 3">
+  <div class="p"><div class="ph"><span class="t">Fund &middot; backtest P&amp;L</span><span class="tag k">PAPER ONLY</span></div><div class="pb">
+   <div class="sub">SOXX signal &rarr; SOXL &middot; {sm['sessions']} sessions &middot; {html.escape(str(sm['period']))}</div>
+   <div class="sub" style="margin-top:8px">NET P&amp;L SINCE START</div><div class="big {ncol}">{net:+,.0f}<span style="font-size:18px">&nbsp;USD</span></div>
+   <div class="sub" style="margin-top:4px"><span class="{'g' if nr >= 0 else 'r'}">&#9650; {nr:+.2%}</span> &nbsp; AVG TRADE {avg_trade:+,.0f}</div>
+   <div class="stats"><div><small>TRADES</small><b>{sm['trades']}</b></div><div><small>WIN RATE</small><b>{sm.get('win_rate', 0):.1%}</b></div><div><small>PROFIT FACTOR</small><b>{sm.get('profit_factor') or '-'}</b></div><div><small>AVG HOLD</small><b>{avg_hold:.0f}m</b></div></div>
+   <div class="stats" style="border:0;margin-top:2px"><div><small>AVG WIN</small><b class="g">{sm.get('avg_win_pct', 0):+.2%}</b></div><div><small>AVG LOSS</small><b class="r">{sm.get('avg_loss_pct', 0):+.2%}</b></div><div><small>MAX DD</small><b class="r">{sm['max_drawdown']:.2%}</b></div><div><small>B&amp;H SOXX</small><b class="r">{sm['buy_hold_SOXX']:+.1%}</b></div></div>
+  </div></div>
+  <div class="p"><div class="ph"><span class="t">P&amp;L per trade</span><span class="tag ok" id="pnl_live">&#9679; REPLAY DAY MARKED</span></div><canvas id="cv_pnlhist" data-h="168"></canvas></div>
+ </div>
+ <div class="col" style="grid-column:span 3">
+  <div class="p"><div class="ph"><span class="t" id="t_price">SOXX / 5M</span><span class="tag" id="t_price2"></span></div><canvas id="cv_price" data-h="262"></canvas></div>
+  <div class="p"><div class="ph"><span class="t">Volume by price</span><span class="tag k">OHLCV &middot; NO LEVEL 2</span></div><canvas id="cv_vol" data-h="196"></canvas></div>
+ </div>
+ <div class="col" style="grid-column:span 6">
+  <div class="p"><div class="ph"><span class="t">Equity &middot; risk estimator</span><span class="tag ok" id="nav_now"></span></div>
+   <div style="display:grid;grid-template-columns:1fr 36%"><canvas id="cv_nav" data-h="206"></canvas>
+   <div style="border-left:1px solid var(--line)"><canvas id="cv_tbars" data-h="103"></canvas><div style="border-top:1px solid var(--line)"><canvas id="cv_dloss" data-h="103"></canvas></div></div></div></div>
+  <div class="p"><div class="ph"><span class="t">VWAP edge &middot; relative volume</span><span class="tag">SIGNAL INPUTS</span></div>
+   <div style="display:grid;grid-template-columns:1fr 112px"><canvas id="cv_edge" data-h="252"></canvas>
+   <div id="ro" style="border-left:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-around;padding:6px 10px"></div></div></div>
+ </div>
+ <div class="p" style="grid-column:span 12"><div class="ph"><span class="t">Signal shell &middot; model inputs &rarr; checklist &rarr; fill orbit</span><span class="tag">REPLAY</span></div>
+  <div class="shell" id="shell"><svg class="wires" id="wires"></svg>
+   <div class="inputs" id="inputs"></div>
+   <div class="center"><canvas id="cv_sphere" data-h="560"></canvas>
+    <div class="cap2">CELESTIAL SURVEY &middot; EVERY 5-MIN BAR IN THE BACKTEST<br>dot = one bar &middot; height = checklist score &middot; around = time of day &middot; colour = decision</div>
+    <div class="cap">MARKETABLE LIMITS &middot; MOMENTUM LONG<br>ENTRY = LIMIT ON NEXT BAR, VALID 5 MIN, NEVER CHASED<br>2 TRADES / DAY &middot; 0.5% NAV RISK &middot; FLAT BY 15:45</div>
+    <div class="leg"></div><div class="legt" style="top:146px">SOXL</div><div class="legt" style="top:222px">SOXX</div><div class="legt" style="top:296px">CASH</div></div>
+   <div class="orbit" id="orbit"></div></div></div>
+ <div class="p" style="grid-column:span 8"><div class="ph"><span class="t">Fund risk meters &middot; spec s.1 / s.8</span><span class="tag am">RULES ENFORCED IN THE BACKTEST</span></div>
+  <div class="meters" id="meters"></div><div class="fstate" id="fstate"></div></div>
+ <div class="p" style="grid-column:span 4"><div class="ph"><span class="t">Alert feed &middot; spec s.6</span><span class="tag k" id="al_n"></span></div><div class="alerts" id="alerts"></div></div>
+ <div class="p" style="grid-column:span 6"><div class="ph"><span class="t">Edge significance</span><span class="tag">FULL BACKTEST</span></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr">
+   <div style="border-right:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="sub" style="padding:5px 9px">5-min return correlation ({pay['corr']['n']} bars)</div><canvas id="cv_corr" data-h="160"></canvas></div>
+   <div style="border-bottom:1px solid var(--line)"><div class="sub" style="padding:5px 9px">How often each check passes (flat, in window)</div><canvas id="cv_pass" data-h="160"></canvas></div>
+   <div style="border-right:1px solid var(--line)"><div class="sub" style="padding:5px 9px">Cumulative net P&amp;L by instrument</div><canvas id="cv_cum" data-h="170"></canvas></div>
+   <div><div class="sub" style="padding:5px 9px">Posterior &middot; mean net return per trade (bootstrap, n={pay['boot'].get('n', 0)})</div><canvas id="cv_boot" data-h="170"></canvas></div>
+  </div></div>
+ <div class="p" style="grid-column:span 6"><div class="ph"><span class="t">Signal decision</span><span class="tag" id="st_head"></span></div>
+  <div class="sub" style="padding:6px 10px 0">Signal stack &middot; each checklist input pushes toward SOXL (right) or cash (left)</div><div class="sstack" id="sstack"></div>
+  <div class="dmix"><div id="dw"></div><div><div class="sub" style="text-align:center">State space</div><canvas id="cv_tri" data-h="136"></canvas></div><div><div class="sub">Decisions so far today</div><div id="dmix"></div></div></div>
+  <div class="chips" id="dchips"></div></div>
+</div>
+<div class="mq" style="border-top:1px solid var(--line)"><span class="chip" style="background:#1a2438">DESK</span><div class="tr" style="animation-duration:80s">{bottom}{bottom}</div></div>
+<div class="sec">ANALYTICS <span>full-backtest charts and tables from V1 (unchanged data, restyled)</span></div>
 <div class="strip">{kpis}</div>
 <div class="grid">
- <div class="p c8"><div class="ph">EQUITY CURVE <span class="tag">vs buy &amp; hold SOXX</span></div>{figs['eq']}</div>
- <div class="p c4"><div class="ph">METRICS <span class="tag">spec s.11</span></div><div class="pb scroll"><table>{mt}</table></div></div>
- <div class="p c8"><div class="ph">DRAWDOWN FROM HIGH-WATER MARK <span class="tag">3% review / 5% suspend</span></div>{figs['dd']}</div>
- <div class="p c4"><div class="ph">EXIT REASONS</div><div class="pb scroll" style="max-height:190px"><table>{exits}</table></div></div>
- <div class="p c9"><div class="ph">SOXX INTRADAY &middot; VWAP &middot; 30-MIN RANGE &middot; ENTRIES/EXITS <span class="tag">pick a day &#9660;</span></div>{figs['intra']}</div>
- <div class="p c3"><div class="ph">SOXL CHECKLIST <span class="tag">spec s.5</span></div><div class="pb">{chk_last}<hr style="border-color:{GRID}">{chk_best}</div></div>
- <div class="p c5"><div class="ph">CHECKLIST SCORE DISTRIBUTION</div>{figs['score']}</div>
- <div class="p c7"><div class="ph">HOW OFTEN EACH CHECK PASSES</div>{figs['pass']}</div>
- <div class="p c12"><div class="ph">TRADE JOURNAL <span class="tag">spec s.11 &middot; full CSV in results/</span></div><div class="pb scroll">{jt}</div></div>
- <div class="p c8"><div class="ph">ALERT LOG <span class="tag">spec s.6 historical replay &middot; newest first</span></div><div class="pb scroll">{alert_tbl}</div></div>
- <div class="p c4"><div class="ph">ALERTS BY RULE</div><div class="pb scroll"><table>{ac}</table></div></div>
- <div class="p c6"><div class="ph">FUND-LEVEL EVENTS <span class="tag">spec s.8</span></div><div class="pb scroll">{fund_tbl}</div></div>
- <div class="p c6"><div class="ph">VALUATION WATCH <span class="tag">spec s.10 &middot; your numbers only</span></div><div class="pb scroll">{vt}</div></div>
+ <div class="p c8"><div class="ph"><span class="t">EQUITY CURVE</span><span class="tag k">vs buy &amp; hold SOXX</span></div>{figs['eq']}</div>
+ <div class="p c4"><div class="ph"><span class="t">METRICS</span><span class="tag k">spec s.11</span></div><div class="pb scroll"><table>{mt}</table></div></div>
+ <div class="p c8"><div class="ph"><span class="t">DRAWDOWN FROM HIGH-WATER MARK</span><span class="tag k">3% review / 5% suspend</span></div>{figs['dd']}</div>
+ <div class="p c4"><div class="ph"><span class="t">EXIT REASONS</span></div><div class="pb scroll" style="max-height:190px"><table>{exits}</table></div></div>
+ <div class="p c9"><div class="ph"><span class="t">SOXX INTRADAY &middot; VWAP &middot; 30-MIN RANGE &middot; ENTRIES/EXITS</span><span class="tag k">pick a day &#9660;</span></div>{figs['intra']}</div>
+ <div class="p c3"><div class="ph"><span class="t">SOXL CHECKLIST</span><span class="tag k">spec s.5</span></div><div class="pb">{chk_last}<hr style="border-color:{GRID}">{chk_best}</div></div>
+ <div class="p c5"><div class="ph"><span class="t">CHECKLIST SCORE DISTRIBUTION</span></div>{figs['score']}</div>
+ <div class="p c7"><div class="ph"><span class="t">HOW OFTEN EACH CHECK PASSES</span></div>{figs['pass']}</div>
+ <div class="p c12"><div class="ph"><span class="t">TRADE JOURNAL</span><span class="tag k">spec s.11 &middot; full CSV in results/</span></div><div class="pb scroll">{jt}</div></div>
+ <div class="p c8"><div class="ph"><span class="t">ALERT LOG</span><span class="tag k">spec s.6 historical replay &middot; newest first</span></div><div class="pb scroll">{alert_tbl}</div></div>
+ <div class="p c4"><div class="ph"><span class="t">ALERTS BY RULE</span></div><div class="pb scroll"><table>{ac}</table></div></div>
+ <div class="p c6"><div class="ph"><span class="t">FUND-LEVEL EVENTS</span><span class="tag k">spec s.8</span></div><div class="pb scroll">{fund_tbl}</div></div>
+ <div class="p c6"><div class="ph"><span class="t">VALUATION WATCH</span><span class="tag k">spec s.10 &middot; your numbers only</span></div><div class="pb scroll">{vt}</div></div>
 </div>
-<div class="note">Hypothetical backtest on free Yahoo Finance 5-minute bars, with modeled costs (0.05%/side) and stop slippage. Not a forecast or advice. No live orders are placed by this engine.</div>
+<div class="note">Hypothetical backtest on free Yahoo Finance 5-minute bars, with modeled costs (0.05%/side) and stop slippage; generated {gen}. Not a forecast or advice. No live orders are placed by this engine. The replay desk re-plays stored backtest bars; it is not a live feed. Flow, momentum and tracking panels are derived from OHLCV only (no tape / Level 2).</div>
+<script id="deskdata" type="application/json">{data_json}</script>
+<script>{_asset('desk_v2.js')}</script>
 </body></html>"""
     with open(out_path, "w") as f:
         f.write(page)
