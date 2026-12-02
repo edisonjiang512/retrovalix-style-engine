@@ -161,7 +161,13 @@ def run_backtest(bars: dict[str, pd.DataFrame], cfg: dict, vix: pd.DataFrame | N
                     elif pos.ticker == "SOXL" and cat:
                         pos.pending_exit = f"catalyst ahead: {cat}"
                 equity[close_t] = mtm
-                rec.update({"decision": "HOLD " + pos.ticker, "score": None, "reason": pos.pending_exit or "in position"})
+                rec.update({"decision": "HOLD " + pos.ticker, "score": None, "reason": pos.pending_exit or "in position",
+                            "pos_ticker": pos.ticker, "pos_shares": pos.shares, "pos_entry": round(pos.entry, 4),
+                            "pos_entry_time": pos.entry_time.strftime("%H:%M"),
+                            "pos_stop": round(pos.stops.stop, 4), "pos_target": round(pos.stops.target, 4),
+                            "pos_px": round(float(px), 4), "pos_upl": round(float(mtm - guard.nav), 2),
+                            "pos_stage": "trailing" if pos.stops.trailing else
+                                         ("breakeven" if pos.stops.protected else "initial")})
             else:
                 equity[close_t] = guard.nav
                 time_ok = trading_day and sched.no_trade_until <= close_t < sched.entry_cutoff
@@ -196,6 +202,12 @@ def run_backtest(bars: dict[str, pd.DataFrame], cfg: dict, vix: pd.DataFrame | N
                             rec["order"] = f"limit {tk} {plan.shares} @ {limit:.2f}"
                         else:
                             rec["fund_block"] = "risk budget exhausted"
+            # fund-risk state at this bar close (for the dashboard's replay meters)
+            rec.update({"nav": round(float(equity[close_t]), 2), "day_start_nav": round(guard.day_start_nav, 2),
+                        "hwm": round(guard.hwm, 2), "trades_today": guard.trades_today,
+                        "losses_today": guard.losses_today,
+                        "fund_state": ("suspended" if guard.suspended else "paused" if guard.pause_left > 0
+                                       else guard.stopped_for_day or "")})
             sig_rows.append(rec)
 
         if pos is not None:   # safety: should be flat already

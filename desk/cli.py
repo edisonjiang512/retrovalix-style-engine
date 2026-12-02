@@ -75,7 +75,7 @@ def run(cfg, out="results", quiet=False, dashboard=True):
         if dashboard:
             p = os.path.join(out, "dashboard.html")
             from .dashboard import build
-            build(res, sm, alerts, vals, p)
+            build(res, sm, alerts, vals, p, daily=daily)
             print(f"\ndashboard: {os.path.abspath(p)}")
         print(f"journal:   {os.path.abspath(os.path.join(out, 'trade_journal.csv'))}  ({len(res.trades)} trades)")
         print(f"alerts:    {len(alerts)} replayed alerts -> {os.path.abspath(log)}")
@@ -169,16 +169,25 @@ def cmd_live(cfg, iterations):
     print("account:", broker.account())
 
 
+SHOTS = [  # (file, window size, URL hash): replay states to capture (day and bar index)
+    ("dashboard_v2_desk.png", "1600,1960", ""),                       # default: latest session, SOXX position open
+    ("dashboard_v2_soxl_hold.png", "1600,1960", "#d=2026-10-27&i=40"),   # SOXL position open, trailing stop
+    ("dashboard_v2_fund_stop.png", "1600,1960", "#d=2026-10-13&i=50"),   # two losses -> stopped for the day
+    ("dashboard_v2_cash.png", "1600,1960", "#d=2026-11-18&i=30"),        # flat, checklist failing
+    ("dashboard_v2_full.png", "1600,5600", ""),                          # desk + analytics
+]
+
+
 def cmd_screenshot(out):
     html = os.path.abspath(os.path.join(out, "dashboard.html"))
     chrome = shutil.which("google-chrome") or shutil.which("chromium") or shutil.which("chromium-browser")
     if not chrome:
         raise SystemExit("no headless Chrome/Chromium found")
-    for name, size in [("dashboard_top.png", "1600,1350"), ("dashboard_full.png", "1600,3000")]:
+    for name, size, frag in SHOTS:
         p = os.path.abspath(os.path.join(out, name))
         subprocess.run([chrome, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
                         f"--window-size={size}", "--virtual-time-budget=8000", f"--screenshot={p}",
-                        f"file://{html}"], check=True, capture_output=True)
+                        f"file://{html}{frag}"], check=True, capture_output=True)
         print(p)
 
 

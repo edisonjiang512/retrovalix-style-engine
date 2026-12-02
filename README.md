@@ -24,7 +24,7 @@ places a real order.
 | `desk/alerts/` | Alert engine with every s.6 threshold (config-driven), run as a historical replay or live. Notifiers: console and file work now; ntfy, Pushover and Telegram-bot senders are ready but need credentials in environment variables. | s.6 |
 | `desk/live/` | Live skeleton: a polling price monitor (free yfinance 1-minute quotes) feeding the alert engine, a `PaperBroker` that checks stops on every quote, a `Broker` interface and an `AlpacaBroker` stub (paper endpoint, not wired). A Telegram instruction parser + Bot API stub. | desk vision |
 | `desk/valuation.py` | s.10 research alerts at 85% / 75% / 95% of **your** base fair value, EPS-cut and 5%-day alerts. No fundamentals are built in; `config.toml` has an EXAMPLE row only. | s.10 |
-| `desk/dashboard.py` | One self-contained dark trading-desk HTML page (works offline). | - |
+| `desk/dashboard.py`, `desk/replay_data.py`, `desk/assets/` | **Dashboard V2**: one self-contained offline HTML page in the retrovalix-video HUD style: a bar-by-bar **replay desk** (candles + VWAP + opening range, volume by price, model-input cards with sparklines, a checklist "signal shell" sphere, position card with stop / trail / target and live P&L, fund-risk meters, alert feed, signal stack, decision readiness, edge significance) over the V1 Plotly analytics. Every number is the backtest's own output; nothing is simulated. | - |
 
 All thresholds live in `config.toml`. Override anything from the command line, e.g.
 `--set risk.stop_scaler=drawdown` or `--set signal.rvol_strong=2.0`.
@@ -39,7 +39,9 @@ pip install -r requirements.txt
 python -m desk.cli fetch        # download + merge into data_cache/ (run every few weeks to keep history)
 python -m desk.cli backtest     # results/: trade_journal.csv, summary.json, alerts.csv, dashboard.html
 python -m desk.cli ablation     # same data, a few rule variants side by side
-python -m desk.cli screenshot   # results/dashboard_top.png and dashboard_full.png (headless Chrome)
+python -m desk.cli screenshot   # results/dashboard_v2_*.png (headless Chrome)
+python scripts/make_compare.py REF.png results/dashboard_v2_desk.png results/compare_retrovalix.png   # optional, needs Pillow
+# open results/dashboard.html; replay: space = play/pause, arrows = step, or link to #d=2026-10-27&i=40&play=1&speed=3
 python -m desk.cli calc --ticker SOXL --entry 44.245     # 538 shares, $23,803.81, -$499.88 / +$928.35
 python -m desk.cli alerts       # alert replay only
 python -m desk.cli valuation    # s.10 alerts once you enter fair values
