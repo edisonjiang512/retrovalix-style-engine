@@ -19,6 +19,103 @@ async function api(path, opt = {}) {
 }
 let S = null;                      // latest state
 let side = "buy";
+let selectedTk = "SOXL";
+const UI_KEY = "office.ui";
+const UI_DEFAULT_COLLAPSED = {chart: true, danger: true, telegram: true, recent: true};
+
+function loadUI() {
+  try { return Object.assign({collapsed: {}}, JSON.parse(localStorage.getItem(UI_KEY) || "{}")); }
+  catch (e) { return {collapsed: {}}; }
+}
+function saveUI(patch) {
+  const u = loadUI();
+  if (patch.collapsed) u.collapsed = Object.assign({}, u.collapsed, patch.collapsed);
+  Object.keys(patch).forEach(k => { if (k !== "collapsed") u[k] = patch[k]; });
+  try { localStorage.setItem(UI_KEY, JSON.stringify(u)); } catch (e) {}
+}
+function collapsedOf(id) {
+  const c = (loadUI().collapsed || {});
+  return (id in c) ? !!c[id] : !!UI_DEFAULT_COLLAPSED[id];
+}
+function setCollapsed(id, on) {
+  saveUI({collapsed: {[id]: !!on}});
+  applySec(id, !!on);
+}
+function applySec(id, on) {
+  const el = document.querySelector(`[data-sec="${id}"]`);
+  if (!el) return;
+  el.classList.toggle("collapsed", on);
+  const tog = el.querySelector(":scope > .zh .zh-tog, :scope > .zh-sub .zh-tog");
+  if (tog) tog.setAttribute("aria-expanded", String(!on));
+  if (!on && id === "signal") requestAnimationFrame(() => { try { drawLiveSphere(); drawShellWires(); } catch (e) {} });
+  if (!on && id === "chart") setTimeout(() => { if (S && S.strategy) try { drawChart(S.strategy.chart); } catch (e) {} }, 40);
+}
+function openSection(id) { if (collapsedOf(id)) setCollapsed(id, false); }
+function bindSections() {
+  $$("[data-sec]").forEach(sec => {
+    const id = sec.dataset.sec;
+    applySec(id, collapsedOf(id));
+    const head = sec.querySelector(":scope > .zh");
+    if (!head || head.dataset.bound) return;
+    head.dataset.bound = "1";
+    head.addEventListener("click", e => {
+      if (e.target.closest("a, input, select, textarea, button.btn, #al-set-b")) return;
+      setCollapsed(id, !sec.classList.contains("collapsed"));
+    });
+  });
+}
+function toast(text, kind) {
+  const box = $("#toasts"); if (!box || !text) return;
+  const n = document.createElement("div");
+  n.className = "toast " + (kind && kind !== "ok" ? kind : "");
+  n.textContent = text;
+  box.appendChild(n);
+  setTimeout(() => n.classList.add("out"), 2800);
+  setTimeout(() => n.remove(), 3400);
+}
+function showTip(el, text) {
+  const tip = $("#tip"); if (!tip || !text) return;
+  tip.hidden = false; tip.textContent = text;
+  const r = el.getBoundingClientRect(), w = Math.min(320, tip.offsetWidth || 320), h = tip.offsetHeight || 80;
+  let x = r.right + 10, y = r.top;
+  if (x + w > innerWidth - 8) x = Math.max(8, r.left - w - 10);
+  if (y + h > innerHeight - 8) y = Math.max(8, innerHeight - h - 8);
+  tip.style.left = x + "px"; tip.style.top = y + "px";
+}
+function hideTip() { const tip = $("#tip"); if (tip) tip.hidden = true; }
+function bindTips(root) {
+  $$((root ? root + " " : "") + "[data-tip]").forEach(el => {
+    el.onmouseenter = () => showTip(el, el.dataset.tip);
+    el.onmouseleave = hideTip;
+    el.onfocus = () => showTip(el, el.dataset.tip);
+    el.onblur = hideTip;
+  });
+}
+function flashEl(el, nextTxt, prevTxt) {
+  if (!el || prevTxt == null || nextTxt === prevTxt || !render.once) return;
+  const num = s => parseFloat(String(s).replace(/[^0-9.-]/g, ""));
+  const a = num(nextTxt), b = num(prevTxt);
+  const up = isNaN(a) || isNaN(b) ? true : a > b;
+  el.classList.remove("flash-up", "flash-down");
+  void el.offsetWidth;
+  el.classList.add(up ? "flash-up" : "flash-down");
+}
+function setTradeMore(on) {
+  const extra = $("#o-extra"), b = $("#o-more");
+  if (!extra) return;
+  extra.hidden = !on;
+  if (b) { b.setAttribute("aria-expanded", String(!!on)); b.textContent = on ? "Hide stop, target and note" : "Show stop, target and note"; }
+}
+function syncTradeMore() {
+  if (["#o-stop", "#o-tgt", "#o-note"].some(id => $(id) && String($(id).value || "").trim())) setTradeMore(true);
+}
+function lightTicket() {
+  openSection("trade");
+  const el = $("#p-ticket"); if (!el) return;
+  el.classList.remove("lit"); void el.offsetWidth; el.classList.add("lit");
+  setTimeout(() => el.classList.remove("lit"), 1200);
+  el.scrollIntoView({behavior: "smooth", block: "start"});
+}
 
 // ------------------------------------------------------------------ tabs
 $$(".tabs a").forEach(a => a.onclick = () => {
@@ -59,19 +156,29 @@ function fmtOpen(iso) {
 
 function renderHeader() {
   const a = S.account, c = S.clock || {};
+  const prevNav = $("#h-nav").textContent, prevDay = $("#h-day").textContent, prevDd = $("#h-dd").textContent, prevExp = $("#h-exp").textContent;
   $("#h-nav").textContent = usd(a.nav);
   $("#h-day").innerHTML = `<span class="${cls(a.day_pnl)}">${sgnusd(a.day_pnl)} <small style="display:inline;font-size:10px">${spct(a.day_pnl_pct)}</small></span>`;
   $("#h-dd").innerHTML = `<span class="${a.drawdown >= S.fund.dd_review ? "r" : a.drawdown > 0.01 ? "a" : ""}">${pct(a.drawdown)}</span>`;
   $("#h-exp").textContent = pct(a.exposure_pct, 1);
   $("#h-preset").textContent = S.preset;
+  flashEl($("#h-nav"), $("#h-nav").textContent, prevNav);
+  flashEl($("#h-day"), $("#h-day").textContent, prevDay);
+  flashEl($("#h-dd"), $("#h-dd").textContent, prevDd);
+  flashEl($("#h-exp"), $("#h-exp").textContent, prevExp);
   const m = $("#mkt");
-  if (c.is_open) { m.className = "mkt open"; m.textContent = `MARKET OPEN · ${(c.window || "").toUpperCase()} · closes ${hm(c.close)}${c.half_day ? " (HALF DAY)" : ""}`; }
-  else if (c.status) { m.className = "mkt " + (c.status === "CLOSED" ? "closed" : "ext"); m.textContent = `MARKET CLOSED${c.status !== "CLOSED" ? " · " + c.status : ""} · next open ${fmtOpen(c.next_open)}`; }
+  if (c.is_open) { m.className = "mkt open"; m.textContent = `OPEN${c.window ? " · " + c.window.replaceAll("_", " ").toUpperCase() : ""}`; m.title = `Closes ${hm(c.close)}${c.half_day ? " (half day)" : ""}`; }
+  else if (c.status) { m.className = "mkt " + (c.status === "CLOSED" ? "closed" : "ext"); m.textContent = c.status === "CLOSED" ? "CLOSED" : c.status.replaceAll("_", " "); m.title = `Next open ${fmtOpen(c.next_open)}`; }
   const d = S.data;
   const age = d.age_sec == null ? "no data yet" : d.age_sec < 90 ? `updated ${d.age_sec}s ago` : `updated ${Math.round(d.age_sec / 60)} min ago`;
   $("#dtag").innerHTML = `DATA <b>${esc(d.provider)}</b> · ${age}` + (d.status !== "ok" ? ` · <b style="color:var(--r)">${esc(d.status)}</b>` : "") + (d.loop_error ? ` · <b style="color:var(--r)">${esc(d.loop_error)}</b>` : "");
   const k = $("#b-kill");
   k.classList.toggle("on", S.kill); k.textContent = S.kill ? "KILL SWITCH ON · RELEASE" : "KILL SWITCH";
+  const dang = $("#p-danger");
+  if (dang) {
+    dang.classList.toggle("armed", !!S.kill);
+    if (S.kill) openSection("danger");
+  }
   // marquee
   const items = S.watchlist.filter(q => q.price != null).map(q => `<b>${esc(q.symbol)}</b> ${n2(q.display_price ?? q.price)} ${q.chg_pct >= 0 ? "<em>▲ " + spct(q.chg_pct) + "</em>" : "<u>▼ " + spct(q.chg_pct) + "</u>"}`);
   const al = S.alerts.feed.slice(0, 6).map(x => `<s>${esc(x.time.slice(11))} ${esc(x.ticker)}</s> ${esc(x.rule)}`);
@@ -95,11 +202,28 @@ function renderWatch() {
       <td class="${cls(vw)}">${q.vwap ? n2(q.vwap) : "—"}<small>${vw != null ? spct(vw) : ""}</small></td>
       <td class="${cls(m5)}">${m5 != null ? spct(m5) : "—"}</td><td class="x" data-x="${esc(q.symbol)}" title="remove">✕</td></tr>`;
   }).join("");
-  $$("#wl tr").forEach(tr => tr.onclick = e => {
-    if (e.target.dataset.x) { api("/api/watchlist/" + encodeURIComponent(e.target.dataset.x), {method: "DELETE"}); return; }
-    $("#o-tk").value = tr.dataset.s; $("#o-stop").value = ""; $("#o-tgt").value = ""; preview();
-    const ticket = $("#p-ticket"); if (ticket) ticket.scrollIntoView({behavior: "smooth", block: "start"});
+  const prevPx = renderWatch.prev || {};
+  const nextPx = {};
+  $$("#wl tr").forEach(tr => {
+    const sym = tr.dataset.s;
+    tr.classList.toggle("sel", sym === selectedTk);
+    const lastCell = tr.querySelector("td:nth-child(2) b");
+    const chgCell = tr.querySelector("td:nth-child(3)");
+    const px = lastCell ? lastCell.textContent : "";
+    nextPx[sym] = px;
+    if (prevPx[sym] && px && px !== prevPx[sym]) {
+      flashEl(lastCell, px, prevPx[sym]);
+      if (chgCell) flashEl(chgCell, px, prevPx[sym]);
+    }
+    tr.onclick = e => {
+      if (e.target.dataset.x) { api("/api/watchlist/" + encodeURIComponent(e.target.dataset.x), {method: "DELETE"}); return; }
+      selectedTk = sym;
+      $$("#wl tr").forEach(r => r.classList.toggle("sel", r.dataset.s === selectedTk));
+      $("#o-tk").value = sym; $("#o-stop").value = ""; $("#o-tgt").value = ""; preview();
+      lightTicket();
+    };
   });
+  renderWatch.prev = nextPx;
   $("#wl-tag").textContent = `DELAYED · ${S.data.poll_seconds}s POLL`;
 }
 async function addWatch() {
@@ -111,14 +235,14 @@ $("#wl-add-b").onclick = addWatch; $("#wl-add").onkeydown = e => { if (e.key ===
 // ------------------------------------------------------------------ strategy + signal shell
 const SH_COL = {bg:"#060a12",txt:"#d3e2f1",dim:"#6b7f95",dim2:"#44566b",g:"#3de8a8",r:"#ff3050",a:"#f0b020",y:"#e8e060",b:"#4a8cf0",c:"#35d6ff",v:"#a58bf5",o:"#ff8a3d",t:"#5ee0c8"};
 const SH_CARDS = [
-  {key:"time", n:"Time window", c:SH_COL.t},
-  {key:"vwap", n:"Price vs VWAP", c:SH_COL.b},
-  {key:"breakout", n:"30-min breakout", c:SH_COL.g},
-  {key:"hhhl", n:"Higher highs / lows", c:SH_COL.r},
-  {key:"rvol", n:"Relative volume", c:SH_COL.y},
-  {key:"qqq", n:"QQQ vs VWAP", c:SH_COL.o},
-  {key:"semis", n:"Semis breadth", c:SH_COL.v},
-  {key:"catalyst", n:"Catalyst / risk", c:SH_COL.a},
+  {key:"time", n:"Time window", c:SH_COL.t, tip:"Entries are only proposed during the scheduled windows (primary 10:00–11:30, secondary 13:30–cutoff). Midday needs a strong setup. Outside those windows this check fails."},
+  {key:"vwap", n:"Price vs VWAP", c:SH_COL.b, tip:"SOXX should be trading above its session VWAP, and that VWAP should be rising. A price under a falling VWAP is treated as no setup."},
+  {key:"breakout", n:"30-min breakout", c:SH_COL.g, tip:"SOXX needs to close above the high of the first 30 minutes of the regular session (the opening range)."},
+  {key:"hhhl", n:"Higher highs / lows", c:SH_COL.r, tip:"The recent five-minute candles should be making higher highs and higher lows — a short-term uptrend, not a stall or a rollback."},
+  {key:"rvol", n:"Relative volume", c:SH_COL.y, tip:"This bar's volume versus the median for the same five-minute slot over prior sessions. SOXL wants strong RVOL (1.5× by default); a milder print can still support a SOXX fallback."},
+  {key:"qqq", n:"QQQ vs VWAP", c:SH_COL.o, tip:"The broader Nasdaq proxy (QQQ) should also be above its own session VWAP, so the move is not isolated to semiconductors."},
+  {key:"semis", n:"Semis breadth", c:SH_COL.v, tip:"Count of NVDA, AMD, AVGO, MU, TSM and INTC trading above their VWAPs. A strong SOXL setup wants at least four; a SOXX fallback can pass with fewer."},
+  {key:"catalyst", n:"Catalyst / risk", c:SH_COL.a, tip:"Fails when a major scheduled event is imminent, a manual day-block is on, or another risk restriction is active. A catalyst blocks leveraged entries."},
 ];
 const SPH = {rot:0, parts:null, key:"", last:0, w:0, h:0, ready:false, live:true, score:0, dec:"CASH", nowLabel:"", today:-1, nowI:-1};
 function marketOpen() { return !!(S && S.clock && S.clock.is_open); }
@@ -131,7 +255,7 @@ function loadTicket(t) {
   $("#o-tk").value = p.ticker; $("#o-type").value = "limit"; $("#o-lim").disabled = false; $("#o-lim").value = p.entry;
   $("#o-qty").value = p.shares; $("#o-stop").value = p.stop; $("#o-tgt").value = p.target;
   $("#o-note").value = `checklist ${s.score}/8 ${s.decision}: ${s.reason}`; preview();
-  const ticket = $("#p-ticket"); if (ticket) ticket.scrollIntoView({behavior: "smooth", block: "start"});
+  setTradeMore(true); lightTicket();
 }
 function planCard(t, s) {
   const p = s.plans[t]; const cc = t === "SOXL" ? "var(--g)" : "var(--c)";
@@ -177,13 +301,15 @@ function renderShell(s) {
   const bits = last ? last.ck : [];
   $("#sh-cards").innerHTML = SH_CARDS.map((c, i) => {
     const chk = s.checks[i] || {};
-    return `<div class="card ${chk.ok ? "pass" : "fail"}" id="sh-card${i}" style="--cc:${c.c}">
+    const tip = (c.tip || "") + (chk.detail ? "  ·  Now: " + chk.detail : "");
+    return `<div class="card ${chk.ok ? "pass" : "fail"}" id="sh-card${i}" style="--cc:${c.c}" data-tip="${esc(tip)}" tabindex="0">
       <span class="n">${i + 1}. ${esc(c.n)}</span>
       <span class="val" style="color:${chk.ok ? SH_COL.g : SH_COL.r}">${chk.ok ? "PASS" : "FAIL"}</span>
-      <span class="d" title="${esc(chk.detail || chk.label || "")}">${esc(chk.detail || chk.label || "")}</span>
+      <span class="d">${esc(chk.detail || chk.label || "")}</span>
       <canvas id="sh-sp${i}" data-h="18"></canvas></div>`;
   }).join("");
   SH_CARDS.forEach((c, i) => sparkCheck("sh-sp" + i, bits, i, c.c));
+  bindTips("#sh-cards");
   const ready = proposalReady(s);
   const decCol = s.decision === "SOXL" ? "g" : s.decision === "SOXX" ? "c" : "";
   let orbit = `<div class="ocard ${ready ? "ready" : ""}" style="border-left-color:${s.decision === "SOXL" ? SH_COL.g : s.decision === "SOXX" ? SH_COL.c : SH_COL.dim}">
@@ -359,7 +485,8 @@ function renderStrategy() {
   $("#st-tag").textContent = (closed ? "LAST SESSION · " : "LIVE · ") + "updated " + hm(s.updated);
   $("#st-plans").innerHTML = planCard("SOXL", s) + planCard("SOXX", s);
   bindLoadButtons("#st-plans");
-  $("#st-foot").innerHTML = s.fund_ok && !S.kill ? `Fund rules: <span class="g">entries allowed</span> · ${s.stored_sessions} sessions of 5-min history (RVOL needs 20). Proposals only: you place the order.`
+  const foot = $("#st-foot");
+  if (foot) foot.innerHTML = s.fund_ok && !S.kill ? `Fund rules: <span class="g">entries allowed</span> · ${s.stored_sessions} sessions of 5-min history (RVOL needs 20). Proposals only: you place the order.`
     : `Fund rules: <span class="r">${esc(S.kill ? "kill switch on" : s.fund_block)}</span> · proposals shown for reference only.`;
   drawChart(s.chart);
   renderShell(s);
@@ -387,7 +514,8 @@ function drawChart(ch) {
 function setSide(s) { side = s; $$(".side button").forEach(b => b.classList.toggle("on", b.dataset.s === s)); $("#o-send").className = "btn " + (s === "buy" ? "solid-g" : "solid-r"); }
 $$(".side button").forEach(b => b.onclick = () => { setSide(b.dataset.s); if (side === "sell") { const p = (S.positions || []).find(x => x.ticker === $("#o-tk").value.toUpperCase()); if (p) $("#o-qty").value = p.qty; } preview(); });
 $("#o-type").onchange = () => { $("#o-lim").disabled = $("#o-type").value === "market"; if ($("#o-lim").disabled) $("#o-lim").value = ""; preview(); };
-["#o-tk", "#o-qty", "#o-lim", "#o-stop", "#o-tgt"].forEach(id => $(id).oninput = () => { clearTimeout(preview.t); preview.t = setTimeout(preview, 250); });
+["#o-tk", "#o-qty", "#o-lim", "#o-stop", "#o-tgt", "#o-note"].forEach(id => $(id) && ($(id).oninput = () => { clearTimeout(preview.t); preview.t = setTimeout(() => { syncTradeMore(); preview(); }, 250); }));
+if ($("#o-more")) $("#o-more").onclick = () => setTradeMore($("#o-extra").hidden);
 function ticket(ack) {
   return {ticker: $("#o-tk").value.trim().toUpperCase(), side, type: $("#o-type").value, qty: +$("#o-qty").value || 0,
     limit: $("#o-lim").value || null, stop: side === "buy" ? ($("#o-stop").value || null) : null, target: side === "buy" ? ($("#o-tgt").value || null) : null,
@@ -401,7 +529,7 @@ function showCheck(r) {
     <div><small>LIMIT / BUDGET</small><b>${usd(p.risk_limit, 0)} / ${usd(p.daily_budget_left, 0)}</b></div><div><small>MAX SHARES</small><b>${p.max_qty ?? "—"}</b></div></div>`;
   $("#o-chk").innerHTML = h; return r;
 }
-async function preview() { if (!S) return; try { return showCheck(await api("/api/orders/preview", {body: ticket(false)})); } catch (e) { $("#o-chk").innerHTML = `<div class="blk">${esc(e.message)}</div>`; } }
+async function preview() { if (!S) return; syncTradeMore(); try { return showCheck(await api("/api/orders/preview", {body: ticket(false)})); } catch (e) { $("#o-chk").innerHTML = `<div class="blk">${esc(e.message)}</div>`; } }
 $("#o-size").onclick = async () => { const r = await preview(); if (r && r.plan && r.plan.max_qty != null) { $("#o-qty").value = r.plan.max_qty; if (!$("#o-stop").value && r.plan.stop) $("#o-stop").value = r.plan.stop; preview(); } };
 function msg(ok, t) { $("#o-msg").innerHTML = `<div class="msg ${ok ? "ok" : "err"}">${esc(t)}</div>`; }
 $("#o-send").onclick = async () => {
@@ -412,12 +540,13 @@ $("#o-send").onclick = async () => {
       confirmDlg("ACKNOWLEDGE WARNINGS", d.warnings.map(w => `<div class="wrn" style="color:var(--a);margin:4px 0">⚠ ${esc(w)}</div>`).join("") + "<p class='mut'>Place the paper order anyway?</p>", () => send(true));
       return;
     }
-    if (!r.ok) { showCheck(d); msg(false, "Blocked: " + (d.blocks || []).join(" | ")); return; }
+    if (!r.ok) { showCheck(d); const err = "Blocked: " + (d.blocks || []).join(" | "); msg(false, err); toast(err, "err"); return; }
     const x = d.result;
-    msg(true, x.kind === "fill" ? `Filled: ${x.side.toUpperCase()} ${x.qty} ${x.ticker} @ ${n2(x.price)}` + (x.pnl != null ? `  P&L ${sgnusd(x.pnl)}` : "") : `Working limit order ${x.id}: ${x.side} ${x.qty} ${x.ticker} @ ${n2(x.limit)}`);
+    const okm = x.kind === "fill" ? `Filled: ${x.side.toUpperCase()} ${x.qty} ${x.ticker} @ ${n2(x.price)}` + (x.pnl != null ? `  P&L ${sgnusd(x.pnl)}` : "") : `Working limit order ${x.id}: ${x.side} ${x.qty} ${x.ticker} @ ${n2(x.limit)}`;
+    msg(true, okm); toast(okm);
     preview();
   };
-  try { await send(false); } catch (e) { msg(false, e.message); }
+  try { await send(false); } catch (e) { msg(false, e.message); toast(e.message, "err"); }
 };
 
 // ------------------------------------------------------------------ portfolio
@@ -467,11 +596,11 @@ function renderPortfolio() {
     `<tr><td>${esc(o.id)} <b>${esc(o.ticker)}</b></td><td class="${o.side === "buy" ? "g" : "r"}">${o.side.toUpperCase()}</td><td>${o.qty}</td><td>${n2(o.limit)}</td><td>${o.stop ? n2(o.stop) : "—"}</td><td>${esc(o.placed.slice(5, 16).replace("T", " "))}</td><td><button class="btn sm" data-cancel="${esc(o.id)}">CANCEL</button></td></tr>`).join("")}</tbody></table>` : "";
   $$("[data-cancel]").forEach(b => b.onclick = () => api("/api/orders/" + b.dataset.cancel, {method: "DELETE"}));
 }
-$("#b-flat").onclick = () => confirmDlg("FLATTEN ALL", "Cancel all working orders and sell every open position at the last price (paper)?", () => api("/api/flatten", {method: "POST"}));
+$("#b-flat").onclick = () => confirmDlg("FLATTEN ALL", "Cancel all working orders and sell every open position at the last price (paper)?", async () => { await api("/api/flatten", {method: "POST"}); toast("Flattened the paper book"); });
 $("#b-kill").onclick = () => S.kill
-  ? confirmDlg("RELEASE KILL SWITCH", "Allow new entries again?", () => api("/api/kill", {body: {engage: false}}))
-  : confirmDlg("KILL SWITCH", "Block all new entries <b>and flatten every position now</b> (paper)?", () => api("/api/kill", {body: {engage: true, flatten: true}}));
-$("#b-reset").onclick = e => { e.preventDefault(); confirmDlg("RESET PAPER ACCOUNT", "Start over with the starting NAV? The journal is kept.", async () => { try { await api("/api/account/reset", {body: {confirm: "RESET"}}); } catch (x) { alert(x.message); } }); };
+  ? confirmDlg("RELEASE KILL SWITCH", "Allow new entries again?", async () => { await api("/api/kill", {body: {engage: false}}); toast("Kill switch released"); })
+  : confirmDlg("KILL SWITCH", "Block all new entries <b>and flatten every position now</b> (paper)?", async () => { await api("/api/kill", {body: {engage: true, flatten: true}}); toast("Kill switch on — book flattened", "warn"); });
+$("#b-reset").onclick = e => { e.preventDefault(); confirmDlg("RESET PAPER ACCOUNT", "Start over with the starting NAV? The journal is kept.", async () => { try { await api("/api/account/reset", {body: {confirm: "RESET"}}); toast("Paper account reset"); } catch (x) { alert(x.message); toast(x.message, "err"); } }); };
 
 // ------------------------------------------------------------------ alerts
 let alEst = {};
@@ -651,3 +780,17 @@ function confirmDlg(h, body, yes) {
   $("#dlg-no").onclick = () => $("#dlg").classList.remove("on");
   $("#dlg-yes").onclick = async () => { $("#dlg").classList.remove("on"); try { await yes(); } catch (e) { alert(e.message); } };
 }
+
+document.addEventListener("keydown", e => {
+  const el = e.target;
+  if (el && (/^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName) || el.isContentEditable)) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (e.key === "b" || e.key === "B") { setSide("buy"); preview(); toast("Ticket side · BUY"); }
+  if (e.key === "s" || e.key === "S") {
+    setSide("sell");
+    const p = ((S && S.positions) || []).find(x => x.ticker === $("#o-tk").value.toUpperCase());
+    if (p) $("#o-qty").value = p.qty;
+    preview(); toast("Ticket side · SELL");
+  }
+});
+bindSections();

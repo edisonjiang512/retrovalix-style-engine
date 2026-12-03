@@ -29,7 +29,8 @@ SHOTS = [
     ("office_desk.png", "#desk", "", 4, 1600),
     ("office_ticket_check.png", "#desk",
      "document.querySelector('#o-tk').value='SOXL';document.querySelector('#o-qty').value='900';"
-     "document.querySelector('#o-note').value='too big on purpose: the governor blocks it';preview();"
+     "document.querySelector('#o-note').value='too big on purpose: the governor blocks it';"
+     "if(window.setTradeMore)setTradeMore(true);preview();"
      "document.querySelector('#p-ticket').scrollIntoView();", 3, 1600),
     ("office_alert_settings.png", "#desk",
      "document.querySelector('#al-set-b').click();setTimeout(()=>document.querySelector('#al-est').click(),300);"
@@ -39,7 +40,7 @@ SHOTS = [
      "setTimeout(()=>{const e=document.querySelector('[data-k=\"signal.required_points\"]');e.value=7;e.dispatchEvent(new Event('input'));"
      "const r=document.querySelector('[data-k=\"stops.SOXL.time_stop_min\"]');r.value=60;r.dispatchEvent(new Event('input'));"
      "document.querySelector('#lab-run').click();},2500);", 9, 1600),
-    ("office_replay.png", "#replay", "", 6, 1600),
+    ("office_replay.png", "#replay", "", 8, 1600),
 ]
 
 
@@ -87,7 +88,7 @@ async def shoot(url, out, port=9333):
                                   returnByValue=True))["result"]["value"]
                 h = min(int(h), 4000)
                 await p.call("Emulation.setDeviceMetricsOverride", width=width, height=h, deviceScaleFactor=1, mobile=False)
-                await asyncio.sleep(0.8)
+                await asyncio.sleep(1.5)
                 shot = await p.call("Page.captureScreenshot", format="png")
                 path = os.path.join(out, name)
                 with open(path, "wb") as f:

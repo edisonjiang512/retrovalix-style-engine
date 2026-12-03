@@ -7,18 +7,20 @@
   <div class="logo">TD</div>
   <div class="brand"><small>FUND TRADING OFFICE</small><b>SOXX<i>/</i>SOXL MOMENTUM DESK</b></div>
   <span class="paper" title="Every order is simulated. No broker is connected.">PAPER</span>
-  <div class="hk">
-    <div><small>NAV</small><b id="h-nav">—</b></div>
-    <div><small>DAY P&amp;L</small><b id="h-day">—</b></div>
-    <div><small>DRAWDOWN</small><b id="h-dd">—</b></div>
-    <div><small>EXPOSURE</small><b id="h-exp">—</b></div>
-    <div><small>LIVE PRESET</small><b id="h-preset" class="v">—</b></div>
+  <div class="hk" id="kpi">
+    <div class="kpi" data-k="nav"><small>NAV</small><b id="h-nav">—</b></div>
+    <div class="kpi" data-k="day"><small>DAY P&amp;L</small><b id="h-day">—</b></div>
+    <div class="kpi" data-k="dd"><small>DRAWDOWN</small><b id="h-dd">—</b></div>
+    <div class="kpi" data-k="exp"><small>EXPOSURE</small><b id="h-exp">—</b></div>
+    <div class="kpi" data-k="preset"><small>LIVE PRESET</small><b id="h-preset" class="v">—</b></div>
+    <div class="kpi kpi-mkt"><small>MARKET</small><span class="mkt" id="mkt">…</span></div>
     <div class="clock" id="clock">--:--:--<small>NEW YORK</small></div>
   </div>
 </header>
 <nav class="tabs">
   <a data-v="desk" class="on">◆ DESK</a><a data-v="journal">◆ RECORDS</a><a data-v="lab">◆ STRATEGY LAB</a><a data-v="replay">◆ REPLAY</a>
   <span class="sp"></span>
+  <span class="keys" title="Keyboard shortcuts">B buy · S sell</span>
   <span class="dtag" id="dtag">DATA …</span>
   <button class="btn" id="b-refresh" title="Pull quotes and re-check the strategy now">↻ REFRESH</button>
 </nav>
@@ -26,76 +28,88 @@
 <!-- ============================== DESK ============================== -->
 <section class="view on" id="v-desk"><div class="desk">
 
-  <section class="zone z-market" id="p-watch">
+  <section class="zone z-market" id="p-watch" data-sec="watch">
     <header class="zh">
-      <span class="zn">1</span>
+      <button class="zh-tog" type="button" aria-label="Collapse Market Watch">▾</button>
       <div class="zh-text">
         <h2 class="zt">MARKET WATCH</h2>
-        <p class="zp">Prices and New York market hours — delayed Yahoo data, not a live broker feed. Click a ticker to load it into Trade.</p>
+        <p class="zp">Delayed Yahoo prices and New York hours. Click a ticker to load it into Trade.</p>
       </div>
-      <span class="mkt" id="mkt">…</span>
       <span class="tag k" id="wl-tag">DELAYED</span>
     </header>
-    <div id="wl-banner"></div>
-    <div class="scroll" style="max-height:none"><table class="wl"><thead><tr><th>SYM</th><th>LAST</th><th>CHG%</th><th>VWAP</th><th>5M</th><th></th></tr></thead><tbody id="wl"></tbody></table></div>
-    <div class="addrow"><input id="wl-add" placeholder="ADD TICKER e.g. NVDA" maxlength="12"><button class="btn g" id="wl-add-b">+ ADD</button></div>
-    <div class="tape"><span class="tape-l">TAPE</span><div class="tape-track"><div class="tr" id="mq"></div></div></div>
-    <div class="foot" id="wl-foot">Free Yahoo Finance data (unofficial, delayed). This zone is for looking, not for placing orders.</div>
+    <div class="zb">
+      <div id="wl-banner"></div>
+      <div class="scroll" style="max-height:none"><table class="wl"><thead><tr><th>SYM</th><th>LAST</th><th>CHG%</th><th>VWAP</th><th>5M</th><th></th></tr></thead><tbody id="wl"></tbody></table></div>
+      <div class="addrow"><input id="wl-add" placeholder="Add ticker, e.g. NVDA" maxlength="12"><button class="btn g" id="wl-add-b">+ ADD</button></div>
+      <div class="tape"><span class="tape-l">TAPE</span><div class="tape-track"><div class="tr" id="mq"></div></div></div>
+    </div>
   </section>
 
-  <section class="zone z-signal" id="p-shell">
+  <section class="zone z-signal" id="p-shell" data-sec="signal">
     <header class="zh">
-      <span class="zn">2</span>
+      <button class="zh-tog" type="button" aria-label="Collapse Signal">▾</button>
       <div class="zh-text">
         <h2 class="zt">SIGNAL</h2>
-        <p class="zp">The live 8-point checklist and signal sphere — a proposal appears when the setup is complete. You still place the order in Trade.</p>
+        <p class="zp">Live 8-point checklist and signal sphere. A proposal appears when the setup is complete — you still place the order in Trade.</p>
       </div>
       <span class="tag" id="sh-tag">—</span>
     </header>
-    <div class="shell" id="shell"><svg class="wires" id="wires"></svg>
-      <div class="inputs" id="sh-cards"></div>
-      <div class="center" id="sh-center">
-        <canvas id="cv_sphere" data-h="480"></canvas>
-        <div class="cap2" id="sh-cap2">CELESTIAL SURVEY · LIVE 8-POINT CHECKLIST<br>dot = one 5-min bar · height = points passed · around = time of day · colour = decision</div>
-        <div class="cap" id="sh-cap">WIRES · EACH CHECK → THE SHELL<br>CENTRE = POINTS PASSED AND THE DECISION<br>PULSES WHEN A TRADE IS PROPOSED</div>
-        <div class="leg"></div>
-        <div class="legt" style="top:126px">SOXL</div>
-        <div class="legt" style="top:210px">SOXX</div>
-        <div class="legt" style="top:294px">CASH</div>
+    <div class="zb">
+      <div class="shell" id="shell"><svg class="wires" id="wires"></svg>
+        <div class="inputs" id="sh-cards"></div>
+        <div class="center" id="sh-center">
+          <canvas id="cv_sphere" data-h="480"></canvas>
+          <div class="cap2" id="sh-cap2">CELESTIAL SURVEY · LIVE 8-POINT CHECKLIST<br>dot = one 5-min bar · height = points passed · around = time of day · colour = decision</div>
+          <div class="cap" id="sh-cap">WIRES · EACH CHECK → THE SHELL<br>CENTRE = POINTS PASSED AND THE DECISION<br>PULSES WHEN A TRADE IS PROPOSED</div>
+          <div class="leg"></div>
+          <div class="legt" style="top:126px">SOXL</div>
+          <div class="legt" style="top:210px">SOXX</div>
+          <div class="legt" style="top:294px">CASH</div>
+        </div>
+        <div class="orbit" id="sh-orbit"></div>
       </div>
-      <div class="orbit" id="sh-orbit"></div>
-    </div>
-    <div class="sig-chart">
-      <div class="zh-sub">SOXX 5-MINUTE CHART · the same session the checklist is reading <span class="tag k" id="st-tag">—</span></div>
-      <div class="dec"><span class="chipd CASH" id="st-dec">CASH</span><span class="sc" id="st-score">–<small>/8</small></span>
-        <div class="why"><b id="st-reason">waiting for data…</b><span id="st-sub"></span></div></div>
-      <div style="position:relative;padding:0 10px 8px"><canvas id="st-chart" height="180"></canvas>
-        <div class="cap2" style="position:absolute;left:16px;top:2px;font-size:8.5px;color:var(--c);letter-spacing:1px" id="st-chcap">SOXX 5-MIN · VWAP · 30-MIN RANGE</div></div>
-      <div id="st-plans" hidden></div>
-      <div class="foot" id="st-foot">This chart is context for the sphere above. Use LOAD INTO TICKET on a proposal, then place the order in Trade.</div>
+      <div class="sig-chart" data-sec="chart" id="sig-chart">
+        <div class="zh zh-sub">
+          <button class="zh-tog" type="button" aria-label="Toggle chart">▾</button>
+          <span>SOXX 5-MINUTE CHART · the same session the checklist is reading</span>
+          <span class="tag k" id="st-tag">—</span>
+        </div>
+        <div class="zb">
+          <div class="dec"><span class="chipd CASH" id="st-dec">CASH</span><span class="sc" id="st-score">–<small>/8</small></span>
+            <div class="why"><b id="st-reason">waiting for data…</b><span id="st-sub"></span></div></div>
+          <div style="position:relative;padding:0 10px 8px"><canvas id="st-chart" height="180"></canvas>
+            <div class="cap2" style="position:absolute;left:16px;top:2px;font-size:8.5px;color:var(--c);letter-spacing:1px" id="st-chcap">SOXX 5-MIN · VWAP · 30-MIN RANGE</div></div>
+          <div id="st-plans" hidden></div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="zone z-trade" id="p-ticket">
+  <section class="zone z-trade" id="p-ticket" data-sec="trade">
     <header class="zh">
-      <span class="zn">3</span>
+      <button class="zh-tog" type="button" aria-label="Collapse Trade">▾</button>
       <div class="zh-text">
         <h2 class="zt">TRADE</h2>
-        <p class="zp">Place a paper order — checks run before it goes. Fills are simulated at the last delayed quote.</p>
+        <p class="zp">Place a paper order — checks run before it goes. Fills are simulated at the last delayed quote. <span class="keys">B buy · S sell</span></p>
       </div>
       <span class="tag am">PAPER · SIMULATED FILLS</span>
     </header>
-    <div class="trade-body">
+    <div class="zb trade-body">
       <div class="trade-form">
         <div class="tk">
-          <div class="full side"><button class="buy on" data-s="buy">BUY</button><button class="sell" data-s="sell">SELL</button></div>
+          <div class="full side"><button class="buy on" data-s="buy" type="button">BUY</button><button class="sell" data-s="sell" type="button">SELL</button></div>
           <label>Ticker<input id="o-tk" value="SOXL" maxlength="12"></label>
           <label>Type<select id="o-type"><option value="market">MARKET</option><option value="limit">LIMIT</option></select></label>
           <label>Quantity (shares)<input id="o-qty" type="number" min="0" step="1" value="0"></label>
           <label>Limit price<input id="o-lim" type="number" step="0.01" disabled placeholder="market"></label>
-          <label>Stop price<input id="o-stop" type="number" step="0.01" placeholder="rule stop"></label>
-          <label>Target (optional)<input id="o-tgt" type="number" step="0.01" placeholder="rule target"></label>
-          <label class="full">Note<input id="o-note" placeholder="why this trade (goes to the journal)" maxlength="200"></label>
+        </div>
+        <button class="more-link" id="o-more" type="button" aria-expanded="false">Show stop, target and note</button>
+        <div class="tk-more" id="o-extra" hidden>
+          <div class="tk">
+            <label>Stop price<input id="o-stop" type="number" step="0.01" placeholder="rule stop"></label>
+            <label>Target (optional)<input id="o-tgt" type="number" step="0.01" placeholder="rule target"></label>
+            <label class="full">Note<input id="o-note" placeholder="why this trade (goes to the journal)" maxlength="200"></label>
+          </div>
         </div>
         <div class="tbtns"><button class="btn" id="o-size" title="Fill in the largest size the risk rules allow">SIZE IT</button>
           <button class="btn solid-g" id="o-send">PLACE PAPER ORDER</button></div>
@@ -104,69 +118,77 @@
         <div class="zh-sub">PRE-TRADE CHECKS · red blocks the order · amber needs your OK</div>
         <div class="chk-out" id="o-chk"></div>
         <div id="o-msg"></div>
-        <div class="foot">Market orders fill at the last delayed quote during regular hours. Limits rest until touched (day orders). Nothing here talks to a real broker.</div>
       </div>
     </div>
   </section>
 
-  <section class="zone z-risk" id="p-port">
+  <section class="zone z-risk" id="p-port" data-sec="risk">
     <header class="zh">
-      <span class="zn">4</span>
+      <button class="zh-tog" type="button" aria-label="Collapse Positions">▾</button>
       <div class="zh-text">
         <h2 class="zt">POSITIONS &amp; RISK</h2>
-        <p class="zp">Open positions, stops, and fund limits — stops manage themselves on every quote. Emergency actions are in the red panel, on purpose.</p>
+        <p class="zp">Open positions, stops and fund limits — stops manage themselves on every quote.</p>
       </div>
       <span class="tag" id="pf-tag">—</span>
     </header>
-    <div class="risk-body">
+    <div class="zb risk-body">
       <div class="risk-main">
         <div class="meters m6" id="pf-m"></div>
         <div class="fstate" id="pf-state"></div>
         <div class="scroll"><table class="pos"><thead><tr><th>POSITION</th><th>QTY</th><th>ENTRY</th><th>LAST</th><th>P&amp;L</th><th>STOP</th><th>STAGE / NEXT</th><th>TARGET</th><th>HELD</th><th>RAISE STOP</th><th></th></tr></thead><tbody id="pf-pos"></tbody></table></div>
         <div id="pf-ord"></div>
-        <div class="foot">Stops only move up: initial → breakeven → trailing, then profit target or the 45-minute time stop. Everything is flat by 15:45. Close a single position from the row; use the red panel to flatten or freeze the whole book.</div>
       </div>
-      <aside class="danger" id="p-danger">
+      <aside class="danger" id="p-danger" data-sec="danger">
         <header class="zh zh-danger">
-          <span class="zn">!</span>
+          <button class="zh-tog" type="button" aria-label="Toggle emergency controls">▾</button>
           <div class="zh-text">
             <h2 class="zt">EMERGENCY</h2>
-            <p class="zp">These stop trading or close the paper book immediately. They are not part of everyday trading.</p>
+            <p class="zp">Flatten, freeze or reset the paper book — each action asks for confirmation.</p>
           </div>
         </header>
-        <div class="danger-item">
-          <button class="btn r kill" id="b-kill" title="Block new entries and flatten everything">KILL SWITCH</button>
-          <p>Turns off new entries and sells every open position now. Press again later to release it.</p>
-        </div>
-        <div class="danger-item">
-          <button class="btn r" id="b-flat">FLATTEN ALL</button>
-          <p>Sell every open position at the last price and cancel working orders. The desk can still take new trades afterwards.</p>
-        </div>
-        <div class="danger-item">
-          <a class="btn r" href="#" id="b-reset">RESET PAPER ACCOUNT</a>
-          <p>Start over at the starting NAV. The journal is kept. Only works when you are already flat.</p>
+        <div class="zb danger-body">
+          <div class="danger-item">
+            <button class="btn r kill" id="b-kill" title="Block new entries and flatten everything">KILL SWITCH</button>
+            <p>Turns off new entries and sells every open position now. Press again later to release it.</p>
+          </div>
+          <div class="danger-item">
+            <button class="btn r" id="b-flat">FLATTEN ALL</button>
+            <p>Sell every open position at the last price and cancel working orders. The desk can still take new trades afterwards.</p>
+          </div>
+          <div class="danger-item">
+            <a class="btn r" href="#" id="b-reset">RESET PAPER ACCOUNT</a>
+            <p>Start over at the starting NAV. The journal is kept. Only works when you are already flat.</p>
+          </div>
         </div>
       </aside>
     </div>
   </section>
 
-  <section class="zone z-alerts" id="p-alerts">
+  <section class="zone z-alerts" id="p-alerts" data-sec="alerts">
     <header class="zh">
-      <span class="zn">5</span>
+      <button class="zh-tog" type="button" aria-label="Collapse Alerts">▾</button>
       <div class="zh-text">
         <h2 class="zt">ALERTS</h2>
-        <p class="zp">Notifications to investigate — never instructions to trade. Mute types and edit thresholds here if the feed is too noisy.</p>
+        <p class="zp">Notifications to investigate — never instructions to trade.</p>
       </div>
       <span class="tag k" id="al-tag">—</span>
       <button class="btn sm" id="al-set-b">⚙ SETTINGS</button>
     </header>
-    <div class="aset" id="al-set"></div>
-    <div class="afeed" id="al-feed"></div>
-    <div class="tg-sub" id="p-tg">
-      <div class="zh-sub">TELEGRAM HINTS · not connected until you name the channels <span class="tag" id="tg-tag">NOT CONFIGURED</span></div>
-      <div class="pb" id="tg-body"></div>
-      <div class="addrow"><input id="tg-in" placeholder="test a message, e.g. catalyst 14:00 CPI" style="text-transform:none"><button class="btn" id="tg-b">PARSE</button></div>
-      <div class="pb" id="tg-out" style="padding-top:0"></div>
+    <div class="zb">
+      <div class="aset" id="al-set"></div>
+      <div class="afeed" id="al-feed"></div>
+      <div class="tg-sub" id="p-tg" data-sec="telegram">
+        <div class="zh zh-sub">
+          <button class="zh-tog" type="button" aria-label="Toggle Telegram hints">▾</button>
+          <span>TELEGRAM HINTS · not connected until you name the channels</span>
+          <span class="tag" id="tg-tag">NOT CONFIGURED</span>
+        </div>
+        <div class="zb">
+          <div class="pb" id="tg-body"></div>
+          <div class="addrow"><input id="tg-in" placeholder="test a message, e.g. catalyst 14:00 CPI" style="text-transform:none"><button class="btn" id="tg-b">PARSE</button></div>
+          <div class="pb" id="tg-out" style="padding-top:0"></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -174,43 +196,48 @@
 
 <!-- ============================== RECORDS ============================== -->
 <section class="view" id="v-journal"><div class="desk">
-  <section class="zone z-records">
+  <section class="zone z-records" data-sec="records">
     <header class="zh">
-      <span class="zn">6</span>
+      <button class="zh-tog" type="button" aria-label="Collapse Records">▾</button>
       <div class="zh-text">
         <h2 class="zt">RECORDS</h2>
         <p class="zp">The journal of every order, fill, stop, alert and risk event — filter it, then export a CSV.</p>
       </div>
       <span class="tag k" id="j-count">—</span>
     </header>
-    <div class="rec-recent">
-      <div class="zh-sub">RECENT DESK ACTIVITY</div>
-      <div class="scroll" style="max-height:180px"><table><tbody id="act"></tbody></table></div>
+    <div class="zb">
+      <div class="rec-recent" data-sec="recent">
+        <div class="zh zh-sub">
+          <button class="zh-tog" type="button" aria-label="Toggle recent activity">▾</button>
+          <span>RECENT DESK ACTIVITY</span>
+        </div>
+        <div class="zb"><div class="scroll" style="max-height:180px"><table><tbody id="act"></tbody></table></div></div>
+      </div>
+      <div class="jf">
+        <select id="j-kind"><option value="">ALL KINDS</option><option value="order,fill,exit,reject,cancel">TRADING</option><option>order</option><option>fill</option><option>exit</option><option>reject</option><option>cancel</option><option>stop</option><option>alert</option><option>risk</option><option>kill</option><option>preset</option><option>settings</option><option>system</option></select>
+        <input id="j-tk" placeholder="TICKER" style="width:80px;text-transform:uppercase">
+        <input id="j-q" placeholder="search text" style="width:180px">
+        <label class="mut">from <input id="j-from" type="date"></label><label class="mut">to <input id="j-to" type="date"></label>
+        <button class="btn g" id="j-go">APPLY</button><button class="btn" id="j-clear">CLEAR</button>
+        <span style="flex:1"></span><a class="btn" id="j-csv" href="/api/journal.csv" download>⇩ EXPORT CSV</a>
+      </div>
+      <div class="jt"><table><thead><tr><th>TIME (ET)</th><th>KIND</th><th>TICKER</th><th>SIDE</th><th>QTY</th><th>PRICE</th><th>DETAIL</th></tr></thead><tbody id="j-rows"></tbody></table></div>
     </div>
-    <div class="jf">
-      <select id="j-kind"><option value="">ALL KINDS</option><option value="order,fill,exit,reject,cancel">TRADING</option><option>order</option><option>fill</option><option>exit</option><option>reject</option><option>cancel</option><option>stop</option><option>alert</option><option>risk</option><option>kill</option><option>preset</option><option>settings</option><option>system</option></select>
-      <input id="j-tk" placeholder="TICKER" style="width:80px;text-transform:uppercase">
-      <input id="j-q" placeholder="search text" style="width:180px">
-      <label class="mut">from <input id="j-from" type="date"></label><label class="mut">to <input id="j-to" type="date"></label>
-      <button class="btn g" id="j-go">APPLY</button><button class="btn" id="j-clear">CLEAR</button>
-      <span style="flex:1"></span><a class="btn" id="j-csv" href="/api/journal.csv" download>⇩ EXPORT CSV</a>
-    </div>
-    <div class="jt"><table><thead><tr><th>TIME (ET)</th><th>KIND</th><th>TICKER</th><th>SIDE</th><th>QTY</th><th>PRICE</th><th>DETAIL</th></tr></thead><tbody id="j-rows"></tbody></table></div>
   </section>
 </div></section>
 
 <!-- ============================== LAB ============================== -->
 <section class="view" id="v-lab"><div class="desk">
-  <section class="zone z-lab">
+  <section class="zone z-lab" data-sec="lab">
     <header class="zh">
-      <span class="zn">L</span>
+      <button class="zh-tog" type="button" aria-label="Collapse Strategy Lab">▾</button>
       <div class="zh-text">
         <h2 class="zt">STRATEGY LAB</h2>
         <p class="zp">Change parameters and backtest them on stored data — apply a preset to the live desk only when you mean to.</p>
       </div>
       <span class="tag k" id="lab-n">—</span>
     </header>
-    <div class="lab-body">
+    <div class="zb lab-body">
       <div class="lab-params">
         <div class="zh-sub">PARAMETERS · highlights are changed versus the spec baseline</div>
         <div class="lf" id="lab-form"></div>
@@ -234,20 +261,22 @@
 
 <!-- ============================== REPLAY ============================== -->
 <section class="view" id="v-replay"><div class="desk">
-  <section class="zone z-replay">
+  <section class="zone z-replay" data-sec="replay">
     <header class="zh">
-      <span class="zn">R</span>
+      <button class="zh-tog" type="button" aria-label="Collapse Replay">▾</button>
       <div class="zh-text">
         <h2 class="zt">REPLAY</h2>
         <p class="zp">A bar-by-bar replay of the stored backtest — this is history, not the live desk.</p>
       </div>
       <a class="btn" href="/replay" target="_blank">OPEN IN NEW TAB ↗</a>
     </header>
-    <iframe class="rp" id="rp" data-src="/replay"></iframe>
+    <div class="zb"><iframe class="rp" id="rp" data-src="/replay"></iframe></div>
   </section>
 </div></section>
 
 <div class="dlg" id="dlg"><div class="box"><h3 id="dlg-h">CONFIRM</h3><div id="dlg-b"></div>
   <div class="acts"><button class="btn" id="dlg-no">CANCEL</button><button class="btn solid-g" id="dlg-yes">CONFIRM</button></div></div></div>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+<div class="tip" id="tip" hidden></div>
 <script src="/static/office.js"></script>
 </body></html>
