@@ -93,8 +93,9 @@ def evaluate(row, cfg: dict, time_ok: bool, catalyst_ok: bool, window: str = "pr
         return ChecklistResult(checks, score, "CASH", "SOXX below VWAP making lower lows")
     if window == "midday" and not cfg["schedule"].get("midday_trading", True):
         return ChecklistResult(checks, score, "CASH", "midday: monitoring only")
-    if score == 8 and not uncertain:
-        return ChecklistResult(checks, score, "SOXL", "8/8 strong bullish")
+    need = int(sg.get("required_points", 8))   # spec: 8/8; time + catalyst are always mandatory
+    if score >= need and checks["time"] and checks["catalyst"] and not uncertain:
+        return ChecklistResult(checks, score, "SOXL", f"{score}/8 strong bullish" + ("" if need == 8 else f" (needs {need})"))
     if window == "midday" and cfg["schedule"].get("midday_requires_strong", True):
         return ChecklistResult(checks, score, "CASH", "midday: strong confirmation only")
     # SOXX fallback: breakout + positive trend present, but evidence insufficient for leverage
@@ -104,6 +105,6 @@ def evaluate(row, cfg: dict, time_ok: bool, catalyst_ok: bool, window: str = "pr
     )
     # a catalyst blocks leverage; the fallback to unlevered SOXX is still blocked to stay conservative
     if moderate and catalyst_ok:
-        why = "uncertain regime (VIX)" if uncertain and score == 8 else f"{score}/8, RVOL {rv:.2f}x"
+        why = "uncertain regime (VIX)" if uncertain and score >= need else f"{score}/8, RVOL {rv:.2f}x"
         return ChecklistResult(checks, score, "SOXX", f"moderate: {why}")
     return ChecklistResult(checks, score, "CASH", f"{score}/8 insufficient")

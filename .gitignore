@@ -4,3 +4,4 @@ __pycache__/
 .pytest_cache/
 results/alerts.jsonl
 results/paper_ledger.csv
+office_data/
