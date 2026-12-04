@@ -33,6 +33,7 @@ from . import riskgate
 from .journal import Journal
 from .marketdata import YahooProvider, market_clock, schedule_for, ysym, dsym
 from .paper import OfficePaperBroker
+from .watchboard import WatchBoard
 
 # alert type id, label, config key (None = no threshold), threshold kind
 ALERT_TYPES = [
@@ -47,6 +48,7 @@ ALERT_TYPES = [
     ("semis", "Key semi move (NVDA AMD AVGO MU TSM INTC)", "semis_prev_close", "pct"),
     ("research", "Research stock move", "research_prev_close", "pct"),
     ("watch", "Watchlist move vs previous close (each step)", "watch_move_alert", "pct"),
+    ("price", "Price-level alerts (set from the Watchlist tab)", None, "flag"),
     ("desk", "Desk events: fills, stops, fund rules", None, "flag"),
 ]
 TYPE_IDS = [a[0] for a in ALERT_TYPES]
@@ -58,7 +60,7 @@ def alert_type(rule: str) -> str:
         return "soxx_prev_close"
     for pre, t in (("SOXX 5-min", "soxx_5min"), ("SOXX VWAP", "soxx_vwap_cross"), ("SOXX opening-range", "soxx_or_break"),
                    ("SOXX RVOL", "soxx_rvol"), ("SOXL 5-min", "soxl_5min"), ("QQQ", "qqq"), ("VIX", "vix"),
-                   ("Key semi", "semis"), ("Research", "research"), ("Watchlist", "watch")):
+                   ("Key semi", "semis"), ("Research", "research"), ("Watchlist", "watch"), ("Price alert", "price")):
         if r.startswith(pre):
             return t
     return "desk"
@@ -107,7 +109,8 @@ def _sphere_sessions(feats, cfg, cats, vix) -> list[dict]:
 
 
 class Office:
-    def __init__(self, cfg: dict, data_dir: str | None = None, provider=None, now_fn=None, config_path: str = "config.toml"):
+    def __init__(self, cfg: dict, data_dir: str | None = None, provider=None, now_fn=None, config_path: str = "config.toml",
+                 watch_source=None):
         self.base_cfg = cfg
         oc = cfg.get("office", {})
         self.data_dir = data_dir or oc.get("data_dir", "office_data")
@@ -157,6 +160,11 @@ class Office:
                 setattr(self.guard, k, pd.Timestamp(v) if k == "last_exit" and v else v)
         self.cats = CatalystCalendar.from_config(self.cfg.get("catalysts", {}))
         self.alert_engine = AlertEngine(self._alert_cfg(), [_Sink(self)])
+        # the Watchlist tab (separate from the desk's own watchlist): own list, own data source
+        self.board = WatchBoard(self.data_dir, self.now, cfg.get("watchboard", {}), source=watch_source,
+                                on_change=self._board_changed, on_alert=self._board_alert,
+                                log=lambda msg, tk=None: self.journal.log("settings", msg, ts=self.now(), ticker=tk),
+                                offline=getattr(watch_source, 'key', '') == 'cache')
         if not st:
             self.journal.log("system", f"Office created: paper account ${self.broker.cash:,.2f}", ts=self.now())
         self._save()
@@ -293,6 +301,13 @@ class Office:
         if s.get("push_live") and (a.get("priority") == "high" or s.get("push_min_priority") == "all"):
             self._push(a)
 
+    def _board_changed(self):
+        self.version += 1
+
+    def _board_alert(self, a: dict):
+        with self.lock:
+            self._on_alert(a, kind="price")
+
     def _desk_event(self, ticker, rule, msg, price=None, priority="default"):
         self._on_alert({"time": self.now().strftime("%Y-%m-%d %H:%M"), "ticker": ticker or "DESK", "rule": rule,
                         "message": msg, "price": price, "session": "desk", "priority": priority}, kind="desk")
@@ -362,7 +377,7 @@ class Office:
     def symbols(self) -> list[str]:
         d = self.cfg["data"]
         s = list(dict.fromkeys(self.watchlist + [d["signal"], d["leveraged"], d["market"], "VIX"] + d["semis"]
-                               + list(self.broker.positions()) + [o["ticker"] for o in self.broker.orders]))
+                               + list(self.board.symbols) + list(self.broker.positions()) + [o["ticker"] for o in self.broker.orders]))
         return s
 
     def tick(self, fetch_strategy: bool | None = None) -> None:
@@ -812,7 +827,7 @@ class Office:
                 "alerts": {"feed": list(self.feed)[:80], "types": types, "settings": self.alert_settings,
                            "today_total": sum(self.alert_counts.values()), "muted_total": sum(self.muted_counts.values()),
                            "push": self.push_status(), "push_log": list(self.push_log)[:5]},
-                "telegram": self.telegram(), "recent": recent,
+                "telegram": self.telegram(), "recent": recent, "watchboard": self.board.payload(),
             }
 
     # ------------------------------------------------------------------ background loop
@@ -820,6 +835,7 @@ class Office:
         if self._thread and self._thread.is_alive():
             return
         self._stop.clear()
+        self.board.start()
 
         def run():
             while not self._stop.is_set():
@@ -837,3 +853,4 @@ class Office:
 
     def stop(self):
         self._stop.set()
+        self.board.stop()

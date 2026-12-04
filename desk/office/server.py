@@ -100,6 +100,75 @@ def create_app(office: Office, results_dir: str = "results", start_loop: bool = 
     def rm_watch(symbol: str):
         return {"watchlist": office.remove_watch(symbol)}
 
+    # ---------- watchlist tab (separate list, extended-hours cards, charts, price alerts) ----------
+    @app.get("/api/watchboard")
+    def board_state():
+        office.board.touch()
+        return office.board.payload()
+
+    @app.post("/api/watchboard/viewing")
+    def board_viewing():
+        office.board.touch()
+        return {"ok": True}
+
+    @app.post("/api/watchboard/refresh")
+    def board_refresh():
+        office.board.touch()
+        office.board.refresh(force=True)
+        return office.board.payload()
+
+    @app.post("/api/watchboard/symbols")
+    def board_add(body: dict = Body(...)):
+        try:
+            return {"symbols": office.board.add(str(body.get("symbol", "")))}
+        except ValueError as e:
+            _bad(e)
+
+    @app.delete("/api/watchboard/symbols/{symbol}")
+    def board_remove(symbol: str):
+        try:
+            return {"symbols": office.board.remove(symbol)}
+        except ValueError as e:
+            _bad(e)
+
+    @app.put("/api/watchboard/order")
+    def board_order(body: dict = Body(...)):
+        try:
+            return {"symbols": office.board.reorder(list(body.get("symbols", [])))}
+        except (ValueError, TypeError) as e:
+            _bad(e)
+
+    @app.post("/api/watchboard/source")
+    def board_source(body: dict = Body(...)):
+        try:
+            office.board.set_source(str(body.get("source", "")))
+        except ValueError as e:
+            _bad(e)
+        return office.board.payload()
+
+    @app.get("/api/watchboard/chart/{symbol}")
+    def board_chart(symbol: str, range: str = "1D"):
+        office.board.touch()
+        try:
+            return office.board.chart(symbol, range)
+        except ValueError as e:
+            _bad(e)
+        except Exception as e:
+            _bad(e, 503)
+
+    @app.post("/api/watchboard/alerts")
+    def board_alert_add(body: dict = Body(...)):
+        try:
+            return {"alert": office.board.add_alert(str(body.get("symbol", "")), body.get("level"), body.get("dir"))}
+        except (ValueError, TypeError) as e:
+            _bad(e)
+
+    @app.delete("/api/watchboard/alerts/{aid}")
+    def board_alert_del(aid: int):
+        if not office.board.remove_alert(aid):
+            raise HTTPException(404, "no such price alert")
+        return {"ok": True}
+
     # ---------- orders / portfolio ----------
     @app.post("/api/orders/preview")
     def preview(body: dict = Body(...)):
@@ -269,7 +338,11 @@ def run(cfg: dict, host: str | None = None, port: int | None = None, open_browse
             provider.set("VIX", float(B.load([cfg["data"]["vix"]], cfg["data"]["cache_dir"], "1d")[cfg["data"]["vix"]]["close"].iloc[-1]))
         except Exception:
             pass
-    office = Office(cfg, data_dir=data_dir, provider=provider)
+    watch_source = None
+    if offline:
+        from .data_sources import CacheSource
+        watch_source = CacheSource(cfg["data"]["cache_dir"])
+    office = Office(cfg, data_dir=data_dir, provider=provider, watch_source=watch_source)
     app = create_app(office, results_dir)
     url = f"http://{host}:{port}"
     print(f"\n  FUND OFFICE (PAPER)  ->  {url}\n  data: {office.provider.name}\n  state: {os.path.abspath(office.data_dir)}\n  Ctrl+C to stop.\n", flush=True)

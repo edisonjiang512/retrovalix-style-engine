@@ -134,6 +134,12 @@ watch_move_alert = 0.02        # watchlist alert: move vs previous close (each 2
 push_live_alerts = false       # send live alerts to phone (needs a configured notifier)
 push_min_priority = "high"     # "high" = only high-priority alerts and desk events go to the phone
 
+[watchboard]                   # the Watchlist tab (its own ticker list, saved in office_data/watchboard.json)
+source = "yahoo"               # yahoo (default, extended hours) | alpaca | polygon | broker (stubs, need env keys)
+symbols = ["SOXX", "SOXL", "SPY", "QQQ", "NVDA", "AMD", "TSM"]   # first-run default list
+refresh_seconds = 15           # cards refresh while pre-market / regular / after-hours and the tab is open
+closed_refresh_seconds = 300   # refresh while fully closed (overnight, weekends, holidays)
+
 [valuation]
 attractive = 0.85
 high_priority = 0.75

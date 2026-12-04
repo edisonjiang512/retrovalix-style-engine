@@ -41,6 +41,11 @@ SHOTS = [
      "const r=document.querySelector('[data-k=\"stops.SOXL.time_stop_min\"]');r.value=60;r.dispatchEvent(new Event('input'));"
      "document.querySelector('#lab-run').click();},2500);", 9, 1600),
     ("office_replay.png", "#replay", "", 8, 1600),
+    ("office_watchlist.png", "#watchlist", "", 7, 1600),
+    ("office_watchlist_chart.png", "#watchlist",
+     "setTimeout(()=>{const c=document.querySelector('.wc[data-s=\"SOXX\"]');if(c)c.click();},2500);"
+     "setTimeout(()=>{const l=document.querySelector('#wlm-cv');if(!l)return;const r=l.getBoundingClientRect();"
+     "l.dispatchEvent(new MouseEvent('mousemove',{clientX:r.left+r.width*0.58,clientY:r.top+r.height*0.4,bubbles:true}));},6500);", 9, 1600),
 ]
 
 
@@ -60,7 +65,7 @@ class Page:
                 return m.get("result", {})
 
 
-async def shoot(url, out, port=9333):
+async def shoot(url, out, port=9333, only=None):
     prof = tempfile.mkdtemp(prefix="office-shot-")
     proc = subprocess.Popen([CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
                              f"--remote-debugging-port={port}", f"--user-data-dir={prof}", "--window-size=1600,1200",
@@ -78,6 +83,8 @@ async def shoot(url, out, port=9333):
             await p.call("Page.enable")
             await p.call("Runtime.enable")
             for name, frag, js, wait, width in SHOTS:
+                if only and not any(o in name for o in only):
+                    continue
                 await p.call("Emulation.setDeviceMetricsOverride", width=width, height=1200, deviceScaleFactor=1, mobile=False)
                 await p.call("Page.navigate", url=url + "/?shot=" + name + frag)
                 await asyncio.sleep(3.5)
@@ -103,8 +110,9 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--url", default="http://127.0.0.1:8050")
     ap.add_argument("--out", default="results")
+    ap.add_argument("--only", nargs="*", help="only shots whose file name contains one of these, e.g. --only watchlist")
     a = ap.parse_args()
     if not CHROME:
         raise SystemExit("no Chrome/Chromium binary found")
     os.makedirs(a.out, exist_ok=True)
-    asyncio.run(shoot(a.url.rstrip("/"), a.out))
+    asyncio.run(shoot(a.url.rstrip("/"), a.out, only=a.only))

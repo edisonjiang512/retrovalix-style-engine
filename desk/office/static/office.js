@@ -124,6 +124,7 @@ $$(".tabs a").forEach(a => a.onclick = () => {
   if (a.dataset.v === "journal") loadJournal();
   if (a.dataset.v === "lab") initLab();
   if (a.dataset.v === "replay" && !$("#rp").src) $("#rp").src = $("#rp").dataset.src;
+  if (a.dataset.v === "watchlist" && window.WL) window.WL.onShow();
   location.hash = a.dataset.v;
 });
 if (location.hash.length > 1) { const a = $(`.tabs a[data-v="${location.hash.slice(1)}"]`); if (a) setTimeout(() => a.click(), 0); }
@@ -145,6 +146,7 @@ $("#b-refresh").onclick = async () => { $("#b-refresh").disabled = true; try { a
 
 function render() {
   renderHeader(); renderWatch(); renderStrategy(); renderPortfolio(); renderAlerts(); renderTelegram(); renderActivity();
+  if (window.WL) window.WL.onState(S);
   if (!render.once) { render.once = true; preview(); }
 }
 
@@ -775,8 +777,9 @@ $("#ps-save").onclick = async () => {
 };
 
 // ------------------------------------------------------------------ confirm dialog
-function confirmDlg(h, body, yes) {
+function confirmDlg(h, body, yes, label) {
   $("#dlg-h").textContent = h; $("#dlg-b").innerHTML = body; $("#dlg").classList.add("on");
+  $("#dlg-yes").textContent = label || "CONFIRM";
   $("#dlg-no").onclick = () => $("#dlg").classList.remove("on");
   $("#dlg-yes").onclick = async () => { $("#dlg").classList.remove("on"); try { await yes(); } catch (e) { alert(e.message); } };
 }
@@ -785,6 +788,7 @@ document.addEventListener("keydown", e => {
   const el = e.target;
   if (el && (/^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName) || el.isContentEditable)) return;
   if (e.metaKey || e.ctrlKey || e.altKey) return;
+  if (document.body.classList.contains("wlm-open") || $("#dlg").classList.contains("on")) return;
   if (e.key === "b" || e.key === "B") { setSide("buy"); preview(); toast("Ticket side · BUY"); }
   if (e.key === "s" || e.key === "S") {
     setSide("sell");

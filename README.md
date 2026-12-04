@@ -35,6 +35,7 @@ stored closes only). Stop it with Ctrl+C; the paper account, journal and presets
 |---|---|---|
 | Header | Compact KPI strip: NAV, day P&L, drawdown, exposure, live preset, market status, clock. Values flash when they change. Data age and REFRESH sit in the tab bar, with a B/S shortcut hint | live |
 | MARKET WATCH | Prices and New York market hours (OPEN + window, or MARKET CLOSED + next open from the NYSE calendar, incl. half days). Add / remove tickers (default SOXX, SOXL, SPY, QQQ, VIX). Last, change vs previous close, VWAP, 5-minute move, quote age, a short last-price tape. Click a row to load the ticker into Trade. When closed: last regular close + extended-hours price | **live but delayed**: free Yahoo data, polled every 20 s during market hours (2 min when closed) |
+| WATCHLIST (own tab, separate from the desk) | Its own editable ticker list (add / remove / drag or ‹ › to reorder; default SOXX, SOXL, SPY, QQQ, NVDA, AMD, TSM; saved in `office_data/watchboard.json`). One card per ticker: a sparkline over the **whole extended day 04:00–20:00 ET** with pre-market and after-hours shaded and a dashed previous-close line, last price, the **regular-session change** and the separate **PRE** and **AFTER** changes, a session badge (PRE / REGULAR / AFTER / CLOSED), volume (regular + extended) and data age. Click a card for the large chart: hover crosshair with time and OHLC, ranges 1D (extended) / 5D / 1M / 6M / 1Y, VWAP on intraday ranges, volume bars, line or candles (keys 1-5 switch range, Esc closes). Per card: 🔔 ALERT (price level, uses the office alert engine: feed, journal, mute, phone push) and → TICKET (loads the ticker into Trade on the Desk tab; you still place the order). Sort by % change (regular or incl. extended) or A-Z, filter by text, UP / DOWN / ALERTS. Shows the active data source and a **DELAYED** label | **live but delayed** (Yahoo): refreshed every ~15 s while pre-market / regular / after-hours and the tab is open, every 5 min when fully closed; up / down flash on change |
 | SIGNAL | A retrovalix-style **signal shell**: the animated sphere in the centre (height = points passed, colour = decision, dots = stored 5-minute bars), wired to eight checklist cards that light green or red from the live state. The centre shows the score (e.g. 6/8) and the decision (SOXL / SOXX / CASH), and the shell pulses when a proposal is ready. When the market is closed it stays up on the last evaluated session, dimmed. Below: a SOXX chart with VWAP and the 30-minute range, and SOXL + SOXX plans (entry, stop, target, shares, value, risk). LOAD INTO TICKET fills Trade — you still place the order there | live (re-checked every 60 s). It proposes; **you** place the order |
 | TRADE | Place a paper order — checks run before it goes. Buy / sell, market / limit and quantity are on the ticket; stop, target and note sit behind “Show stop, target and note”. SIZE IT fills the largest size the rules allow. B buys, S sells (when you aren't typing). Toasts confirm fills and blocks. Pre-trade checks sit in the same card: red = blocked (kill switch, fund suspended / paused / stopped for the day, max 2 trades, 15-min re-entry wait, one position at a time, no averaging, every entry needs a stop, 0.5% risk per trade, 1% daily loss budget, allocation ceiling, cash, market closed), amber = needs your OK (outside entry windows, midday, checklist disagrees, catalyst, uncertain VIX, stale quote) | **simulated (PAPER)** fills at the last delayed quote + 0.05% cost per side; limit orders rest until touched (day orders) |
 | POSITIONS & RISK | Open positions with live P&L, stop, stage (initial → breakeven → trailing), next stop step, target, time held vs time stop; raise a stop by hand (never lower); close one; fund meters (NAV, day P&L vs -1%, drawdown vs 3% / 5%, exposure, trades today, risk budget left); working orders with cancel. **EMERGENCY** is a quiet disclosure (opens if the kill switch is on): KILL SWITCH, FLATTEN ALL, RESET PAPER ACCOUNT — each asks for confirmation | stops are enforced **automatically on every quote**: stop / target / 45-min time stop exits, 15:45 flat rule, 1% daily loss and 3% / 5% drawdown rules exit everything |
@@ -47,6 +48,44 @@ stored closes only). Stop it with Ctrl+C; the paper account, journal and presets
 data). Every order, fill and P&L is a **paper simulation** on a $100,000 paper account. The
 office never talks to a broker; the `BrokerAdapter` interface in `desk/office/paper.py` is the
 seam where the fund's platform plugs in later.
+
+### Watchlist tab: data sources and limits
+
+The tab reads through a small adapter interface (`desk/office/data_sources/`). A source only
+returns OHLCV bars (`fetch_intraday`, `fetch_history`); session labels, changes, sparklines, VWAP
+and price alerts are derived in `desk/office/watchboard.py`, so every source behaves the same.
+
+| Source | Key | Needs | Status |
+|---|---|---|---|
+| Yahoo Finance (default) | `yahoo` | nothing | **works, delayed** (about 1-15 min, no bid/ask). 1-minute bars with `prepost=True`, so pre-market (04:00) and after-hours (to 20:00) are included |
+| Alpaca | `alpaca` | `ALPACA_KEY_ID` + `ALPACA_SECRET_KEY` | **stub**: appears in the source list once the keys are set, fetching says "connector not wired yet" |
+| Polygon.io | `polygon` | `POLYGON_API_KEY` | **stub**, same |
+| Broker feed | `broker` | `BROKER_API_KEY` | **stub**: where the fund's platform plugs in |
+| Stored data | `cache` | `--offline` | regular hours only, from `data_cache/` |
+
+Pick the source in the tab's Source menu or in `config.toml` (`[watchboard] source = "yahoo"`,
+`symbols`, `refresh_seconds`, `closed_refresh_seconds`). Keys that are not set show as disabled in
+the menu with the reason. To wire a real feed, implement the two fetch methods of the stub in
+`desk/office/data_sources/stubs.py` (the endpoints are noted in its docstring) and set `wired = True`.
+
+* **Yahoo is not hammered.** One batched request covers all tickers; results are cached
+  (15 s during sessions, 5 min when closed, 1-15 min for the 5D to 1Y charts), a failed fetch keeps
+  showing the last good data and backs off, the page only polls while the tab is open, and the GET
+  endpoints never fetch. A 7-ticker list costs about 4 requests a minute while a session is open.
+* **Sessions** follow the NYSE calendar: pre-market 04:00 to the open, regular session, after-hours
+  to 20:00. On half days (e.g. the day after Thanksgiving) the close is 13:00 and after-hours ends at
+  17:00. Weekends and holidays show the last session with a CLOSED badge.
+* **Change maths.** Regular = last regular-session price vs the previous close. PRE = last
+  pre-market price vs the previous close. AFTER = last after-hours price vs the regular-session
+  close. The regular close is the last regular 1-minute bar, so it can differ by a few cents from the
+  official closing-auction print.
+* **Limits.** Yahoo extended-hours volume is thin and sometimes patchy, so a quiet ticker can have gaps;
+  `^VIX` has its own hours; 1M-1Y history is regular hours only (5D includes extended hours); the
+  tab keeps up to 30 tickers; price alerts are checked at the refresh cadence (so up to ~15 s late, and
+  on delayed data), they are notifications, never orders. Charts are drawn with a small canvas script
+  in `desk/office/static/watchlist.js`: no CDN, no libraries, works offline (except the data itself).
+* The desk's own watchlist is untouched; the tab is separate on purpose so it can be merged into the
+  desk later (`watchlist.js`, `watchlist.css`, `watchboard.py`, `data_sources/` are self-contained).
 
 **Not connected yet:** the broker (waiting for the fund's platform), a real-time quote feed
 (Yahoo is free but delayed and has no bid/ask), phone push (pick ntfy, Pushover or a Telegram
@@ -99,7 +138,7 @@ python -m desk.cli alerts       # alert replay only
 python -m desk.cli valuation    # s.10 alerts once you enter fair values
 python -m desk.cli live --iterations 3   # paper monitor: quotes, alerts, paper stops (no orders)
 python -m desk office          # the office web app (see above)
-python -m pytest -q             # 58 tests
+python -m pytest -q             # 114 tests
 ```
 
 ## Important limits

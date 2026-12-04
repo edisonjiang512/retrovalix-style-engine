@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><title>FUND OFFICE · PAPER</title>
 <meta name="viewport" content="width=1280"><link rel="icon" href="data:,">
-<link rel="stylesheet" href="/assets/desk_v2.css"><link rel="stylesheet" href="/static/office.css">
+<link rel="stylesheet" href="/assets/desk_v2.css"><link rel="stylesheet" href="/static/office.css"><link rel="stylesheet" href="/static/watchlist.css">
 </head><body>
 <header class="top">
   <div class="logo">TD</div>
@@ -18,7 +18,7 @@
   </div>
 </header>
 <nav class="tabs">
-  <a data-v="desk" class="on">◆ DESK</a><a data-v="journal">◆ RECORDS</a><a data-v="lab">◆ STRATEGY LAB</a><a data-v="replay">◆ REPLAY</a>
+  <a data-v="desk" class="on">◆ DESK</a><a data-v="watchlist">◆ WATCHLIST</a><a data-v="journal">◆ RECORDS</a><a data-v="lab">◆ STRATEGY LAB</a><a data-v="replay">◆ REPLAY</a>
   <span class="sp"></span>
   <span class="keys" title="Keyboard shortcuts">B buy · S sell</span>
   <span class="dtag" id="dtag">DATA …</span>
@@ -194,6 +194,35 @@
 
 </div></section>
 
+<!-- ============================== WATCHLIST TAB (separate from the desk; may merge later) ============================== -->
+<section class="view" id="v-watchlist"><div class="desk">
+  <section class="zone z-wl" id="p-wlt">
+    <header class="zh">
+      <div class="zh-text">
+        <h2 class="zt">WATCHLIST</h2>
+        <p class="zp">Your tickers across the whole trading day: pre-market, regular session and after-hours. Click a card for the big chart.</p>
+      </div>
+      <span class="wlt-src" id="wlt-src">…</span>
+      <span class="tag k" id="wlt-age">—</span>
+    </header>
+    <div class="zb">
+      <div class="wlt-bar">
+        <label class="wlt-f"><small>Source</small><select id="wlt-source"></select></label>
+        <label class="wlt-f"><small>Sort</small><select id="wlt-sort">
+          <option value="manual">Manual (drag to reorder)</option><option value="reg_desc">% change, regular ↓</option><option value="reg_asc">% change, regular ↑</option>
+          <option value="any_desc">% change incl. extended ↓</option><option value="any_asc">% change incl. extended ↑</option><option value="sym">Symbol A–Z</option></select></label>
+        <label class="wlt-f wlt-grow"><small>Filter</small><input id="wlt-q" placeholder="Filter by ticker" maxlength="12"></label>
+        <div class="wlt-chips" id="wlt-chips"><button data-c="all" class="on">ALL</button><button data-c="up">▲ UP</button><button data-c="down">▼ DOWN</button><button data-c="alert">🔔 ALERTS</button></div>
+        <label class="wlt-f wlt-add"><small>Add ticker</small><span><input id="wlt-add" placeholder="e.g. AVGO" maxlength="12"><button class="btn g" id="wlt-add-b">+ ADD</button></span></label>
+        <button class="btn" id="wlt-refresh" title="Fetch fresh data now">REFRESH</button>
+      </div>
+      <div id="wlt-banner"></div>
+      <div class="wlt-grid" id="wlt-grid"></div>
+      <div class="wlt-legend"><i class="lg pre"></i>pre-market 04:00–09:30 <i class="lg reg"></i>regular session <i class="lg aft"></i>after-hours to 20:00 <i class="lg prev"></i>previous close <span class="wlt-key" id="wlt-key"></span></div>
+    </div>
+  </section>
+</div></section>
+
 <!-- ============================== RECORDS ============================== -->
 <section class="view" id="v-journal"><div class="desk">
   <section class="zone z-records" data-sec="records">
@@ -276,7 +305,22 @@
 
 <div class="dlg" id="dlg"><div class="box"><h3 id="dlg-h">CONFIRM</h3><div id="dlg-b"></div>
   <div class="acts"><button class="btn" id="dlg-no">CANCEL</button><button class="btn solid-g" id="dlg-yes">CONFIRM</button></div></div></div>
+<div class="wlm" id="wlm" hidden role="dialog" aria-modal="true" aria-label="Chart">
+  <div class="wlm-box" id="wlm-box">
+    <header class="wlm-h">
+      <div class="wlm-id"><b id="wlm-sym">—</b><span class="wlm-badge" id="wlm-badge"></span></div>
+      <div class="wlm-px"><b id="wlm-last">—</b><span id="wlm-chg"></span></div>
+      <span class="wlm-sp"></span>
+      <div class="wlm-rng" id="wlm-rng"><button data-r="1D" class="on" title="Key 1">1D <small>extended</small></button><button data-r="5D" title="Key 2">5D</button><button data-r="1M" title="Key 3">1M</button><button data-r="6M" title="Key 4">6M</button><button data-r="1Y" title="Key 5">1Y</button></div>
+      <div class="wlm-opt"><button id="wlm-type" title="Switch between line and candles">LINE</button><button id="wlm-vwap" class="on" title="Show or hide VWAP (intraday ranges)">VWAP</button></div>
+      <button class="wlm-x" id="wlm-x" aria-label="Close chart" title="Close (Esc)">✕</button>
+    </header>
+    <div class="wlm-body" id="wlm-body"><canvas id="wlm-cv"></canvas><div class="wlm-tip" id="wlm-tip" hidden></div><div class="wlm-msg" id="wlm-msg"></div></div>
+    <footer class="wlm-f" id="wlm-f"></footer>
+  </div>
+</div>
 <div class="toasts" id="toasts" aria-live="polite"></div>
 <div class="tip" id="tip" hidden></div>
 <script src="/static/office.js"></script>
+<script src="/static/watchlist.js"></script>
 </body></html>
